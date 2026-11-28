@@ -1,0 +1,132 @@
+GameEntity : "{8A2B2A544F3ED831}Prefabs/Characters/HeadGear/Helmet_PASGT_01/Helmet_PASGT_01_base.et" {
+ ID "50D485E1435D6C72"
+ components {
+  ParametricMaterialInstanceComponent "{5854DCD8F168E46E}" {
+   AcceptHierarchyProperties 0x80 0
+  }
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{B396B005A0FEF60A}Assets/Characters/HeadGear/Helmet_Spartan3/Spartan3.xob"
+  }
+  RHS_HelmetNodeStorageComponent "{5DB13C5777E6E695}" {
+   Enabled 1
+   Attributes SCR_ItemAttributeCollection "{5DB13C5760610D64}" {
+    ItemDisplayName UIInfo "{5DB13C575E2AFE37}" {
+     Name "#RHS-Headgear_Spartan3_Name"
+     Description "#RHS-Headgear_Spartan3_Description"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AF89707A7DC912A}" {
+     Weight 1.5
+     SizeSetupStrategy Manual
+     ItemDimensions 20 20 20
+     ItemVolume 2500
+    }
+    CustomAttributes {
+     RHS_CustomAttributes "{5DB8F5B9ACB547EA}" {
+      m_sShortName "#RHS-Headgear_Spartan3_Name"
+     }
+    }
+   }
+   UseCapacityCoefficient 0
+  }
+  SCR_ArmorDamageManagerComponent "{5E208A6BCC801EAE}" {
+   "Additional hit zones" {
+    SCR_ArmorHitZone helmet {
+     ColliderNames {
+      "UTM_LBH"
+     }
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
+   Enabled 0
+   Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
+    ItemDisplayName UIInfo "{6AF89707A7DC9105}" {
+     Name "#RHS-Headgear_Spartan3_Name"
+     Description "#RHS-Headgear_Spartan3_Description"
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{618AD7BB075F1045}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{61A8D96650B5696D}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{61A8D96650441EDE}" {
+      m_AffiliatedFactionKey "RHS_AFRF"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo MeshCover {
+     Enabled 0
+    }
+    RHS_LoadoutSlotInfo BackVelcro {
+     Offset 0 0.0661 0.1079
+     Angles -10.0987 0 0
+     Enabled 1
+     AreaType RHS_LoadoutMediumVelcroSlotArea "{5D7C60661E4948DB}" {
+     }
+     m_bShouldUseCMorphedMesh 1
+     m_fMorphValue 0.6
+    }
+    RHS_LoadoutSlotInfo NVG {
+     Offset 0 0.1659 -0.1298
+     Angles -3.9809 180 0
+     Enabled 1
+    }
+    RHS_LoadoutSlotInfo Headset {
+    }
+    RHS_LoadoutSlotInfo Rail_Right {
+     Offset -0.1068 0.1144 -0.0227
+     Angles 0 177.7653 2.883
+     Enabled 1
+    }
+    RHS_LoadoutSlotInfo Rail_Left {
+     Offset 0.1071 0.125 -0.0052
+     Angles 0 180 0
+     Enabled 1
+    }
+    RHS_LoadoutSlotInfo TopVelcro {
+     PivotID "Head"
+     Offset 0 0.1554 0.0897
+     Angles 40.1571 0 0
+     ChildPivotID "AttachmentPoint"
+     Enabled 1
+    }
+    RHS_LoadoutSlotInfo LeftVelcro {
+     PivotID "Head"
+     Offset 0.087 0.1615 -0.0043
+     Angles 32.4745 95.00639 4.8396
+     MergePhysics 1
+     InspectionWidgetOffset -0.09 1.79 0
+     AreaType RHS_LoadoutMediumVelcroSlotArea "{6AF89707A7DC9117}" {
+     }
+     m_bShouldUseCMorphedMesh 1
+     m_fMorphValue 0.4
+     m_sInspectIconTexture "{72869FB002B6ABC2}UI/Textures/InventoryIcons/Inspection-gizmo-patch-slot-M-alt-UI.edds"
+    }
+    RHS_LoadoutSlotInfo RightVelcro {
+     PivotID "Head"
+     Offset -0.0853 0.1617 -0.0056
+     Angles 33.4754 -94.4765 -2.6002
+     MergePhysics 1
+     InspectionWidgetOffset 0.09 1.79 0
+     AreaType RHS_LoadoutMediumVelcroSlotArea "{6AF89707A7DC9168}" {
+     }
+     m_bShouldUseCMorphedMesh 1
+     m_fMorphValue 0.5
+     m_sInspectIconTexture "{72869FB002B6ABC2}UI/Textures/InventoryIcons/Inspection-gizmo-patch-slot-M-alt-UI.edds"
+    }
+   }
+   WornModel "{B396B005A0FEF60A}Assets/Characters/HeadGear/Helmet_Spartan3/Spartan3.xob"
+   ItemModel "{A1D8F1732AA875E3}Assets/Characters/HeadGear/Helmet_Spartan3/Spartan3_ground.xob"
+  }
+  ActionsManagerComponent "{5112706CD4157AC9}" {
+   ActionContexts {
+    UserActionContext "{5112706CD4157AF3}" {
+    }
+   }
+  }
+ }
+ coords 0 -0.048 -0.015
+}
