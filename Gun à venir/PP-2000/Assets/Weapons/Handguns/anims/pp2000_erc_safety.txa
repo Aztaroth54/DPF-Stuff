@@ -1,0 +1,21 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 2
+ $node "w_fire_mode" {
+  $keys q {
+   $frame 0 {
+    #q -0.49194816 0 0 0.87062454
+   }
+   $frame 1 {
+    #q -0.58176833 0 0 0.81335455
+   }
+   $frame 2 {
+    #q -0.67762297 0 0 0.73540956
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "734_Pistol_safety"
+ }
+}

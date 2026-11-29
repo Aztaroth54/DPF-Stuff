@@ -1,0 +1,8 @@
+GameProject {
+ ID "PP2000"
+ GUID "6AF9276FAAC16A32"
+ TITLE "PP-2000"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}

@@ -1,0 +1,14 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 4
+ $node "Scene_Root" {
+  $keys t q {
+   $frame 0 4 {
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "999_Empty"
+ }
+}
