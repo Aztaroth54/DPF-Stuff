@@ -1,0 +1,22 @@
+GameProject {
+ ID "DPFAnizay"
+ GUID "6AFAA641D5513E0E"
+ TITLE "DPFAnizay"
+ Dependencies {
+  "58D0FB3206B6F859" "6266DCA9193C705E"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
