@@ -1,0 +1,8 @@
+GameProject {
+ ID "DPFGhillies"
+ GUID "6AFB5595992A68DD"
+ TITLE "DPF-Ghillies"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}

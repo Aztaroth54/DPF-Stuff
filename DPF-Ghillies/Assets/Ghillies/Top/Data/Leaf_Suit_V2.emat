@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{A976E1D0CFEA0EE6}Assets/Ghillies/tex/Leaf_Suit_V2_MC_BaseColor.edds"
+ NMOMap "{7D8524E9709BBB13}Assets/Ghillies/tex/Leaf_Suit_V2_DirectX_Normal.edds"
+}

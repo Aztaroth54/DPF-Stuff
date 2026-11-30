@@ -1,0 +1,7 @@
+MatPBRBasic {
+ Cull none
+ AlphaTest 0.574
+ BCRMap "{DAF5E4326FD7446B}Assets/Ghillies/tex/Leaf_Suit_Foliage_OD_BaseColor.edds"
+ OpacityMap "{9A6A473C0FE11247}Assets/Ghillies/tex/Leaf_Suit_Foliage_Opacity.edds"
+ NMOMap "{4EABFE74AAA9CBF0}Assets/Ghillies/tex/Leaf_Suit_Foliage_DirectX_Normal.edds"
+}
