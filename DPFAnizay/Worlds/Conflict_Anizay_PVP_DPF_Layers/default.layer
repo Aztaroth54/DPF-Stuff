@@ -25,6 +25,26 @@ RadioManagerEntity : "{B8E09FAB91C4ECCD}Prefabs/Systems/Radio/RadioManager.et" {
 }
 SCR_CampaignFactionManager CampaignFactionManager1 : "{F1AC26310BAE3788}Prefabs/MP/Campaign/CampaignFactionManager.et" {
  coords 9837.119 131.005 10166.632
+ Factions {
+  SCR_CampaignFaction "{50B30C3AF4BFD934}" {
+   m_aStartingVehicles {
+    "{8E9E3D3B530BC195}Prefabs/Vehicles/Wheeled/Ural4320/DPFUral4320_transport.et"
+    "{8E9E3D3B530BC195}Prefabs/Vehicles/Wheeled/Ural4320/DPFUral4320_transport.et"
+    "{8E9E3D3B530BC195}Prefabs/Vehicles/Wheeled/Ural4320/DPFUral4320_transport.et"
+    "{8E9E3D3B530BC195}Prefabs/Vehicles/Wheeled/Ural4320/DPFUral4320_transport.et"
+    "{F5BAE4CDF8168AAB}Prefabs/Vehicles/Wheeled/UAZ469/DPFUAZ469.et"
+   }
+  }
+  SCR_CampaignFaction "{50B30C3ADB052C80}" {
+   m_aStartingVehicles {
+    "{BB2D0B2F8B8E685C}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport.et"
+    "{BB2D0B2F8B8E685C}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport.et"
+    "{BB2D0B2F8B8E685C}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport.et"
+    "{BB2D0B2F8B8E685C}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport.et"
+    "{9081C71FF6E5184C}Prefabs/Vehicles/Wheeled/M151A2/DPFM151A2.et"
+   }
+  }
+ }
 }
 $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMilitaryBase.et" {
  MOB_1 {
@@ -43,7 +63,13 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_sBaseNameUpper "MOB 1"
    }
   }
-  coords 9890.327 138.873 9850.718
+  coords 9890.327 138.873 9850.653
+  {
+   SCR_CampaignSpawnPointGroup {
+    ID "5C6696731466AF36"
+    coords 0 -4.927 0
+   }
+  }
  }
  MOB_2 {
   components {
