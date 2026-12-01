@@ -1,0 +1,61 @@
+MetaFileClass {
+ Name "{F39298B0AE2223C2}Assets/Ghillies/Top/Top_with_foliage.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSkinning 1
+   MaterialAssigns {
+    MaterialAssignClass "{6AFB558097033D8F}" {
+     SourceMaterial "Foliage"
+     AssignedMaterial "{7EADEEC1EE0D9023}Assets/Ghillies/Pants/Data/Foliage.emat"
+    }
+    MaterialAssignClass "{6AFB55829200DA5C}" {
+     SourceMaterial "Leaf_Suit_V2"
+     AssignedMaterial "{A206EC992611BFA0}Assets/Ghillies/Top/Data/Leaf_Suit_V2.emat"
+    }
+   }
+   MeshParams {
+    MeshParam "Foliage_Top.132" {
+    }
+    MeshParam "Foliage_Top.079" {
+    }
+    MeshParam "Foliage_Top.202" {
+    }
+    MeshParam Foliage_Hood {
+    }
+    MeshParam Leaf_Suit_V2_Hood {
+    }
+    MeshParam Leaf_Suit_V2_Top {
+    }
+    MeshParam Leaf_Suit_V2_Chest_Panel {
+    }
+    MeshParam Leaf_Suit_V2_Veil {
+    }
+   }
+   Common TXOCommonClass "{6AFB558094B50442}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.14 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6AFB558094B50563}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6AFB558094B505A1}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6AFB558094B505ED}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6AFB558094B505C8}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6AFB558094B50623}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

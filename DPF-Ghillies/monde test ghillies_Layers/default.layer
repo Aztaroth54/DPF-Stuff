@@ -1,0 +1,17 @@
+GameEntity : "{3C85BC61E4249C91}Prefabs/Characters/Uniforms/Pants_Fisherman_01/Pants_Ghillies_base.et" {
+ coords 181.228 1 166.939
+}
+$grp GameEntity : "{7B8F69C781423DC7}Prefabs/Characters/Uniforms/Pants_Fisherman_01/Pants_Ghillies_test.et" {
+ {
+  coords 181.075 1 167.011
+ }
+ {
+  coords 180.889 1 169.527
+ }
+}
+GameEntity : "{E628A64F752CE758}Prefabs/Characters/Uniforms/Ghillies/Ghillies_Top_base.et" {
+ coords 180.988 1 167.714
+}
+GameEntity : "{EC49866F87207CCB}Prefabs/Characters/Uniforms/Ghillies/Ghillies_Top_test.et" {
+ coords 180.512 1 170.306
+}
