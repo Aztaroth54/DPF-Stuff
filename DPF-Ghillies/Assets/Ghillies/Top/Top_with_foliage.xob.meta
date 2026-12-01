@@ -20,9 +20,15 @@ MetaFileClass {
     }
     MeshParam "Foliage_Top.202" {
     }
+    MeshParam Foliage_Hood {
+    }
+    MeshParam Leaf_Suit_V2_Hood {
+    }
     MeshParam Leaf_Suit_V2_Top {
     }
     MeshParam Leaf_Suit_V2_Chest_Panel {
+    }
+    MeshParam Leaf_Suit_V2_Veil {
     }
    }
    Common TXOCommonClass "{6AFB558094B50442}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
