@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{78799ED445E1691A}Assets/Props/Services/Healthcare/CabinetMedical_01/Data/CabinetMedical_01_glass2.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

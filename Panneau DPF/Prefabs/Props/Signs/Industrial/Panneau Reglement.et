@@ -1,0 +1,19 @@
+GenericEntity : "{002F026117D0B492}Prefabs/Props/Signs/Industrial/SignIndustrial_10x30_1_base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{4A2DFEB81AA31AEE}Assets/Panneau/panneau.xob"
+   Materials {
+    MaterialAssignClass "{6B05237A3CE91293}" {
+     SourceMaterial "SignIndustrial_01_4002D253584655EF"
+     AssignedMaterial "{264A7EB0E9191D02}Assets/Props/Signs/Industrial/Data/SignIndustrial_01_Horizontal_Crane_Helmet.emat"
+    }
+   }
+  }
+  SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+   Enabled 0
+  }
+  SlotManagerComponent "{6B05237946622AF0}" {
+  }
+ }
+}
