@@ -1,0 +1,11 @@
+MatPBRBasicGlass {
+ SurfaceProperties "{3DC7C8A918E3F4A5}Common/Materials/Game/glass.gamemat"
+ BCRMap "{E05D515EDE26551C}Assets/_SharedData/Glass/ST_Glass_Dirt_01_BCR.edds"
+ OpacityMap "{9DF068B59770CC29}Assets/_SharedData/Glass/ST_Glass_Dirt_02_A.edds"
+ GlobalMapsUVTransform MatUVTransform "{6B05237AA2CF389E}" {
+  TilingU 3
+  TilingV 3
+  OffsetU 0.059
+  OffsetV -0.5
+ }
+}
