@@ -1,0 +1,44 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 2
+ $node "Scene_Root" {
+  $keys t q {
+   $frame 0 2 {
+   }
+  }
+  $node "b_swat_nvg_rotate" {
+   $keys q {
+    $frame 0 1 {
+     #q 0.49999994 0.49999994 0.50000006 0.5
+    }
+    $frame 2 {
+     #q -0.0025482 0.70710218 -0.00254809 0.70710218
+    }
+   }
+  }
+  $node "b_swat_nvg_rotate_pivot_L" {
+   $keys q {
+    $frame 0 1 {
+     #q 0.49702129 -0.50296068 0.50296104 -0.4970217
+    }
+    $frame 2 {
+     #q -0.01164595 0.00360381 0.99992573 -0.00004192
+    }
+   }
+  }
+  $node "b_swat_nvg_rotate_pivot_R" {
+   $keys q {
+    $frame 0 1 {
+     #q 0.49834219 0.5016529 0.50165224 0.49834183
+    }
+    $frame 2 {
+     #q 0.0000061 0.99999207 -0.00360415 -0.00172176
+    }
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "NVS_action"
+ }
+}
