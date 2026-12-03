@@ -1,0 +1,45 @@
+AnimSrcGraphFile {
+ Sheets {
+  AnimSrcGraphSheet pvs31 {
+   Nodes {
+    AnimSrcNodeStateMachine MasterControl {
+     EditorPos -2.566 -0.842
+     states {
+      AnimSrcNodeState Up {
+       EditorPos -3.955 0.232
+       Child "Source 28240"
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+      AnimSrcNodeState Down {
+       EditorPos -0.864 0.194
+       Child "Source 30624"
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{69957B4A7BAD240E}" {
+       FromState ""
+       ToState "Up"
+       Condition "IsCommand(CMD_FLIP_ACTION) && GetCommandI(CMD_FLIP_ACTION) == 0"
+      }
+      AnimSrcNodeTransition "{69957B4A7BAD2414}" {
+       FromState ""
+       ToState "Down"
+       Condition "IsCommand(CMD_FLIP_ACTION) && GetCommandI(CMD_FLIP_ACTION) == 1"
+      }
+     }
+    }
+    AnimSrcNodeSource "Source 28240" {
+     EditorPos -4.146 2.683
+     Source "NV.action.FlipUp"
+    }
+    AnimSrcNodeSource "Source 30624" {
+     EditorPos -0.951 2.788
+     Source "NV.action.FlipDown"
+    }
+   }
+  }
+ }
+}

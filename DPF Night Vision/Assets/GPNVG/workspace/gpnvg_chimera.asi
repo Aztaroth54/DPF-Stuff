@@ -1,0 +1,17 @@
+AnimSetInstanceSource {
+ Template "{326FF37D59FBB21F}Assets/GPNVG/workspace/gpnvg.ast"
+ ParentTemplates {
+  "{CDF7C0A672373402}Assets/GPNVG/workspace/gpnvg.asi"
+ }
+ Lines {
+  AnimSetInstanceSource_Line "NV.action.FlipDown" {
+   Resource "{47D2537D0772B1CA}Assets/GPNVG/workspace/Flip_down_chimera.anm"
+  }
+  AnimSetInstanceSource_Line "NV.action.FlipUp" {
+   Resource "{059F043E0DC02788}Assets/GPNVG/flip_up_chimera.anm"
+  }
+  AnimSetInstanceSource_Line "NV.action.Pose" {
+   Resource "{4C878139219BD406}Assets/GPNVG/workspace/pose.anm"
+  }
+ }
+}

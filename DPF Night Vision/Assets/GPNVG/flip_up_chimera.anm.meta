@@ -1,0 +1,18 @@
+MetaFileClass {
+ Name "{059F043E0DC02788}Assets/GPNVG/flip_up_chimera.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceProfile "NVS_action"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

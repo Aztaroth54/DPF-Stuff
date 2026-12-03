@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B850CA41B747A7C4}Assets/Night Vision/GPNVG18/Chimera/Data/Chimera_Bridge_BLK.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

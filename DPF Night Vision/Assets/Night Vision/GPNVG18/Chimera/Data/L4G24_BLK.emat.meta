@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{8EEA32EC50A46D3A}Assets/Night Vision/GPNVG18/Chimera/Data/L4G24_BLK.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

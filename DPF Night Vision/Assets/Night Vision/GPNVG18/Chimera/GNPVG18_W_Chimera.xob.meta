@@ -1,0 +1,55 @@
+MetaFileClass {
+ Name "{96A954B55A10D668}Assets/Night Vision/GPNVG18/Chimera/GNPVG18_W_Chimera.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSkinning 1
+   MaterialAssigns {
+    MaterialAssignClass "{6B0559ACF65ADAF4}" {
+     SourceMaterial "L4G24_BLK"
+     AssignedMaterial "{8EEA32EC50A46D3A}Assets/Night Vision/GPNVG18/Chimera/Data/L4G24_BLK.emat"
+    }
+    MaterialAssignClass "{6B0559ACF65ADAC7}" {
+     SourceMaterial "GPNVG_BLK"
+     AssignedMaterial "{27B80406FAE8CFB4}Assets/Night Vision/GPNVG18/Chimera/Data/GPNVG_BLK.emat"
+    }
+    MaterialAssignClass "{6B0559ACF65ADAD8}" {
+     SourceMaterial "dummy_material_2"
+     AssignedMaterial "{729BDFFA2E412BEB}Assets/Night Vision/GPNVG18/Chimera/Data/dummy_material_2.emat"
+    }
+    MaterialAssignClass "{6B0559ACF65ADADB}" {
+     SourceMaterial "Chimera_Bridge_BLK"
+     AssignedMaterial "{B850CA41B747A7C4}Assets/Night Vision/GPNVG18/Chimera/Data/Chimera_Bridge_BLK.emat"
+    }
+   }
+   MeshParams {
+    MeshParam "SK_GPNVG-18_Chimera" {
+    }
+   }
+   Common TXOCommonClass "{6B0559ACFFE9705B}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.14 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6B0559ACFFE97527}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6B0559ACFFE975B6}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6B0559ACFFE97417}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6B0559ACFFE974B6}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6B0559ACFFE974D5}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

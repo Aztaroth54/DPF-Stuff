@@ -1,0 +1,36 @@
+GameEntity : "{17706EBC617679DC}Prefabs/Items/Equipment/NVG_Animated_Base.et" {
+ ID "56A4B11C0BE428DA"
+ components {
+  MeshObject "{69957B4B0FE2A145}" {
+   Object "{96A954B55A10D668}Assets/Night Vision/GPNVG18/Chimera/GNPVG18_W_Chimera.xob"
+  }
+  NVS_NightVisionComponent "{69957B4B18D29A89}" {
+   m_aBacklightSources {
+    NVS_BackLight "{6B0559AC2B8AED93}" {
+     m_sLightPrefab "{3722A3505EB62EE1}Prefabs/Characters/Items/NVG/LightSources/PanaromicLight.et"
+     m_Color 0.158 0.516 0.668 0
+     m_fLV -0.75
+     m_vLightPosition PointInfo "{6B0559AC2B8AEDE5}" {
+      PivotID "n_tubeLeft"
+      Offset -0.0131 -0.0306 -0.0407
+      Angles 0 172.9296 0
+     }
+    }
+    NVS_BackLight "{6B0559AC2B8AEDE6}" {
+     m_sLightPrefab "{9783D7117D87CC79}Prefabs/Characters/Items/NVG/LightSources/TubeLight.et"
+     m_Color 0.158 0.516 0.668 0
+     m_fLV -0.75
+     m_vLightPosition PointInfo "{6B0559AC2B8AEDF8}" {
+      PivotID "n_tubeRight"
+      Offset 0.0131 -0.0306 -0.0414
+      Angles 0 -168.1153 0
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{69957B4BC9854D85}" {
+   WornModel "{96A954B55A10D668}Assets/Night Vision/GPNVG18/Chimera/GNPVG18_W_Chimera.xob"
+   ItemModel "{96A954B55A10D668}Assets/Night Vision/GPNVG18/Chimera/GNPVG18_W_Chimera.xob"
+  }
+ }
+}

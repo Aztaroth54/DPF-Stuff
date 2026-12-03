@@ -1,0 +1,8 @@
+GameProject {
+ ID "DPFNightVision"
+ GUID "6B0559A971A62BA9"
+ TITLE "DPF Night Vision"
+ Dependencies {
+  "64722DADC53CB75E" "58D0FB3206B6F859"
+ }
+}
