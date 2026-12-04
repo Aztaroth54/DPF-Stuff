@@ -83,20 +83,20 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
  Factions {
   SCR_CampaignFaction "{50B30C3AF4BFD934}" {
    m_aStartingVehicles {
-    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
-    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
-    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
-    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
-    "{6D1533191146EF27}DPFvehicule/DPFUAZ469.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{A1B42427DEFC20E4}DPFvehicule/DPFUAZ469_USSR_CAM.et"
    }
   }
   SCR_CampaignFaction "{50B30C3ADB052C80}" {
    m_aStartingVehicles {
-    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
-    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
-    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
-    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
-    "{A59F1BAB280FF38E}DPFvehicule/DPFM151A2.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{5284CBD4AC71712D}DPFvehicule/DPFM998_US_CAM_transport.et"
    }
   }
  }
