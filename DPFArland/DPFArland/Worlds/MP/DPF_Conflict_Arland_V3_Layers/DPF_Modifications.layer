@@ -1,0 +1,450 @@
+StaticModelEntity : "{05BB7039D0546E22}Prefabs/Props/Wrecks/CannonWreck_02/CannonWreck_02_base.et" {
+ coords 1659.106 38.166 1016.42
+ angles 0 -166.954 0
+}
+SCR_DestructibleBuildingEntity : "{0F5221CE10A609E5}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/CoastalBattery_USSR_01_tower_base.et" {
+ coords 1663.782 48.202 1076.064
+ angles 0 -179.251 0
+}
+GenericEntity : "{1481E1C39B24616F}Prefabs/Structures/Signs/Warnings/SignPriorityOverOncoming_01_pole.et" {
+ coords 1181.593 1.14 3325.329
+ angles 0 -159.375 0
+}
+$grp GenericEntity : "{16BC46CCF2EFF50A}Prefabs/Props/Civilian/GlassBeer_01/GlassBeer_01_set.et" {
+ {
+  coords 1227.771 1.534 3270.164
+ }
+ {
+  coords 1228.2 1.882 3272.656
+  angles 0 -43.467 0
+ }
+ {
+  coords 1227.56 1.899 3272.242
+ }
+}
+GenericEntity : "{174E332EF84362B2}Prefabs/Props/Industrial/ToolBox_01/ToolBox_01_base.et" {
+ coords 1186.512 1.094 3287.774
+}
+$grp GenericEntity : "{18982CB5D0D29247}Prefabs/Props/Civilian/BeerBottle_01_empty_brown.et" {
+ {
+  coords 1227.188 1.136 3271.349
+ }
+ {
+  coords 1222.514 1.444 3270.839
+ }
+}
+$grp GenericEntity : "{18D107DB09E20A36}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469_wreck_blue_static.et" {
+ {
+  coords 1557.005 3.125 878.062
+  angles 8.497 0.43 150.451
+ }
+ {
+  coords 1685.009 -2.137 806.31
+  angles 0 11.213 9.265
+ }
+}
+GenericEntity : "{190101E6E60E7C47}Prefabs/Props/Civilian/BeerBottle_01_empty_green.et" {
+ coords 1227.361 1.031 3271.352
+}
+GenericEntity : "{1C59F63E48272C0D}Prefabs/Props/Furniture/ChairIndustrial_01/ChairIndustrial_01.et" {
+ coords 1222.074 0.939 3272.716
+ angles 0 114.407 0
+}
+StaticModelEntity : "{1DEC42524716D648}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/Dst/CoastalBattery_USSR_01_Ruin.et" {
+ coords 1653.527 36.772 1012.682
+ angles 5.692 0 -0.416
+}
+GenericEntity : "{25B265F3E7CBDFC8}Prefabs/Props/Wrecks/BMP1_wreck/BMP1_wreck.et" {
+ coords 1593.695 0.507 858.061
+ angles 0.529 84.015 19.818
+}
+GenericEntity : "{2B26287DC5B7F9D0}Prefabs/Props/Industrial/ToolBox_01/ToolBox_01_red.et" {
+ coords 1186.293 1.125 3292.834
+}
+GenericEntity : "{2C166D8DBBA47738}Prefabs/Structures/Military/Flags/FlagPole_02/FlagPole_02_base.et" {
+ coords 1169.556 1.287 3325.771
+}
+$grp GenericEntity : "{3386EAA823BE462E}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469_wreck_static.et" {
+ {
+  coords 1700.333 -1.264 818.503
+  angles 10.658 -17.433 30.497
+ }
+ {
+  coords 1708.392 0.563 831.645
+ }
+ {
+  coords 1687.441 -2.105 806.435
+ }
+}
+SCR_DestructibleBuildingEntity : "{33F50E1C918159AB}Prefabs/Structures/Military/Houses/GuardTower_01/GuardTower_01_base.et" {
+ coords 1231.59 0.841 3327.764
+ angles 0 86.165 0
+}
+StaticModelEntity : "{344AC61579021D72}Prefabs/Props/Wrecks/ShipWreckMetal_01/ShipWreckMetal_01_Ruin.et" {
+ coords 1558.056 -1.799 845.961
+ angles 11.081 0 0
+}
+$grp GenericEntity : "{388B774519BD6294}Prefabs/Props/Wrecks/T62_wreck/T62_wreck.et" {
+ {
+  coords 1641.991 -0.66 843.042
+  angles 16.689 0 -9.699
+ }
+ {
+  coords 1612.395 0.978 860.042
+  angles -0.226 0.085 -20.647
+ }
+ {
+  coords 1636.715 1.092 850.765
+  angles 12.926 -36.733 56.75
+ }
+ {
+  coords 1608.271 -1.239 831.845
+  angles 18.876 15.337 -1.089
+ }
+}
+GenericEntity : "{3AFC5D02A6F56F5E}Prefabs/Compositions/Misc/SubCompositions/Furniture/Chair_NightStand_USSR_04.et" {
+ coords 1222.392 0.944 3270.998
+ angles 0 0 0
+}
+$grp GenericEntity : "{3C9119EDA99AAA76}Prefabs/Structures/Military/CamoNets/Soviet/CamoNet_Large_Top_Soviet.et" {
+ {
+  coords 1621.642 6.201 921.363
+  angles 0 -51.387 0
+ }
+ {
+  coords 1149.161 2.525 3301.688
+  angles 0 80.664 0
+ }
+}
+GenericEntity : "{3F23DA7ACAC0ED90}Prefabs/Props/Civilian/GlassBeer_01/GlassBeer_01.et" {
+ coords 1222.5 1.444 3271.127
+}
+StaticModelEntity : "{41CCD40548A3F72E}Prefabs/Props/Wrecks/ShipWreckMetal_02/ShipWreckMetal_02_Ruin.et" {
+ coords 1594.839 -1.53 838.863
+ angles 5.271 0 0
+}
+GenericEntity : "{44277710A8E45F97}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469_wreck_rusty_static.et" {
+ coords 1588.474 0.682 865.408
+}
+GenericEntity : "{47F1001F1E64E923}Prefabs/Props/Furniture/ChairDecorative_01/ChairDecorative_01.et" {
+ coords 1222.867 0.945 3273.531
+ angles 0 141.016 0
+}
+$grp GenericEntity : "{4A0EB5570B2BB36C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural4320_wreck.et" {
+ {
+  coords 1538.282 -6.123 863.553
+ }
+ {
+  coords 1535.499 -2.482 862.855
+  angles 44.345 0 -30.51
+ }
+ {
+  coords 1714.95 -0.034 821.391
+  angles 2.325 0 0
+ }
+ {
+  coords 1714.855 0.601 832.772
+  angles 8.162 0 0
+ }
+ {
+  coords 1694.461 -0.184 832.081
+ }
+}
+GenericEntity : "{4BC3BE99653BECCE}Prefabs/Props/Industrial/ToolBox_02/ToolBox_02_lightblue.et" {
+ coords 1186.431 1.741 3294.754
+ angles 0 -74.993 0
+}
+StaticModelEntity : "{5608B9078BF2AC5A}Prefabs/Structures/Military/Fortifications/Dragontooth_01/Dragonsteeth_01_old_V1.et" {
+ coords 1181.415 -0 3324.679
+}
+$grp GenericEntity : "{56FFF0C990358ED2}Prefabs/Props/Wrecks/UAZ452_wreck/UAZ452_wreck_static.et" {
+ {
+  coords 1580.654 0.277 861.431
+  angles 19.662 12.215 82.844
+ }
+ {
+  coords 1529.286 -0.949 847.108
+  angles 6.021 31.579 9.761
+ }
+ {
+  coords 1551.164 -0.339 870.708
+  angles 12.783 45.491 0.366
+ }
+}
+GenericEntity : "{627F29E940C7A12A}Prefabs/Props/Civilian/CarrierFood_01/CarrierFood_01.et" {
+ coords 1223.64 0.937 3274.44
+}
+$grp GenericEntity : "{6BDDFE9FA1D4B2F0}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469_wreck.et" {
+ {
+  coords 1540.972 -0.462 868.151
+  angles -24.75 33.192 0
+ }
+ {
+  coords 1557.557 -0.338 867.797
+ }
+ {
+  coords 1616.173 0.451 850.904
+ }
+ {
+  coords 1687.313 -2.161 811.138
+ }
+}
+Vehicle UH1H1 : "{70BAEEFC2D3FEE64}Prefabs/Vehicles/Helicopters/UH1H/UH1H.et" {
+ components {
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo RotorMain {
+     Prefab "{BD3742EFEE3B885E}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Rotor/VehPart_UH1H_rotor_main_destroyed.et"
+    }
+   }
+  }
+ }
+ coords 1134.471 -2.051 3261.278
+ angles 24.463 75.032 -32.075
+}
+$grp SCR_DestructibleBuildingEntity : "{728B436837CAC3ED}Prefabs/Props/Wrecks/ShipWreckMetal_03/ShipWreckMetal_03_base.et" {
+ {
+  coords 1575.716 -2.163 837.319
+  angles 6.417 0 0
+ }
+ {
+  coords 1641.442 -3.533 827.202
+ }
+ {
+  coords 1686.028 -3.251 806.787
+ }
+ {
+  coords 1528.159 -2.21 847.672
+  angles 6.52 32.586 0
+ }
+}
+$grp GenericEntity : "{7492BAA88AFCEDCE}Prefabs/Compositions/Slotted/SlotFlatSmall/Bunker_S_USSR_01.et" {
+ {
+  coords 1584.064 9.125 960.682
+  angles 0 -42.659 0
+ }
+ {
+  coords 1714.238 12.894 951.327
+  angles 0 108.685 0
+ }
+}
+GenericEntity : "{75D125481E2E0664}Prefabs/Compositions/Misc/SubCompositions/Decorations/Barrel_ToolRack_01.et" {
+ coords 1186.262 1.125 3294.698
+ angles 0 178.279 0
+}
+GenericEntity : "{75FEF1CA582431F3}Prefabs/Props/Wrecks/BTR70_Wreck/BTR70_wreck.et" {
+ coords 1575.962 -0.522 849.256
+ angles -5.913 0 0
+}
+SCR_DestructibleBuildingEntity : "{777E80AFDC98395B}Prefabs/Props/Wrecks/ShipWreckMetal_02/ShipWreckMetal_02_base.et" {
+ coords 1544.249 -4.379 846.248
+ angles 14.206 35.333 28.464
+}
+GenericEntity : "{7F29BE4FBFC98392}Prefabs/Props/Wrecks/UAZ452_wreck/UAZ452_wreck.et" {
+ coords 1624.814 1.926 863.903
+ angles -8.137 21.939 -12.277
+}
+GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DPF_Arsenal_Double_FIA.et" {
+ coords 1147.868 1.058 3302.113
+ angles 0 88.698 0
+}
+GenericEntity : "{88FAE04EF7115814}Prefabs/Props/Civilian/BeerBottle_01_green.et" {
+ coords 1227.405 1.046 3271.352
+}
+$grp GenericEntity : "{8963CD1DC1CDB614}Prefabs/Props/Civilian/BeerBottle_01_brown.et" {
+ {
+  coords 1227.354 1.056 3271.51
+ }
+ {
+  coords 1222.458 1.444 3270.907
+ }
+}
+$grp GenericEntity : "{8FE6D62204173656}Prefabs/Props/Civilian/BeerBottle_01_group.et" {
+ {
+  coords 1227.677 1.882 3272.618
+ }
+ {
+  coords 1222.292 0.942 3271.401
+ }
+}
+GenericEntity : "{90299A76FC1AE10F}Prefabs/Props/Wrecks/T62_wreck/T62_wreck_turret.et" {
+ coords 1633.763 1.007 841.917
+ angles -9.71 8.999 -74.976
+}
+StaticModelEntity : "{9639C7B3CF572320}Prefabs/Structures/Military/Fortifications/Dragontooth_01/Dragontooth_01_old_V2.et" {
+ coords 1171.959 0 3324.617
+}
+GenericEntity : "{9E7F05744955D51E}PrefabsEditable/Auto/Props/Furniture/E_StoolPiano_01.et" {
+ coords 1185.259 1.121 3293.343
+}
+StaticModelEntity : "{9F3439895899B06A}Prefabs/Props/Wrecks/ShipWreckMetal_02/ShipWreckMetal_02_Ruin_base.et" {
+ coords 1526.694 -1.843 860.708
+ angles 9.331 0 0
+}
+GenericEntity : "{A13BCC98B8C380C7}Prefabs/Compositions/Misc/SubCompositions/Decorations/Crate_Firewood_01.et" {
+ coords 1225.343 0.968 3270.248
+ angles 0 -21.73 0
+ {
+  GenericEntity {
+   ID "5CB0D997862CB716"
+   coords 0.044 0.153 -0.008
+  }
+ }
+}
+SCR_DestructibleBuildingEntity : "{A665817267C8BC2D}Prefabs/Props/Wrecks/ShipWreckMetal_01/ShipWreckMetal_01_base.et" {
+ coords 1568.253 -3.319 842.559
+ angles -1.035 0.427 -22.44
+}
+SCR_DestructibleBuildingEntity : "{A964BB3CC1B5FF28}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/CoastalBattery_USSR_01_tower.et" {
+ coords 1202.706 -0.244 3431.96
+ angles 0 -113.403 0
+}
+StaticModelEntity : "{AC0063C9F547349D}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/Dst/CoastalBattery_USSR_01_tower_Ruin_base.et" {
+ coords 1655.166 44.365 1030.985
+ angles 0 -176.045 0
+}
+$grp StaticModelEntity : "{ACE17AAC3F65436B}Prefabs/Props/Wrecks/ShipWreckMetal_03/ShipWreckMetal_03_Ruin.et" {
+ {
+  coords 1618.987 -1.472 833.442
+ }
+ {
+  coords 1713.756 -0.853 809.427
+ }
+}
+GenericEntity : "{ADC3CB9A7E9E68F2}Prefabs/Compositions/Misc/SubCompositions/Furniture/Chair_Medical_US_01.et" {
+ coords 1225.684 0.964 3275.153
+ angles 0 0 0
+}
+$grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural4320_wreck_static.et" {
+ {
+  coords 1537.177 -1.334 858.209
+  angles -10.716 33.19 0
+ }
+ {
+  coords 1699.135 -0.491 827.132
+ }
+}
+GenericEntity : "{B73423FE52121937}Prefabs/Props/Furniture/DeckChair_01/DeckChair_01_greenstripe.et" {
+ coords 1224.173 0.937 3274.297
+ angles 0 175.761 0
+}
+$grp SCR_DestructibleBuildingEntity : "{B770EA904C15D231}Prefabs/Props/Wrecks/ShipWreckMetal_03/ShipWreckMetal_03.et" {
+ {
+  coords 1607.688 -3.123 830.506
+  angles 17.992 19.996 0
+ }
+ {
+  coords 1696.767 -1.912 809.07
+  angles 0 15.55 22.826
+ }
+}
+GenericEntity : "{BBBC235B9B053092}Prefabs/Props/Furniture/Armchair_02.et" {
+ coords 1223.281 0.958 3269.051
+}
+SCR_DestructibleBuildingEntity : "{BC1A8F83575CB1E9}Prefabs/Structures/Ruins/Church_Ruin_01/Church_Ruin_01_base.et" {
+ coords 1223.178 -1.044 3271.533
+ angles 0.649 -171.1 -0.161
+}
+GenericEntity : "{BC1F6A91A8756582}Prefabs/Props/Furniture/DeckChair_01/DeckChair_01_turquoise.et" {
+ coords 1224.365 0.975 3269.256
+}
+GenericEntity : "{BD1D5447E9B958BB}Prefabs/Props/Industrial/CompressorTrailerWreck_01/Dst/CompressorTrailerWreck_01_dst_01_rusty.et" {
+ coords 1685.734 -0.391 834.298
+ angles -11.634 -179.601 -0.08
+}
+SCR_DestructibleBuildingEntity : "{BD4E6475CA2BAE24}Prefabs/Structures/Military/Houses/GuardTower_USSR_01/GuardTower_USSR_01_blue.et" {
+ coords 1186.297 1.658 3277.255
+ angles 0 -92.674 0
+}
+GenericEntity : "{BD65F1D86388640D}Prefabs/Props/Civilian/FireExtinguisher_01.et" {
+ coords 1227.621 1 3271.545
+ angles 0 -74.431 0
+}
+$grp GenericEntity : "{C3F5E89FC0A9D0C6}Prefabs/Props/Wrecks/CannonWreck_02/CannonWreck_02_Shield.et" {
+ {
+  coords 1653.42 37.063 1012.211
+  angles 0 -173.879 0
+ }
+ {
+  coords 1659.066 38.435 1016.282
+  angles 0 -169.126 0
+ }
+}
+GenericEntity : "{C452AB0C327C11D8}Prefabs/Props/Furniture/DeckChair_01/DeckChair_01_base.et" {
+ coords 1227.255 0.988 3273.478
+ angles 0 -119.62 0
+}
+GenericEntity : "{C707F02B5A64AA08}Prefabs/Props/Wrecks/BRDM2_wreck/BRDM2_wreck.et" {
+ coords 1574.38 -0.929 838.889
+ angles 8.856 0 0
+}
+GenericEntity : "{CCD0D67036621BE5}Prefabs/Structures/BuildingParts/Industrial/ToolRack_Filled_02.et" {
+ coords 1186.925 2.786 3289.533
+ angles 0 -89.824 0
+}
+GenericEntity : "{CFB893B8084ECD2B}Prefabs/Props/Furniture/Armchair_01.et" {
+ coords 1226.167 0.971 3274.068
+ angles 0 -139.983 0
+}
+$grp GenericEntity : "{D1B29F6467927156}Prefabs/Props/Civilian/GlassBeer_01/GlassBeer_01_base.et" {
+ {
+  coords 1227.213 1.907 3272.442
+ }
+ {
+  coords 1222.519 1.444 3271.021
+ }
+}
+StaticModelEntity : "{D82CCDC85716DB32}Prefabs/Props/Wrecks/CannonWreck_02/CannonWreck_02.et" {
+ coords 1653.456 36.648 1012.498
+ angles 0 -172.918 0
+}
+GenericEntity : "{D96D0298723202BC}Prefabs/Compositions/Misc/SubCompositions/ChairMilitary_Cluttered_US_01.et" {
+ coords 1227.801 1.019 3270.031
+ angles 0 0 0
+}
+GameEntity : "{D9842C11742C00CF}Prefabs/Props/Civilian/Fireplace_01.et" {
+ coords 1224.445 0.948 3271.771
+}
+GenericEntity : "{DBEAB147ADDFE8CF}Prefabs/Compositions/Misc/SubCompositions/Furniture/Table_Cardboard_US_01.et" {
+ coords 1227.759 0.982 3272.548
+ angles 0 139.216 0
+}
+GenericEntity : "{DF6011FBAA10F835}Prefabs/Compositions/Misc/SubCompositions/Furniture/Chair_NightStand_USSR_05.et" {
+ coords 1227.094 1.013 3267.159
+ angles 0 0 0
+}
+GenericEntity : "{E40AD7968F0097E6}Prefabs/Props/Wrecks/CannonWreck_02/CannonWreck_02_Cannon.et" {
+ coords 1659.135 39.731 1016.572
+ angles 0 -167.052 0
+}
+StaticModelEntity : "{E4839DA6A7069645}Prefabs/Props/Wrecks/ShipWreckMetal_01/ShipWreckMetal_01_Ruin_base.et" {
+ coords 1632.79 -2.378 824.736
+ angles 4.694 23.471 -17.13
+}
+SCR_DestructibleBuildingEntity : "{E8C49FFC3417C2F3}Prefabs/Props/Wrecks/ShipWreckMetal_02/ShipWreckMetal_02.et" {
+ coords 1585.91 -6.476 834.014
+ angles 20.892 8.425 -47.865
+}
+GenericEntity : "{EE22BB8259C1A594}Prefabs/Props/Furniture/Armchair_03.et" {
+ coords 1225.853 0.819 3268.953
+ angles 0 -25.761 0
+}
+SCR_DestructibleBuildingEntity : "{F50905235FBAA094}Prefabs/Structures/Military/Houses/GuardBox_01/GuardBox_01_beige.et" {
+ coords 1182.843 -0.008 3322.616
+ angles 0 55.759 0
+}
+GenericEntity : "{F6CB9F9497340046}PrefabLibrary/DefaultLibrary/Infrastructure/Sings/SignBendRight.et" {
+ coords 1171.955 1.192 3325.459
+ angles -1.859 -160.07 -0.394
+ {
+  GenericEntity {
+   ID "569AF600265B92FB"
+   coords -0.014 0.002 0.038
+   angles 0.02 -20.428 -0.674
+  }
+ }
+}
+GenericEntity : "{F7E3B5AB8E8D8B48}Prefabs/Props/Furniture/DeckChair_01/DeckChair_01_ochre.et" {
+ coords 1227.019 0.985 3269.577
+ angles 0 -47.733 0
+}

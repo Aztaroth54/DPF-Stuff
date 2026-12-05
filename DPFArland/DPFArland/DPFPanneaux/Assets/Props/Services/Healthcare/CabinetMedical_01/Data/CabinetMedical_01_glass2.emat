@@ -1,0 +1,12 @@
+MatPBRBasicGlass {
+ Color 0.592 0.67 0.672 1
+ Sort translucent
+ SpecularMul 1.167
+ AlphaTest 0.03
+ AlphaMul 0.886
+ BlendMode AlphaBlend
+ RoughnessScale 0.352
+ MetalnessScale 0.333
+ BCRMap "{E05D515EDE26551C}Assets/_SharedData/Glass/ST_Glass_Dirt_01_BCR.edds" 
+ OpacityMap "{60972A1E2BFE9D6F}Assets/_SharedData/Glass/ST_Glass_Dirt_01_A.edds" 
+}

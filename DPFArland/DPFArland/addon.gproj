@@ -1,0 +1,8 @@
+GameProject {
+ ID "DPFArland"
+ GUID "6B050842DD47933D"
+ TITLE "DPFArland"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}

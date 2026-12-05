@@ -1,0 +1,297 @@
+SCR_AIWorld SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 1891.659 11.576 1823.161
+ {
+  CommentEntity {
+   coords 0 1 0
+   m_Comment "SCR_AIWorld: "\
+   "Configure navigation mesh"
+   m_Color 0 0 0
+   m_FaceCamera 1
+   m_TextBackground 1
+   m_BackgroundColor 1 0.6 0
+   m_BackgroundTransparency 0
+  }
+ }
+}
+PerceptionManager PerceptionManager : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 1891.659 11.438 1822.161
+}
+SCR_GameModeCampaign GameMode_Campaign : "{3B230AAC5252108F}Prefabs/MP/Modes/Conflict/GameMode_Campaign.et" {
+ coords 1891.659 11.326 1821.161
+ m_iHQStartingSupplies 15000
+}
+SCR_CampaignFactionManager CampaignFactionManager : "{F1AC26310BAE3788}Prefabs/MP/Campaign/CampaignFactionManager.et" {
+ coords 1891.659 11.714 1824.161
+ Factions {
+  SCR_CampaignFaction "{50B30C3AF4BFD934}" {
+   m_aStartingVehicles {
+    "{6D1533191146EF27}DPFvehicule/DPFUAZ469.et"
+    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
+    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
+    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
+    "{F270DCF8FEFB51F6}DPFvehicule/DPFUral4320_transport.et"
+   }
+  }
+  SCR_CampaignFaction "{50B30C3ADB052C80}" {
+   m_aStartingVehicles {
+    "{A59F1BAB280FF38E}DPFvehicule/DPFM151A2.et"
+    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
+    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
+    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
+    "{18702ED7CB4443ED}DPFvehicule/DPFM923A1_transport.et"
+   }
+   m_BaseBuildingHQ "{77CD627FAB2FBB6F}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/DPFE_Headquarters_S_Conflict_US_01.et"
+  }
+ }
+ {
+  CommentEntity {
+   coords 0 1 0
+   m_Comment "CampaignFactionManager: "\
+   "Make sure one faction is non-playable to use for Independent units."
+   m_Color 0 0 0
+   m_FaceCamera 1
+   m_TextBackground 1
+   m_BackgroundColor 1 0.6 0
+   m_BackgroundTransparency 0
+  }
+ }
+}
+$grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMilitaryBase.et" {
+ MOB_1 {
+  components {
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSupplies 50
+    m_iSuppliesMax 15000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 10000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_fResourceMultiplier 1000
+     }
+    }
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bCanBeHQ 1
+    m_sBaseName "MOB 1"
+    m_sBaseNameUpper "MOB 1"
+   }
+  }
+  coords 1824.83 20.678 1848.092
+  {
+   CommentEntity {
+    coords 0.069 1.087 -0.075
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+   GenericEntity {
+    ID "5CCED514A5908822"
+    coords 9.217 -1.228 -7.091
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    coords 9.217 -1.228 -5.091
+   }
+   SCR_CampaignSpawnPointGroup {
+    ID "5C6696731466AF36"
+    m_bUseNearbySpawnPositions 0
+   }
+   GenericEntity : "{CEE9C4F4B37B3259}Prefabs/Compositions/Slotted/SlotFlatSmall/Storage_S_US_01.et" {
+    components {
+     FactionAffiliationComponent "{5D06E95D3BF135DB}" {
+      "faction affiliation" ""
+     }
+    }
+    coords -13.208 -0.836 4.217
+    {
+     GenericEntity {
+      ID "5D06FC8C411C3F59"
+      {
+       DecalEntity {
+        ID "56E0B29E01E2AC90"
+        coords 0 0 0
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D06E957D85806FB"
+      coords -3.479 0 -1.249
+      {
+       GenericEntity {
+        ID "5D371ACBFA947460"
+        components {
+         SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+          m_bAllowGetFactionFromParent 1
+         }
+         SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+          "faction affiliation" ""
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D06E957D858060A"
+      {
+       GenericEntity {
+        ID "5D371ACBE97B9E1F"
+        components {
+         SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+          m_bAllowGetFactionFromParent 1
+         }
+         SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+          "faction affiliation" ""
+         }
+        }
+       }
+       StaticModelEntity {
+        ID "5D06E95F8C99B4E9"
+        {
+         GenericEntity {
+          ID "5A532DC5FADC4941"
+          coords 0 0.1 0
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ MOB_2 {
+  components {
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSupplies 50
+    m_iSuppliesMax 15000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 10000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_fResourceMultiplier 1000
+     }
+    }
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bCanBeHQ 1
+    m_sBaseName "MOB 2"
+    m_sBaseNameUpper "MOB 2"
+   }
+  }
+  coords 1582.458 41.006 2444.251
+  {
+   CommentEntity {
+    coords 0.069 1.087 -0.075
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+   GenericEntity {
+    ID "5CCED514A5908822"
+    coords 9.217 -1.228 -7.091
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    coords 9.217 -1.228 -5.091
+   }
+   SCR_CampaignSpawnPointGroup {
+    ID "5C6696731466AF36"
+    m_bUseNearbySpawnPositions 0
+   }
+   GenericEntity : "{CEE9C4F4B37B3259}Prefabs/Compositions/Slotted/SlotFlatSmall/Storage_S_US_01.et" {
+    components {
+     FactionAffiliationComponent "{5D06E95D3BF135DB}" {
+      "faction affiliation" ""
+     }
+    }
+    coords -13.208 -0.836 4.217
+    {
+     GenericEntity {
+      ID "5D06FC8C411C3F59"
+      {
+       DecalEntity {
+        ID "56E0B29E01E2AC90"
+        coords 0 0 0
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D06E957D85806FB"
+      coords -3.479 0 -1.249
+      {
+       GenericEntity {
+        ID "5D371ACBFA947460"
+        components {
+         SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+          m_bAllowGetFactionFromParent 1
+         }
+         SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+          "faction affiliation" ""
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D06E957D858060A"
+      {
+       GenericEntity {
+        ID "5D371ACBE97B9E1F"
+        components {
+         SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+          m_bAllowGetFactionFromParent 1
+         }
+         SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+          "faction affiliation" ""
+         }
+        }
+       }
+       StaticModelEntity {
+        ID "5D06E95F8C99B4E9"
+        {
+         GenericEntity {
+          ID "5A532DC5FADC4941"
+          coords 0 0.1 0
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
+Vehicle Ural4320_FIA_transport1 : "{16E32C3ABEAFC2C6}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_transport.et" {
+ coords 1890.056 15.726 1859.232
+}
+Vehicle DPFM998_US_CAM_transport_Accessoires2 : "{42671D7B487713AF}DPFvehicule/DPFM998_US_CAM_transport_Accessoires.et" {
+ coords 1885.067 17.82 1867.032
+}
+SCR_LoadoutManager CampaignLoadoutManager : "{58FBD035E53D95C1}Prefabs/MP/Campaign/CampaignLoadoutManager.et" {
+ coords 1891.659 11.959 1826.161
+}
