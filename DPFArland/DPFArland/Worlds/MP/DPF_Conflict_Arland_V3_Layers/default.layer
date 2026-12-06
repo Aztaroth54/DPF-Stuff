@@ -3017,6 +3017,12 @@ $grp GenericEntity : "{78E7F5C4FFC687D5}Prefabs/MP/Campaign/SupplyDepots/SupplyC
  {
   coords 2325.037 66 1710.138
   angles 0 33.85 0
+  {
+   GenericEntity {
+    ID "5DCAAA1A0B7BCA47"
+    coords 2.548 0.01 -4.183
+   }
+  }
  }
 }
 GenericEntity : "{795552B887CD50E7}Prefabs/Props/Industrial/ConcretePanel_01_stack.et" {
@@ -3139,7 +3145,7 @@ GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DP
     GenericEntity {
      ID "5D1EB457A6B58796"
      coords -2.409 0 -1.706
-     angles 31.563 -90 -0
+     angles 31.563 -90 0
     }
     GenericEntity {
      ID "5D371ACA25245B28"
@@ -3412,11 +3418,11 @@ GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DP
     }
     StaticModelEntity {
      ID "5D1EB451168E76CA"
-     coords -0 0 0
+     coords 0 0 0
      {
       GenericEntity {
        ID "5A532DC5A0F2DE6E"
-       coords 0 0.1 -0
+       coords 0 0.1 0
       }
      }
     }
@@ -3622,6 +3628,11 @@ GenericEntity : "{910424AC5CABE800}Prefabs/Props/Garbage/Bins/BinInterior_01_red
 }
 $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPatrolSpawnpoint_FIA.et" {
  {
+  components {
+   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+    Enabled 0
+   }
+  }
   coords 1991.443 7.363 1834.732
   {
    $grp SCR_AIWaypoint : "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et" {
@@ -4017,6 +4028,9 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
+   }
+   SCR_FactionAffiliationComponent "{5CCEC6039525B984}" {
+    Enabled 0
    }
   }
   coords 1592.955 8.716 2002.087
@@ -4855,7 +4869,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     Enabled 0
     m_bPickRandomGroupType 1
-    m_iRespawnPeriod 600
    }
   }
   coords 1193.323 39.995 2544.445
@@ -5246,6 +5259,13 @@ $grp GenericEntity : "{9483333BFD9E2D0F}Prefabs/Compositions/Slotted/SlotRoadSma
  {
   coords 2910.694 31.133 3068.45
   angles 2.521 9.509 0
+  {
+   GenericEntity {
+    ID "5CC6B48B9C8C2BF4"
+    coords -1.797 0.04 5.927
+    angles 0 5.604 0
+   }
+  }
  }
 }
 GenericEntity : "{95BD2E28447AA6BC}Prefabs/Compositions/Locations/Arland/Base_Airbase_USSR_01.et" {
@@ -6320,10 +6340,6 @@ $grp GenericEntity : "{D4A604DD154470CD}Prefabs/Systems/AmbientVehicles/AmbientV
  {
   coords 2318.307 64.982 1694.943
   angles -1.776 -72.282 -6.18
- }
- {
-  coords 2915.62 34.866 3118.866
-  angles 8.003 -0.126 -0.904
  }
  {
   coords 3102.983 17.661 2668.546

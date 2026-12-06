@@ -1,6 +1,28 @@
+GenericEntity : "{002B8C09F0E7E371}Prefabs/Props/Wrecks/S1203_wreck/S1203_wreck_static.et" {
+ coords 2902.584 38.226 3152.054
+ angles -2.702 -90.088 91.868
+}
+GenericEntity : "{02A8148519E81867}Prefabs/Props/Wrecks/M998_wreck/M998_wreck.et" {
+ coords 2898.736 36.298 3137.088
+ angles -4.874 158.841 -0.492
+}
 StaticModelEntity : "{05BB7039D0546E22}Prefabs/Props/Wrecks/CannonWreck_02/CannonWreck_02_base.et" {
  coords 1659.106 38.166 1016.42
  angles 0 -166.954 0
+}
+$grp GenericEntity : "{0A6B5B1CC60EC137}Prefabs/Props/Wrecks/LAV25_wreck/LAV25_wreck_static.et" {
+ {
+  coords 2913.785 32.873 3095.979
+  angles -5.578 -178.164 -4.076
+ }
+ {
+  coords 2909.263 37.657 3131.641
+  angles -3.952 -176.359 124.99
+ }
+ {
+  coords 2911.347 34.881 3117.623
+  angles -6.565 144.611 0.022
+ }
 }
 SCR_DestructibleBuildingEntity : "{0F5221CE10A609E5}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/CoastalBattery_USSR_01_tower_base.et" {
  coords 1663.782 48.202 1076.064
@@ -42,21 +64,60 @@ $grp GenericEntity : "{18D107DB09E20A36}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469
   coords 1685.009 -2.137 806.31
   angles 0 11.213 9.265
  }
+ {
+  coords 3020.853 52.615 2389.838
+  angles -2.888 -84.607 179.501
+ }
 }
 GenericEntity : "{190101E6E60E7C47}Prefabs/Props/Civilian/BeerBottle_01_empty_green.et" {
  coords 1227.361 1.031 3271.352
+}
+GenericEntity : "{1C2F0E1C8EDCBAC2}Prefabs/Structures/Signs/Military/SignMinefield_01/SignMinefield_01_base.et" {
+ coords 2951.751 26.395 2995.13
+ angles 0 118.398 0
 }
 GenericEntity : "{1C59F63E48272C0D}Prefabs/Props/Furniture/ChairIndustrial_01/ChairIndustrial_01.et" {
  coords 1222.074 0.939 3272.716
  angles 0 114.407 0
 }
+$grp GenericEntity : "{1D0B32AA80873228}Prefabs/Props/Wrecks/LAV25_wreck/LAV25_wreck.et" {
+ {
+  coords 2903.217 30.304 3058.037
+  angles -1.736 -170.129 -0.302
+ }
+ {
+  coords 2884.521 39.444 3157.688
+  angles 0.814 65.996 -102.332
+ }
+}
 StaticModelEntity : "{1DEC42524716D648}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/Dst/CoastalBattery_USSR_01_Ruin.et" {
  coords 1653.527 36.772 1012.682
  angles 5.692 0 -0.416
 }
-GenericEntity : "{25B265F3E7CBDFC8}Prefabs/Props/Wrecks/BMP1_wreck/BMP1_wreck.et" {
- coords 1593.695 0.507 858.061
- angles 0.529 84.015 19.818
+GenericEntity : "{1F3291C2A7E2BA00}Prefabs/Props/Wrecks/BRDM2_wreck/BRDM2_wreck_static.et" {
+ coords 3012.696 36.05 2512.175
+ angles -4.595 0 3.2
+}
+$grp GenericEntity : "{25B265F3E7CBDFC8}Prefabs/Props/Wrecks/BMP1_wreck/BMP1_wreck.et" {
+ {
+  coords 1593.695 0.507 858.061
+  angles 0.529 84.015 19.818
+ }
+ {
+  coords 3010.944 39.166 2489.275
+  angles -7.7 0 0
+  {
+   GenericEntity {
+    ID "662AB519E476772A"
+    coords 4.113 -2.145 2.745
+    angles -7.42 88.677 4.576
+   }
+  }
+ }
+}
+GenericEntity : "{2B24356C351A2538}Prefabs/Props/Wrecks/M113_wreck/M113_wreck.et" {
+ coords 2906.965 33.414 3101.314
+ angles -6.091 167.721 1.323
 }
 GenericEntity : "{2B26287DC5B7F9D0}Prefabs/Props/Industrial/ToolBox_01/ToolBox_01_red.et" {
  coords 1186.293 1.125 3292.834
@@ -101,10 +162,147 @@ $grp GenericEntity : "{388B774519BD6294}Prefabs/Props/Wrecks/T62_wreck/T62_wreck
   coords 1608.271 -1.239 831.845
   angles 18.876 15.337 -1.089
  }
+ {
+  coords 3016.531 32.586 2543.826
+  angles -6.07 13.653 0
+ }
+ {
+  coords 3034.768 29.483 2566.129
+  angles -7.095 30.66 -4.188
+ }
+ {
+  coords 3037.171 27.414 2585.43
+  angles -6.207 28.772 -1.707
+ }
+ {
+  coords 3059.078 24.247 2600.873
+ }
+ {
+  coords 3061.347 23.063 2619.985
+ }
+ {
+  coords 2935.775 29.208 3007.536
+  angles -3.816 80.079 -83.311
+ }
 }
 GenericEntity : "{3AFC5D02A6F56F5E}Prefabs/Compositions/Misc/SubCompositions/Furniture/Chair_NightStand_USSR_04.et" {
  coords 1222.392 0.944 3270.998
  angles 0 0 0
+}
+$grp GenericEntity : "{3BF82FD68BBC845C}Prefabs/Weapons/Explosives/Mine_M15AT/Mine_M15AT_base.et" {
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 3056.279 24.566 2604.806
+  angles -10.215 0 0
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 3054.285 24.997 2601.229
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 3052.619 24.474 2608.539
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 3051.948 24.821 2604.666
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 3054.969 24.315 2608.579
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 3054.18 24.55 2606.246
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 3053.688 24.874 2602.996
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 2939.821 27.41 3006.869
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 2942.947 27.229 3006.437
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 2941.337 27.253 3004.089
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 2938.401 27.416 3004.915
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 2943.652 27.082 3002.094
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 2943.336 27.143 3004.255
+ }
+ {
+  components {
+   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+    Enabled 0
+   }
+  }
+  coords 2945.507 27.043 3004.626
+ }
 }
 $grp GenericEntity : "{3C9119EDA99AAA76}Prefabs/Structures/Military/CamoNets/Soviet/CamoNet_Large_Top_Soviet.et" {
  {
@@ -123,8 +321,21 @@ StaticModelEntity : "{41CCD40548A3F72E}Prefabs/Props/Wrecks/ShipWreckMetal_02/Sh
  coords 1594.839 -1.53 838.863
  angles 5.271 0 0
 }
-GenericEntity : "{44277710A8E45F97}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469_wreck_rusty_static.et" {
- coords 1588.474 0.682 865.408
+$grp GenericEntity : "{44277710A8E45F97}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469_wreck_rusty_static.et" {
+ {
+  coords 1588.474 0.682 865.408
+ }
+ {
+  coords 3014.012 49.526 2403.108
+  angles -4.538 0 0
+ }
+ {
+  coords 3021.487 51.445 2395.8
+  angles -5.176 -39.995 -79.958
+ }
+}
+GenericEntity : "{45D056CC11985141}Prefabs/Props/Wrecks/S1203_wreck/S1203_wreck.et" {
+ coords 2903.692 37.2 3150.053
 }
 GenericEntity : "{47F1001F1E64E923}Prefabs/Props/Furniture/ChairDecorative_01/ChairDecorative_01.et" {
  coords 1222.867 0.945 3273.531
@@ -155,7 +366,7 @@ GenericEntity : "{4BC3BE99653BECCE}Prefabs/Props/Industrial/ToolBox_02/ToolBox_0
  angles 0 -74.993 0
 }
 StaticModelEntity : "{5608B9078BF2AC5A}Prefabs/Structures/Military/Fortifications/Dragontooth_01/Dragonsteeth_01_old_V1.et" {
- coords 1181.415 -0 3324.679
+ coords 1181.415 0 3324.679
 }
 $grp GenericEntity : "{56FFF0C990358ED2}Prefabs/Props/Wrecks/UAZ452_wreck/UAZ452_wreck_static.et" {
  {
@@ -170,9 +381,22 @@ $grp GenericEntity : "{56FFF0C990358ED2}Prefabs/Props/Wrecks/UAZ452_wreck/UAZ452
   coords 1551.164 -0.339 870.708
   angles 12.783 45.491 0.366
  }
+ {
+  coords 3012.609 52.175 2378.01
+ }
 }
 GenericEntity : "{627F29E940C7A12A}Prefabs/Props/Civilian/CarrierFood_01/CarrierFood_01.et" {
  coords 1223.64 0.937 3274.44
+}
+$grp GenericEntity : "{654B33C808C4D93E}Prefabs/Props/Wrecks/M151A2_wreck/M151A2_wreck_static.et" {
+ {
+  coords 2906.861 32.385 3093.642
+  angles -3.933 177.497 0.172
+ }
+ {
+  coords 2903.667 38.232 3150.341
+  angles 0 -0.28 0
+ }
 }
 $grp GenericEntity : "{6BDDFE9FA1D4B2F0}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469_wreck.et" {
  {
@@ -188,6 +412,10 @@ $grp GenericEntity : "{6BDDFE9FA1D4B2F0}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469
  {
   coords 1687.313 -2.161 811.138
  }
+}
+GenericEntity : "{6BE5C753730DBFED}Prefabs/Props/Wrecks/M923A1_wreck/M923A1_wreck_static.et" {
+ coords 2901.06 37.394 3157.542
+ angles -2.654 148.598 1.619
 }
 Vehicle UH1H1 : "{70BAEEFC2D3FEE64}Prefabs/Vehicles/Helicopters/UH1H/UH1H.et" {
  components {
@@ -232,17 +460,32 @@ GenericEntity : "{75D125481E2E0664}Prefabs/Compositions/Misc/SubCompositions/Dec
  coords 1186.262 1.125 3294.698
  angles 0 178.279 0
 }
-GenericEntity : "{75FEF1CA582431F3}Prefabs/Props/Wrecks/BTR70_Wreck/BTR70_wreck.et" {
- coords 1575.962 -0.522 849.256
- angles -5.913 0 0
+$grp GenericEntity : "{75FEF1CA582431F3}Prefabs/Props/Wrecks/BTR70_Wreck/BTR70_wreck.et" {
+ {
+  coords 1575.962 -0.522 849.256
+  angles -5.913 0 0
+ }
+ {
+  coords 3013.908 44.533 2448.122
+  angles -3.925 43.874 -2.559
+ }
+ {
+  coords 3005.081 39.547 2503.957
+  angles -7.038 -2.577 -150.566
+ }
 }
 SCR_DestructibleBuildingEntity : "{777E80AFDC98395B}Prefabs/Props/Wrecks/ShipWreckMetal_02/ShipWreckMetal_02_base.et" {
  coords 1544.249 -4.379 846.248
  angles 14.206 35.333 28.464
 }
-GenericEntity : "{7F29BE4FBFC98392}Prefabs/Props/Wrecks/UAZ452_wreck/UAZ452_wreck.et" {
- coords 1624.814 1.926 863.903
- angles -8.137 21.939 -12.277
+$grp GenericEntity : "{7F29BE4FBFC98392}Prefabs/Props/Wrecks/UAZ452_wreck/UAZ452_wreck.et" {
+ {
+  coords 1624.814 1.926 863.903
+  angles -8.137 21.939 -12.277
+ }
+ {
+  coords 3022.12 51.713 2383.957
+ }
 }
 GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DPF_Arsenal_Double_FIA.et" {
  coords 1147.868 1.058 3302.113
@@ -267,9 +510,15 @@ $grp GenericEntity : "{8FE6D62204173656}Prefabs/Props/Civilian/BeerBottle_01_gro
   coords 1222.292 0.942 3271.401
  }
 }
-GenericEntity : "{90299A76FC1AE10F}Prefabs/Props/Wrecks/T62_wreck/T62_wreck_turret.et" {
- coords 1633.763 1.007 841.917
- angles -9.71 8.999 -74.976
+$grp GenericEntity : "{90299A76FC1AE10F}Prefabs/Props/Wrecks/T62_wreck/T62_wreck_turret.et" {
+ {
+  coords 1633.763 1.007 841.917
+  angles -9.71 8.999 -74.976
+ }
+ {
+  coords 2927.576 28.256 3018.336
+  angles 7.916 0 0
+ }
 }
 StaticModelEntity : "{9639C7B3CF572320}Prefabs/Structures/Military/Fortifications/Dragontooth_01/Dragontooth_01_old_V2.et" {
  coords 1171.959 0 3324.617
@@ -299,6 +548,15 @@ SCR_DestructibleBuildingEntity : "{A964BB3CC1B5FF28}Prefabs/Structures/Military/
  coords 1202.706 -0.244 3431.96
  angles 0 -113.403 0
 }
+$grp GenericEntity : "{AB0A147B7BD27584}Prefabs/Compositions/Slotted/SlotFlatSmall/DPF_Antenna.et" {
+ {
+  coords 1672.46 4.028 894.801
+ }
+ {
+  coords 1103.343 0.731 3400.627
+  angles 0 141.94 0
+ }
+}
 StaticModelEntity : "{AC0063C9F547349D}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/Dst/CoastalBattery_USSR_01_tower_Ruin_base.et" {
  coords 1655.166 44.365 1030.985
  angles 0 -176.045 0
@@ -323,6 +581,24 @@ $grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural
  {
   coords 1699.135 -0.491 827.132
  }
+ {
+  coords 3017.048 52.079 2368.839
+  angles -4.21 0.566 -7.664
+ }
+ {
+  coords 3008.889 52.206 2360.653
+  angles -2.947 24.891 6.323
+ }
+}
+$grp GenericEntity : "{AE57C45CB32D6168}Prefabs/Props/Wrecks/M113_wreck/M113_wreck_static.et" {
+ {
+  coords 2908.247 31.813 3082.023
+  angles -3.178 171.503 -0.046
+ }
+ {
+  coords 2900.324 35.061 3118.78
+  angles -7.948 160.701 13.079
+ }
 }
 GenericEntity : "{B73423FE52121937}Prefabs/Props/Furniture/DeckChair_01/DeckChair_01_greenstripe.et" {
  coords 1224.173 0.937 3274.297
@@ -336,6 +612,16 @@ $grp SCR_DestructibleBuildingEntity : "{B770EA904C15D231}Prefabs/Props/Wrecks/Sh
  {
   coords 1696.767 -1.912 809.07
   angles 0 15.55 22.826
+ }
+}
+$grp GenericEntity : "{B90E5414AB7C325B}Prefabs/Props/Wrecks/BTR70_Wreck/BTR70_wreck_static.et" {
+ {
+  coords 3009.557 46.668 2428.771
+  angles -3.903 0 0
+ }
+ {
+  coords 3017.084 48.37 2414.489
+  angles -4.215 -53.838 0
  }
 }
 GenericEntity : "{BBBC235B9B053092}Prefabs/Props/Furniture/Armchair_02.et" {
@@ -374,9 +660,15 @@ GenericEntity : "{C452AB0C327C11D8}Prefabs/Props/Furniture/DeckChair_01/DeckChai
  coords 1227.255 0.988 3273.478
  angles 0 -119.62 0
 }
-GenericEntity : "{C707F02B5A64AA08}Prefabs/Props/Wrecks/BRDM2_wreck/BRDM2_wreck.et" {
- coords 1574.38 -0.929 838.889
- angles 8.856 0 0
+$grp GenericEntity : "{C707F02B5A64AA08}Prefabs/Props/Wrecks/BRDM2_wreck/BRDM2_wreck.et" {
+ {
+  coords 1574.38 -0.929 838.889
+  angles 8.856 0 0
+ }
+ {
+  coords 3006.905 41.421 2471.183
+  angles -5.973 0 0
+ }
 }
 GenericEntity : "{CCD0D67036621BE5}Prefabs/Structures/BuildingParts/Industrial/ToolRack_Filled_02.et" {
  coords 1186.925 2.786 3289.533
@@ -385,6 +677,73 @@ GenericEntity : "{CCD0D67036621BE5}Prefabs/Structures/BuildingParts/Industrial/T
 GenericEntity : "{CFB893B8084ECD2B}Prefabs/Props/Furniture/Armchair_01.et" {
  coords 1226.167 0.971 3274.068
  angles 0 -139.983 0
+}
+$grp GenericEntity : "{D0E4F05E07E40B24}Prefabs/Structures/Signs/Military/SignMinefield_01/SignMinefield_01.et" {
+ {
+  coords 3034.423 28.111 2580.263
+  angles 0 -158.261 0
+ }
+ {
+  coords 3045.486 27.295 2581.906
+  angles 0 -150.929 0
+ }
+ {
+  coords 3045.227 27.025 2586.079
+  angles 86.176 0 0
+ }
+ {
+  coords 3044.515 25.768 2599.463
+  angles 0 -149.288 0
+ }
+ {
+  coords 3051.3 25.692 2596.081
+  angles 0 -147.234 0
+ }
+ {
+  coords 3061.188 23.928 2609.173
+  angles 0 24.908 0
+ }
+ {
+  coords 3054.668 23.953 2613.666
+  angles 0 33.673 0
+ }
+ {
+  coords 2917.142 29.058 3024.572
+  angles 0 -56.644 0
+ }
+ {
+  coords 2913.327 29.016 3016.302
+  angles 0 -47.098 0
+ }
+ {
+  coords 2929.922 28.201 3017.326
+  angles 0 -55.013 0
+ }
+ {
+  coords 2929.216 27.979 3007.499
+  angles 0 -63.78 0
+ }
+ {
+  coords 2909.914 29.584 3033.686
+ }
+ {
+  coords 2902.662 29.805 3025.661
+ }
+ {
+  coords 2899.982 29.698 3036.695
+ }
+ {
+  coords 2958.067 26.275 3001.927
+  angles 0 117.882 0
+ }
+ {
+  coords 2949.991 26.877 3007.05
+  angles 0 118.204 0
+ }
+ {
+  coords 2941.611 27.111 2999.92
+  angles 0 106.822 0
+ }
 }
 $grp GenericEntity : "{D1B29F6467927156}Prefabs/Props/Civilian/GlassBeer_01/GlassBeer_01_base.et" {
  {
@@ -425,6 +784,40 @@ SCR_DestructibleBuildingEntity : "{E8C49FFC3417C2F3}Prefabs/Props/Wrecks/ShipWre
  coords 1585.91 -6.476 834.014
  angles 20.892 8.425 -47.865
 }
+GenericEntity : "{EB084C400AABD1D3}Prefabs/Props/Wrecks/M151A2_wreck/M151A2_wreck.et" {
+ coords 2901.996 37.154 3150.13
+ angles 1.113 175.056 12.652
+}
+$grp GenericEntity : "{EC13D4E934B2ADD8}Prefabs/Items/Demining/MineFlags/MineFlag_US.et" {
+ {
+  coords 2942.857 27.25 3006.167
+  angles 0 100.992 0
+ }
+ {
+  coords 2939.974 27.41 3007.086
+  angles 0 -61.396 0
+ }
+ {
+  coords 2938.457 27.419 3005.08
+  angles 0 112.955 0
+ }
+ {
+  coords 2945.31 27.048 3004.486
+  angles 0 110.752 0
+ }
+ {
+  coords 2943.203 27.14 3003.982
+  angles 0 127.347 0
+ }
+ {
+  coords 2943.686 27.086 3002.281
+  angles 0 -48.593 0
+ }
+ {
+  coords 2940.997 27.275 3004.017
+  angles 0 116.914 0
+ }
+}
 GenericEntity : "{EE22BB8259C1A594}Prefabs/Props/Furniture/Armchair_03.et" {
  coords 1225.853 0.819 3268.953
  angles 0 -25.761 0
@@ -447,4 +840,8 @@ GenericEntity : "{F6CB9F9497340046}PrefabLibrary/DefaultLibrary/Infrastructure/S
 GenericEntity : "{F7E3B5AB8E8D8B48}Prefabs/Props/Furniture/DeckChair_01/DeckChair_01_ochre.et" {
  coords 1227.019 0.985 3269.577
  angles 0 -47.733 0
+}
+GenericEntity : "{F9B96527E16549AB}Prefabs/Props/Wrecks/M998_wreck/M998_wreck_static.et" {
+ coords 2907.757 31.141 3073.451
+ angles -5.105 119.448 0.109
 }
