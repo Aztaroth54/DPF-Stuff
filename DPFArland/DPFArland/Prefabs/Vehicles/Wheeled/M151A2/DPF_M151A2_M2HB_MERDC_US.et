@@ -1,0 +1,26 @@
+Vehicle : "{F6B23D17D5067C11}Prefabs/Vehicles/Wheeled/M151A2/M151A2_M2HB.et" {
+ ID "44EC665ABD2FF04B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F23272F92CB89}" {
+     SourceMaterial "M151A2_Body"
+     AssignedMaterial "{8E56AB1F90705C7A}Assets/Vehicles/Wheeled/M151A2/Data/M151A2_Body_MERDC.emat"
+    }
+    MaterialAssignClass "{6B0F23272F92CB98}" {
+     SourceMaterial "M151A2_Body_int_EB6777DEDBC38FB3"
+     AssignedMaterial "{20D846F4C1EDAF65}Assets/Vehicles/Wheeled/M151A2/Data/M151A2_Body_MERDC_int.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#AR-Vehicle_M151A2_M2_Name"
+    m_Image "{762B063ADF33381F}UI/Textures/EditorPreviews/Vehicles/Wheeled/M151A2/M151A2_M2HB_MERDC.edds"
+    m_sFaction "US"
+    m_aAutoLabels +{
+    }
+   }
+  }
+ }
+}

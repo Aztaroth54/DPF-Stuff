@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1E58FA91A46588E6}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_Repair_FIA.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
