@@ -314,9 +314,6 @@ $grp GenericEntity : "{3C9119EDA99AAA76}Prefabs/Structures/Military/CamoNets/Sov
   angles 0 80.664 0
  }
 }
-Vehicle DPF_LAV25_MERDC_US1 : "{3CE00C59238A5D31}Prefabs/Vehicles/Wheeled/LAV25/DPF_LAV25_MERDC_US.et" {
- coords 1639.772 3.349 884.568
-}
 GenericEntity : "{3F23DA7ACAC0ED90}Prefabs/Props/Civilian/GlassBeer_01/GlassBeer_01.et" {
  coords 1222.5 1.444 3271.127
 }
