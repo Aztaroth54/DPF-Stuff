@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{9125A6B39DA2686B}Prefabs/Vehicles/Helicopters/Mi8MT/DPF_Mi8MT_USSR_CAM_Gunship_HE.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

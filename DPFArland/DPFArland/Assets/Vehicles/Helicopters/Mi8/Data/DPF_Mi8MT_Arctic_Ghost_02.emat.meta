@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C5C643E7D32DB1A8}Assets/Vehicles/Helicopters/Mi8/Data/DPF_Mi8MT_Arctic_Ghost_02.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}
