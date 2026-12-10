@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4F6229D5BD61BFFC}prefabs/Vehicules/Wheeled/M998/DPF_M997_Maxi_Ambulance_MERDC_US.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

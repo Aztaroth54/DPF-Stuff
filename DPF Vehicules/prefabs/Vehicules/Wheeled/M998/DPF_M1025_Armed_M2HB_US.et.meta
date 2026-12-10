@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4A7FB56FE6218ECA}prefabs/Vehicules/Wheeled/M998/DPF_M1025_Armed_M2HB_US.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

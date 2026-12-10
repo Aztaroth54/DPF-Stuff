@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3FEDFB0983C6D157}prefabs/Vehicules/Wheeled/M923A1/DPF_M923A1_Transport_Covered_MERDC_US.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

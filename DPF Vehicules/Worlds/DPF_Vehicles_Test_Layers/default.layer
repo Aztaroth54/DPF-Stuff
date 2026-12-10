@@ -1,0 +1,18 @@
+Vehicle Mi24P_Armed_B8V20A_X1 : "{2FA364D8E326CB3C}Prefabs/Vehicles/Helicopters/Mi24/Mi24P_Armed_B8V20A_X4.et" {
+ coords 4887.656 28.746 11959.485
+}
+Vehicle Mi24V_Armed_9M120_X1 : "{392760BB2457F661}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_Armed_9M120_X2.et" {
+ coords 4876.972 28.594 11924.548
+}
+Vehicle Mi24V_Armed_GUV8700_X1 : "{3A70C582A43B50C8}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_Armed_GUV8700_X2.et" {
+ coords 4859.035 28.594 11920.794
+}
+Vehicle Mi24V_Armed_BDZUMK_X1 : "{9CBF2E3809F1EC0C}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_Armed_BDZUMK_X6.et" {
+ coords 4869.073 28.594 11925.49
+}
+Vehicle Mi24P_Armed_GUV8700_X1 : "{B7446F42AC0063B8}Prefabs/Vehicles/Helicopters/Mi24/Mi24P_Armed_GUV8700_X2.et" {
+ coords 4896.821 28.594 11927.97
+}
+Vehicle Mi24V_Armed_R60_X1 : "{CABC7E8496E298F2}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_Armed_R60_X2.et" {
+ coords 4848.713 28.511 11917.563
+}
