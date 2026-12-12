@@ -93,6 +93,20 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
         SCR_EntityCatalogEntry "{6ACD438FEFE1DED0}" {
          m_bEnabled 0
         }
+        SCR_EntityCatalogEntry "{6ACBB21223E213D1}" {
+         m_aEntityDataList {
+          SCR_EntityCatalogSpawnerData "{6ACBB212AF5E4A5D}" {
+           m_eSlotTypes 48
+          }
+         }
+        }
+        SCR_EntityCatalogEntry "{6ACDCB1373597CF6}" {
+         m_aEntityDataList {
+          SCR_EntityCatalogSpawnerData "{6ACD740E37969946}" {
+           m_eSlotTypes VEHICLE_LARGE
+          }
+         }
+        }
         SCR_EntityCatalogEntry "{652B118DD6BECE00}" {
          m_bEnabled 0
         }
@@ -292,11 +306,11 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     }
    }
    m_aStartingVehicles {
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{A1B42427DEFC20E4}Prefabs/Vehicles/Wheeled/UAZ469/DPF_UAZ469_USSR_CAM.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
+    "{A1B42427DEFC20E4}DPFvehicule/DPFUAZ469_USSR_CAM.et"
    }
   }
   SCR_CampaignFaction "{50B30C3ADB052C80}" {
@@ -663,11 +677,11 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     }
    }
    m_aStartingVehicles {
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{42671D7B487713AF}Prefabs/Vehicles/Wheeled/M998/DPFM998_US_CAM_transport_Accessoires.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
+    "{42671D7B487713AF}DPFvehicule/DPFM998_US_CAM_transport_Accessoires.et"
    }
   }
  }
@@ -3660,7 +3674,7 @@ GenericEntity : "{8088790C2D455045}Prefabs/Structures/Military/CamoNets/Soviet/C
  coords 2526.497 143.906 2270.973
  angles 0 14 0
 }
-GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DPF_Arsenal_Double_FIA.et" {
+GenericEntity : "{820F21FDCD2A1110}DPFArland/Prefabs/Compositions/Slotted/SlotFlatSmall/DPF_Arsenal_Double_FIA.et" {
  coords 1621.887 4.991 923.656
  angles -3.563 -173.054 0
  {
