@@ -191,116 +191,46 @@ GenericEntity : "{3AFC5D02A6F56F5E}Prefabs/Compositions/Misc/SubCompositions/Fur
 }
 $grp GenericEntity : "{3BF82FD68BBC845C}Prefabs/Weapons/Explosives/Mine_M15AT/Mine_M15AT_base.et" {
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 3056.279 24.566 2604.806
   angles -10.215 0 0
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 3054.285 24.997 2601.229
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 3052.619 24.474 2608.539
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 3051.948 24.821 2604.666
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 3054.969 24.315 2608.579
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 3054.18 24.55 2606.246
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 3053.688 24.874 2602.996
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 2939.821 27.41 3006.869
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 2942.947 27.229 3006.437
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 2941.337 27.253 3004.089
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 2938.401 27.416 3004.915
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 2943.652 27.082 3002.094
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 2943.336 27.143 3004.255
  }
  {
-  components {
-   SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
-    Enabled 0
-   }
-  }
   coords 2945.507 27.043 3004.626
  }
 }

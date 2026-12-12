@@ -82,21 +82,592 @@ ScriptedChatEntity : "{536D80EB494DDC43}Prefabs/MP/Campaign/CampaignMPChatEntity
 SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}Prefabs/MP/Campaign/CampaignOriginalFactionManager.et" {
  Factions {
   SCR_CampaignFaction "{50B30C3AF4BFD934}" {
+   m_aEntityCatalogs {
+    SCR_EntityCatalogMultiList "{5C9E82F285C09E24}" {
+     m_aMultiLists {
+      SCR_EntityCatalogMultiListEntry "{605697836F02AFD9}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{652707EC8B4F0139}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6ACD438FEFE1DED0}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{652B118DD6BECE00}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6B173AE8D8EE4E92}" {
+         m_sEntityPrefab "{1271E022037FF40E}prefabs/Vehicles/Tracked/M2A2/M2A2_BUSK_Base_USSR.et"
+         m_aEntityDataList {
+          SCR_EntityCatalogSpawnerData "{6B173AE81F3A831D}" {
+           m_eSlotTypes VEHICLE_MEDIUM
+          }
+          SCR_EntityCatalogEditorData "{6B173AEF40D8F80F}" {
+           m_eValidEditorModes 33
+          }
+         }
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{605697836CAAD3A0}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{60C3186F9AF00BEA}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{627C9145E4844787}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B10747441A3F3D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{630A1A7A6544E0A2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{630A1A7A6A65CB50}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65B11D63F5516D1E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{630A1A7A55D78C44}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{6A585DFB3FF2BE91}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{6A566B1CD6C072F9}" {
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C07336}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C7C62A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C75F4A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C76F8D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C76F8A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C6DA7A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA3EF83971}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA307FAD16}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA33514E8A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA2B15F837}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA2A1EB24B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA25286DD4}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{6A585DFB3DD82E58}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{623E4AB41A93614B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FECE347E9769B9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FECE34706C45BB}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FECE347FDD257B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01C52783A6}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01E292BFB7}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{623E4AB4076B5263}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01E4401901}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01D69CA06A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01D06E2578}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01D3EA267F}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{D2C2A1F016FE63A0}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{69DE97E1D59937F4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A4F452932B6D8BE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A4F45292F346607}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{72F2423D65CAA008}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{632B3EACF11E361A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6290B1E81BF6BF0C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62A713CDB22C1B65}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{687B1DC8BAF48BFA}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65AF4B4C3A36C99F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62A713CDA075B00E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6518C7E24067941C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{632ABC7B9E232C32}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64DCBC566234FCAE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65AF4B4C18AC8A81}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{FE0E6DECCDA8C3C6}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{65F80394ABEB9ACC}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F80394A4A29CF2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F80394A1F4981A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F80394A36EA63B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F803949CD64874}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F8039498C87046}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F8039495ECEAFD}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F8039496EDB166}" {
+         m_bEnabled 0
+        }
+       }
+      }
+     }
+    }
+   }
    m_aStartingVehicles {
-    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
-    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
-    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
-    "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
-    "{A1B42427DEFC20E4}DPFvehicule/DPFUAZ469_USSR_CAM.et"
+    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
+    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
+    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
+    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
+    "{A1B42427DEFC20E4}Prefabs/Vehicles/Wheeled/UAZ469/DPF_UAZ469_USSR_CAM.et"
    }
   }
   SCR_CampaignFaction "{50B30C3ADB052C80}" {
+   m_aEntityCatalogs {
+    SCR_EntityCatalogMultiList "{5C9E82F29B327997}" {
+     m_aMultiLists {
+      SCR_EntityCatalogMultiListEntry "{60569780DE4EE17A}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{6484BA2451EAD6CE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6484EB5D58547F8C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{652B36FB5E0FCA39}" {
+        }
+        SCR_EntityCatalogEntry "{652B36FB5FB2E3EF}" {
+        }
+        SCR_EntityCatalogEntry "{6AE8D2CA61562960}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6AC72967D3EB6804}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{61F32ECF448700F4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{61F32ECF4513DC63}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{60569780DC27DDBC}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{60C3186FC18A1A22}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{627C91450E3D412F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{627C914502B929C7}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64B4BCCFB5963A3C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64B4BCCFB7C4CD54}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{66DAD4456F38FC99}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{685F298AAF056F04}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{816BFA12B10869E9}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{64D864B37C6E985E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D864B35B794DA8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D864B34A80BE73}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692920478A3}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256928EA45BEC}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569006913367}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692F5215CC2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692F0365FF9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692F37BFCC4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692EDB5FF9E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692ECA98631}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{B659B71A26B5C1E7}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{69825692E04368B1}" {
+        }
+        SCR_EntityCatalogEntry "{69825692D5ED7FE5}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692D4FB6869}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692D73F379E}" {
+        }
+        SCR_EntityCatalogEntry "{69825692D66821C2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692CA984C25}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692C0BEF90A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256923B9D3321}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256923414272F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569235C7F184}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256923AF57320}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569219922479}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256921AAC3BE9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256921B91D556}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569218916700}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256920B09BD8D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569204CDDFD8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569206D38627}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569207C55092}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569205D66E42}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256931A46CB3A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256930DA9E41E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256930D4CD134}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256931066BEA6}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569313533E22}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256937893CA3A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825693746A24D2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825693771AD251}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256936930C27B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825693686E4A7F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256934140E9DD}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690BC12A80F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569090DCDDDF}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256909E828BF5}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569098B0A4DB}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690999288D8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690882B1A3D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256908BDE6562}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256908A354AAE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690852D3F4E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F5B9B53C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F08E1EE4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F3A2BB85}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F2F4C61C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690EDD0D1B6}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{B26984AF4E14CBCD}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{63106176246E1DCA}" {
+        }
+        SCR_EntityCatalogEntry "{631061760764F1F0}" {
+        }
+        SCR_EntityCatalogEntry "{6310617601F9D74C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6477546EF010635C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6477546EF2D4C111}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6477546EF3C50E02}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{1EA1D4B8B0C8D1AD}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{64D93152D614DEDE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152C9319825}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152C860054F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152CB4A1205}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152CB9C147D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152CAF3E729}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{F1140806534EA58A}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{65282117269ED2E0}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A36048365F27A73}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65282117508D5AEA}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6528211753273941}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65282117501E20F3}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{F6CB44B9F9EA7C51}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{0BB6BA7E79837264}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{6947A3D8C99130B0}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{6323328FB5180305}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6323328FBE6D736A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65CE44D0D02CFC4A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{652604B838294BBD}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{A49BE32CE2C497B1}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{69C223791CBFE43F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69C223790CAB22D8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65CE44D07019303F}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{580F681A129F50F5}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{68B8C2B563810D10}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{F9A7B522F1ED8C36}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{629EFC7206137383}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{629EFC720467968B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{629AC41623B6CAB9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62AEBE4EA5FBF967}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62AEBE4EAA104493}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B3432B931CB167}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B0FD8D988BDE0D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B3432B994FD679}" {
+         m_bEnabled 0
+        }
+       }
+      }
+     }
+    }
+   }
    m_aStartingVehicles {
-    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
-    "{42671D7B487713AF}DPFvehicule/DPFM998_US_CAM_transport_Accessoires.et"
+    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
+    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
+    "{42671D7B487713AF}Prefabs/Vehicles/Wheeled/M998/DPFM998_US_CAM_transport_Accessoires.et"
    }
   }
  }
