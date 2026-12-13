@@ -7,8 +7,15 @@ Vehicle Mi24V_Armed_9M120_X1 : "{392760BB2457F661}Prefabs/Vehicles/Helicopters/M
 Vehicle Mi24V_Armed_GUV8700_X1 : "{3A70C582A43B50C8}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_Armed_GUV8700_X2.et" {
  coords 4859.035 28.594 11920.794
 }
+GenericEntity : "{5023B45AFB558D48}Prefabs/Weapons/Misc/SpectrumDevice/Device_SpectrumDevice_ion.et" {
+ coords 6098.756 160.098 6305.577
+ scale 0.86
+}
 Vehicle Mi24V_Armed_BDZUMK_X1 : "{9CBF2E3809F1EC0C}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_Armed_BDZUMK_X6.et" {
  coords 4869.073 28.594 11925.49
+}
+GenericEntity : "{9F6BD5440120D0EA}Prefabs/Items/Equipment/Backpacks/FILBE_Backpack_Radio.et" {
+ coords 6097.414 158.842 6299.957
 }
 Vehicle Mi24P_Armed_GUV8700_X1 : "{B7446F42AC0063B8}Prefabs/Vehicles/Helicopters/Mi24/Mi24P_Armed_GUV8700_X2.et" {
  coords 4896.821 28.594 11927.97

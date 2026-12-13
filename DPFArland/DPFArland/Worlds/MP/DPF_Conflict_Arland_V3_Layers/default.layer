@@ -312,6 +312,7 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
     "{A1B42427DEFC20E4}DPFvehicule/DPFUAZ469_USSR_CAM.et"
    }
+   m_BaseBuildingSupplyDepot "{69F179CCDA5BE533}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyStorage_S_USSR_01.et"
   }
   SCR_CampaignFaction "{50B30C3ADB052C80}" {
    m_aEntityCatalogs {
@@ -683,6 +684,10 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
     "{42671D7B487713AF}DPFvehicule/DPFM998_US_CAM_transport_Accessoires.et"
    }
+   m_BaseBuildingSupplyDepot "{94D9E9B690F98756}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_US_01.et"
+  }
+  SCR_CampaignFaction "{56F0C3A6336375DC}" {
+   m_bIsPlayable 0
   }
  }
 }

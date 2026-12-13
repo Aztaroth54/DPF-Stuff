@@ -1,0 +1,15 @@
+MatPBRDecal {
+ Color 1 1 1 1
+ SortBias 1
+ CastShadow 0
+ DisablePriorityProbes 1
+ AlphaTest 0.3
+ BlendMode AlphaBlend
+ RoughnessScale 1.2
+ MetalnessScale 0
+ AOScale 1.2
+ CavityFromAO 1
+ BCRMap "{22FA5A731C7E9538}Assets/Vehicles/Helicopters/Mi8/Data/DPF_Arctic_Ghost_Logo_BCR.edds"
+ OpacityMap "{250DA14E773D971B}Assets/Vehicles/Helicopters/Mi8/Data/DPF_Arctic_Ghost_Logo_A.edds"
+ NMOMap "{1A22E1E1C509C7A6}Assets/Vehicles/Helicopters/Mi8/Data/DPF_Arctic_Ghost_Logo_NMO.edds"
+}

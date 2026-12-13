@@ -82,6 +82,229 @@ ScriptedChatEntity : "{536D80EB494DDC43}Prefabs/MP/Campaign/CampaignMPChatEntity
 SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}Prefabs/MP/Campaign/CampaignOriginalFactionManager.et" {
  Factions {
   SCR_CampaignFaction "{50B30C3AF4BFD934}" {
+   m_aEntityCatalogs {
+    SCR_EntityCatalogMultiList "{5C9E82F285C09E24}" {
+     m_aMultiLists {
+      SCR_EntityCatalogMultiListEntry "{605697836F02AFD9}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{652707EC8B4F0139}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6ACD438FEFE1DED0}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6ACBB21223E213D1}" {
+         m_aEntityDataList {
+          SCR_EntityCatalogSpawnerData "{6ACBB212AF5E4A5D}" {
+           m_eSlotTypes 48
+          }
+         }
+        }
+        SCR_EntityCatalogEntry "{6ACDCB1373597CF6}" {
+         m_aEntityDataList {
+          SCR_EntityCatalogSpawnerData "{6ACD740E37969946}" {
+           m_eSlotTypes VEHICLE_LARGE
+          }
+         }
+        }
+        SCR_EntityCatalogEntry "{652B118DD6BECE00}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6B173AE8D8EE4E92}" {
+         m_sEntityPrefab "{1271E022037FF40E}prefabs/Vehicles/Tracked/M2A2/M2A2_BUSK_Base_USSR.et"
+         m_aEntityDataList {
+          SCR_EntityCatalogSpawnerData "{6B173AE81F3A831D}" {
+           m_eSlotTypes VEHICLE_MEDIUM
+          }
+          SCR_EntityCatalogEditorData "{6B173AEF40D8F80F}" {
+           m_eValidEditorModes 33
+          }
+         }
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{605697836CAAD3A0}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{60C3186F9AF00BEA}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{627C9145E4844787}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B10747441A3F3D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{630A1A7A6544E0A2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{630A1A7A6A65CB50}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65B11D63F5516D1E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{630A1A7A55D78C44}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{6A585DFB3FF2BE91}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{6A566B1CD6C072F9}" {
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C07336}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C7C62A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C75F4A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C76F8D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C76F8A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A566B1CD6C6DA7A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA3EF83971}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA307FAD16}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA33514E8A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA2B15F837}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA2A1EB24B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A5EAAAA25286DD4}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{6A585DFB3DD82E58}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{623E4AB41A93614B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FECE347E9769B9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FECE34706C45BB}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FECE347FDD257B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01C52783A6}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01E292BFB7}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{623E4AB4076B5263}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01E4401901}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01D69CA06A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01D06E2578}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64FD0B01D3EA267F}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{D2C2A1F016FE63A0}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{69DE97E1D59937F4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A4F452932B6D8BE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A4F45292F346607}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{72F2423D65CAA008}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{632B3EACF11E361A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6290B1E81BF6BF0C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62A713CDB22C1B65}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{687B1DC8BAF48BFA}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65AF4B4C3A36C99F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62A713CDA075B00E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6518C7E24067941C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{632ABC7B9E232C32}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64DCBC566234FCAE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65AF4B4C18AC8A81}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{FE0E6DECCDA8C3C6}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{65F80394ABEB9ACC}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F80394A4A29CF2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F80394A1F4981A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F80394A36EA63B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F803949CD64874}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F8039498C87046}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F8039495ECEAFD}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65F8039496EDB166}" {
+         m_bEnabled 0
+        }
+       }
+      }
+     }
+    }
+   }
    m_aStartingVehicles {
     "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
     "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
@@ -89,15 +312,382 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     "{BC9049451A485739}DPFvehicule/DPFUral4320_USSR_CAM_transport.et"
     "{A1B42427DEFC20E4}DPFvehicule/DPFUAZ469_USSR_CAM.et"
    }
+   m_BaseBuildingSupplyDepot "{69F179CCDA5BE533}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyStorage_S_USSR_01.et"
   }
   SCR_CampaignFaction "{50B30C3ADB052C80}" {
+   m_aEntityCatalogs {
+    SCR_EntityCatalogMultiList "{5C9E82F29B327997}" {
+     m_aMultiLists {
+      SCR_EntityCatalogMultiListEntry "{60569780DE4EE17A}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{6484BA2451EAD6CE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6484EB5D58547F8C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{652B36FB5E0FCA39}" {
+        }
+        SCR_EntityCatalogEntry "{652B36FB5FB2E3EF}" {
+        }
+        SCR_EntityCatalogEntry "{6AE8D2CA61562960}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6AC72967D3EB6804}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{61F32ECF448700F4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{61F32ECF4513DC63}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{60569780DC27DDBC}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{60C3186FC18A1A22}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{627C91450E3D412F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{627C914502B929C7}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64B4BCCFB5963A3C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64B4BCCFB7C4CD54}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{66DAD4456F38FC99}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{685F298AAF056F04}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{816BFA12B10869E9}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{64D864B37C6E985E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D864B35B794DA8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D864B34A80BE73}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692920478A3}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256928EA45BEC}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569006913367}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692F5215CC2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692F0365FF9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692F37BFCC4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692EDB5FF9E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692ECA98631}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{B659B71A26B5C1E7}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{69825692E04368B1}" {
+        }
+        SCR_EntityCatalogEntry "{69825692D5ED7FE5}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692D4FB6869}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692D73F379E}" {
+        }
+        SCR_EntityCatalogEntry "{69825692D66821C2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692CA984C25}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825692C0BEF90A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256923B9D3321}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256923414272F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569235C7F184}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256923AF57320}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569219922479}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256921AAC3BE9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256921B91D556}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569218916700}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256920B09BD8D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569204CDDFD8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569206D38627}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569207C55092}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569205D66E42}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256931A46CB3A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256930DA9E41E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256930D4CD134}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256931066BEA6}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569313533E22}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256937893CA3A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825693746A24D2}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825693771AD251}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256936930C27B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825693686E4A7F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256934140E9DD}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690BC12A80F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569090DCDDDF}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256909E828BF5}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6982569098B0A4DB}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690999288D8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690882B1A3D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256908BDE6562}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{698256908A354AAE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690852D3F4E}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F5B9B53C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F08E1EE4}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F3A2BB85}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690F2F4C61C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69825690EDD0D1B6}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{B26984AF4E14CBCD}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{63106176246E1DCA}" {
+        }
+        SCR_EntityCatalogEntry "{631061760764F1F0}" {
+        }
+        SCR_EntityCatalogEntry "{6310617601F9D74C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6477546EF010635C}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6477546EF2D4C111}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6477546EF3C50E02}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{1EA1D4B8B0C8D1AD}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{64D93152D614DEDE}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152C9319825}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152C860054F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152CB4A1205}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152CB9C147D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{64D93152CAF3E729}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{F1140806534EA58A}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{65282117269ED2E0}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6A36048365F27A73}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65282117508D5AEA}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6528211753273941}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65282117501E20F3}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{F6CB44B9F9EA7C51}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{0BB6BA7E79837264}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{6947A3D8C99130B0}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{6323328FB5180305}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6323328FBE6D736A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65CE44D0D02CFC4A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{652604B838294BBD}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{A49BE32CE2C497B1}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{69C223791CBFE43F}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{69C223790CAB22D8}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{65CE44D07019303F}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{580F681A129F50F5}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{68B8C2B563810D10}" {
+         m_bEnabled 0
+        }
+       }
+      }
+      SCR_EntityCatalogMultiListEntry "{F9A7B522F1ED8C36}" {
+       m_aEntities {
+        SCR_EntityCatalogEntry "{629EFC7206137383}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{629EFC720467968B}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{629AC41623B6CAB9}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62AEBE4EA5FBF967}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62AEBE4EAA104493}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B3432B931CB167}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B0FD8D988BDE0D}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{62B3432B994FD679}" {
+         m_bEnabled 0
+        }
+       }
+      }
+     }
+    }
+   }
    m_aStartingVehicles {
     "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
     "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
     "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
     "{DEC5D6D2FFA9A89F}DPFvehicule/DPFM923A1_transport_MERDC.et"
-    "{5284CBD4AC71712D}DPFvehicule/DPFM998_US_CAM_transport.et"
+    "{42671D7B487713AF}DPFvehicule/DPFM998_US_CAM_transport_Accessoires.et"
    }
+   m_BaseBuildingSupplyDepot "{94D9E9B690F98756}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_US_01.et"
+  }
+  SCR_CampaignFaction "{56F0C3A6336375DC}" {
+   m_bIsPlayable 0
   }
  }
 }
@@ -1118,20 +1708,20 @@ GenericEntity : "{013297BA01640EB9}Prefabs/Props/Garbage/Military/Ammo/GarbageAm
 }
 $grp GenericEntity : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau Reglement.et" {
  {
-  coords 1622.008 4.326 915.715
-  angles 0 97.286 0
+  coords 1627.478 4.742 919.584
+  angles 0 -136.71 0
  }
  {
-  coords 1620.618 4.318 915.94
-  angles 0 -82.313 0
+  coords 1615.308 4.742 921.794
+  angles 0 149.906 0
  }
  {
-  coords 1157.371 1.156 3294.987
-  angles 0 89.828 0
+  coords 1150.311 1.156 3308.771
+  angles 0 121.36 0
  }
  {
-  coords 1156.064 1.156 3294.981
-  angles 0 -89.276 0
+  coords 1149.997 1.156 3295.76
+  angles 0 61.274 0
  }
 }
 $grp GenericEntity : "{09990A01FAB36C84}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/USSR/EquipmentBoxStack_USSR_01_V2.et" {
@@ -2902,16 +3492,6 @@ $grp GenericEntity : "{7492BAA88AFCEDCE}Prefabs/Compositions/Slotted/SlotFlatSma
   angles 0 -172.707 0
   {
    GenericEntity {
-    ID "5CCCBED96B5A2281"
-    coords -3.769 0.133 -0.535
-    angles -0.818 -100.421 1.532
-   }
-   GenericEntity {
-    ID "5CCCBED96B5A22B1"
-    coords 2.384 0.342 -0.556
-    angles -2.388 -81.506 2.78
-   }
-   GenericEntity {
     ID "5CD2AC4CE7DAAB51"
     coords -3.198 0.107 -4.1
     angles 0 92.846 0
@@ -3027,6 +3607,12 @@ $grp GenericEntity : "{78E7F5C4FFC687D5}Prefabs/MP/Campaign/SupplyDepots/SupplyC
  {
   coords 2325.037 66 1710.138
   angles 0 33.85 0
+  {
+   GenericEntity {
+    ID "5DCAAA1A0B7BCA47"
+    coords 2.548 0.01 -4.183
+   }
+  }
  }
 }
 GenericEntity : "{795552B887CD50E7}Prefabs/Props/Industrial/ConcretePanel_01_stack.et" {
@@ -3092,6 +3678,362 @@ $grp GenericEntity : "{7C85836D444E3797}Prefabs/Compositions/Slotted/SlotRoadMed
 GenericEntity : "{8088790C2D455045}Prefabs/Structures/Military/CamoNets/Soviet/CamoNet_Small_Top_Soviet.et" {
  coords 2526.497 143.906 2270.973
  angles 0 14 0
+}
+GenericEntity : "{820F21FDCD2A1110}DPFArland/Prefabs/Compositions/Slotted/SlotFlatSmall/DPF_Arsenal_Double_FIA.et" {
+ coords 1621.887 4.991 923.656
+ angles -3.563 -173.054 0
+ {
+  GenericEntity {
+   ID "6B0AA1092BA6FCE1"
+   coords 2.287 0 -1.197
+   {
+    GenericEntity {
+     ID "5D3D2291493A178B"
+     coords 1.174 0.1 2.961
+     angles 0 -19.416 0
+    }
+    GenericEntity {
+     ID "5D1EB457A6B5F82D"
+     coords -1.939 0 2.982
+     angles 0 -18.823 0
+    }
+    GenericEntity {
+     ID "5D1EB457A6B5F86B"
+     coords -1.093 1.094 -2.945
+     angles 5.912 -159.54 -15.435
+    }
+    GenericEntity {
+     ID "5D1EB457A6B587DD"
+     coords -2.024 0 -3.049
+     angles 11.256 -130.992 0
+    }
+    GenericEntity {
+     ID "5D1EB457A6B587E0"
+     coords -2.189 0.066 1.912
+     angles 22.423 -102.915 -4.999
+    }
+    GenericEntity {
+     ID "5D1EB457A6B5F830"
+     coords 1.966 0 -2.622
+     angles 0 113.091 0
+    }
+    GenericEntity {
+     ID "5D1EB457A6B5F864"
+     coords -1.423 0 -3.278
+     angles 0 -172.294 0
+    }
+    GenericEntity {
+     ID "5D3D2291493A17F5"
+     coords -1.006 0.09 2.969
+     angles 0 -42.153 0
+    }
+    GenericEntity {
+     ID "5D1EB457A6B5F816"
+     coords -1.06 1.357 1.6
+     angles 54.375 -95.738 6.781
+    }
+    GenericEntity {
+     ID "5D1EB457A6B58796"
+     coords -2.409 0 -1.706
+     angles 31.563 -90 0
+    }
+    GenericEntity {
+     ID "5D371ACA25245B28"
+     coords 0.158 0.088 3.033
+     angles 0 -4.825 0
+    }
+    GenericEntity {
+     ID "5D82CDCB07516141"
+     coords -0.104 0.1 1.566
+     {
+      GenericEntity {
+       ID "5D829951A03CFEF5"
+       coords -1.009 -0.001 0.156
+       angles 0 88.496 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFECA"
+       coords 0.148 -0.001 -2.453
+       angles 0 -89.634 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFECE"
+       coords 0.841 -0.001 -1.002
+       angles 0 -89.634 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFECF"
+       coords -0.66 -0.001 -1.057
+       angles 0 179.689 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFEC3"
+       coords 1.205 -0.011 -3.734
+       angles 0 -90 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFEC8"
+       coords -0.925 -0.011 -2.209
+       angles 0 90 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFEF2"
+       coords 1.193 -0.011 0.098
+       angles 0 -90 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFEC4"
+       coords 1.226 -0.001 -2.387
+       angles 0 90 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFEC6"
+       coords -1.039 -0.001 -3.506
+       angles 0 -90 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFEC1"
+       coords 0.095 0.005 -3.895
+       angles 0 2.412 0
+      }
+      GenericEntity {
+       ID "5D829951A03CFEF6"
+       coords 0.178 0.005 0.373
+       angles 0 -90 0
+      }
+     }
+    }
+    GenericEntity {
+     ID "5D1EB457A6B587C1"
+     coords 1.916 0 -3.83
+     angles 0 65.966 0
+    }
+    GenericEntity {
+     ID "5D1EB451598085E7"
+     coords 0 0.691 -3.006
+     angles 0 -90 -85.518
+    }
+    GenericEntity {
+     ID "5D1EB457A6B587F1"
+     coords 2.229 0 -0.732
+     angles 35.37 90.552 0.32
+    }
+    GenericEntity {
+     ID "5D1EB457A6B5F801"
+     coords 0.403 1.656 -0.625
+     angles 0 0 10.716
+    }
+    StaticModelEntity {
+     ID "5D1EB451598085DC"
+     coords 0 0 0
+     {
+      GenericEntity {
+       ID "5A532DC5A0F2DE6E"
+       coords 0 0.1 0
+      }
+     }
+    }
+   }
+  }
+  GenericEntity {
+   ID "6B0AA1092BA6FCF7"
+   coords -0.321 0 2.239
+   angles 0.653 1.876 0.729
+  }
+  GenericEntity {
+   ID "6B0AA1092BA6FCF4"
+   coords -2.719 0 -1.181
+   angles 1.01 -0.007 0.123
+   {
+    GenericEntity {
+     ID "5D1EB44825E2CA6E"
+     coords 2.035 0.025 3.083
+     angles 0 -3.124 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CAF1"
+     coords -1.422 1.2 2.649
+     angles 52.693 -73.903 12.928
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CB31"
+     coords 0.309 1.775 2.14
+     angles 71.106 0 -90
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CA4A"
+     coords 0.959 0 -3.182
+     angles 0 180 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CA84"
+     coords -2.024 0.304 -0.434
+     angles 25.739 -102.161 -26.393
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CAAB"
+     coords -2.255 0 -1.138
+     angles 28.289 -90 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CAC7"
+     coords 1.421 1.237 1.928
+     angles 54.06 89.947 11.431
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CB20"
+     coords 0.078 1.757 2.288
+     angles 89.98 158.715 -89.955
+    }
+    GenericEntity {
+     ID "5D371ACA12DB6B57"
+     coords 0.013 0.07 3.027
+     angles 0 0.037 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CA5A"
+     coords 1.485 0 -3.167
+     angles 0 180 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CA97"
+     coords 2.149 0.132 0.479
+     angles 22.991 106.329 6.528
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CAD3"
+     coords 1.442 1.136 -0.596
+     angles 57.373 107.26 -70.969
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CAE7"
+     coords -1.323 1.203 -0.235
+     angles 47.43 -87.736 -11.156
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CA7B"
+     coords 2.322 0.18 -2.198
+     angles 37.921 90 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2C9CC"
+     coords -1.688 -0.414 -3.241
+     angles 0 180 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2C9D8"
+     coords -2.182 -0.414 1.384
+     angles 13.599 -90 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2C9E5"
+     coords 2.333 0 2.424
+     angles 28.921 90 0
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CA01"
+     coords 2.202 0 -3.67
+     angles 0 49.415 0
+    }
+    GenericEntity {
+     ID "5D82CDCB4B81A9BC"
+     coords -0.06 0.1 2.244
+     {
+      GenericEntity {
+       ID "5D82CDCB5CD07A41"
+       coords 1.234 0 -4.334
+       angles 0 -90 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A44"
+       coords -1.044 0 -4.028
+       angles 0 90 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A75"
+       coords -1.046 0 -2.806
+       angles 0 90 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A70"
+       coords 0.921 0 -0.326
+       angles 0 93.052 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A71"
+       coords -0.093 0 -0.248
+       angles 0 -88.211 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A72"
+       coords -0.005 0 -2.894
+       angles 0 -88.211 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A48"
+       coords 1.005 0 -2.85
+       angles 0 -95.746 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A49"
+       coords -1.095 0 -0.272
+       angles 0 -90 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A4F"
+       coords 0.856 0 -1.547
+       angles 0 180 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A47"
+       coords 0.139 0 -4.222
+       angles 0 -178.933 0
+      }
+      GenericEntity {
+       ID "5D82CDCB5CD07A4A"
+       coords -0.332 0 -1.53
+       angles 0 -90.851 0
+      }
+     }
+    }
+    GenericEntity {
+     ID "5D1EB451168E769D"
+     coords 0.042 0.689 -2.988
+     angles 0 -90 -86.177
+    }
+    GenericEntity {
+     ID "5D1EB44825E2CA2B"
+     coords 0.068 1.733 -2.479
+     angles 0 -89.579 0
+    }
+    StaticModelEntity {
+     ID "5D1EB451168E76CA"
+     coords 0 0 0
+     {
+      GenericEntity {
+       ID "5A532DC5A0F2DE6E"
+       coords 0 0.1 0
+      }
+     }
+    }
+   }
+  }
+  GenericEntity {
+   ID "6B0AA1092BA6FCFE"
+   coords 1.474 0.1 -4.832
+   angles 0 86.399 0
+  }
+  GenericEntity {
+   ID "6B0AA1092BA6DB36"
+   coords -6.431 0 0.935
+   angles 0 -97.71 0
+  }
+  GenericEntity {
+   ID "6B0AA1092BA6DB37"
+   coords 5.949 0 1.475
+   angles 0 -99.26 0
+  }
+ }
 }
 $grp GenericEntity : "{83A10E8547281E58}Prefabs/Compositions/Slotted/SlotRoadSmall/Barricade_S_USSR_01.et" {
  {
@@ -3276,6 +4218,11 @@ GenericEntity : "{910424AC5CABE800}Prefabs/Props/Garbage/Bins/BinInterior_01_red
 }
 $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPatrolSpawnpoint_FIA.et" {
  {
+  components {
+   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+    Enabled 0
+   }
+  }
   coords 1991.443 7.363 1834.732
   {
    $grp SCR_AIWaypoint : "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et" {
@@ -3671,6 +4618,9 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
+   }
+   SCR_FactionAffiliationComponent "{5CCEC6039525B984}" {
+    Enabled 0
    }
   }
   coords 1592.955 8.716 2002.087
@@ -4509,7 +5459,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     Enabled 0
     m_bPickRandomGroupType 1
-    m_iRespawnPeriod 600
    }
   }
   coords 1193.323 39.995 2544.445
@@ -4900,6 +5849,13 @@ $grp GenericEntity : "{9483333BFD9E2D0F}Prefabs/Compositions/Slotted/SlotRoadSma
  {
   coords 2910.694 31.133 3068.45
   angles 2.521 9.509 0
+  {
+   GenericEntity {
+    ID "5CC6B48B9C8C2BF4"
+    coords -1.797 0.04 5.927
+    angles 0 5.604 0
+   }
+  }
  }
 }
 GenericEntity : "{95BD2E28447AA6BC}Prefabs/Compositions/Locations/Arland/Base_Airbase_USSR_01.et" {
@@ -5974,10 +6930,6 @@ $grp GenericEntity : "{D4A604DD154470CD}Prefabs/Systems/AmbientVehicles/AmbientV
  {
   coords 2318.307 64.982 1694.943
   angles -1.776 -72.282 -6.18
- }
- {
-  coords 2915.62 34.866 3118.866
-  angles 8.003 -0.126 -0.904
  }
  {
   coords 3102.983 17.661 2668.546
