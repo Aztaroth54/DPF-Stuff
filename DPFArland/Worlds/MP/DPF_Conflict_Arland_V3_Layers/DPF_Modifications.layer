@@ -236,8 +236,8 @@ $grp GenericEntity : "{3BF82FD68BBC845C}Prefabs/Weapons/Explosives/Mine_M15AT/Mi
 }
 $grp GenericEntity : "{3C9119EDA99AAA76}Prefabs/Structures/Military/CamoNets/Soviet/CamoNet_Large_Top_Soviet.et" {
  {
-  coords 1621.642 6.201 921.363
-  angles 0 -51.387 0
+  coords 1605.482 6.201 915.196
+  angles 0 -151.642 0
  }
  {
   coords 1149.161 2.525 3301.688
@@ -295,9 +295,6 @@ GenericEntity : "{4BC3BE99653BECCE}Prefabs/Props/Industrial/ToolBox_02/ToolBox_0
  coords 1186.431 1.741 3294.754
  angles 0 -74.993 0
 }
-StaticModelEntity : "{5608B9078BF2AC5A}Prefabs/Structures/Military/Fortifications/Dragontooth_01/Dragonsteeth_01_old_V1.et" {
- coords 1181.415 0 3324.679
-}
 $grp GenericEntity : "{56FFF0C990358ED2}Prefabs/Props/Wrecks/UAZ452_wreck/UAZ452_wreck_static.et" {
  {
   coords 1580.654 0.277 861.431
@@ -346,19 +343,6 @@ $grp GenericEntity : "{6BDDFE9FA1D4B2F0}Prefabs/Props/Wrecks/UAZ469_wreck/UAZ469
 GenericEntity : "{6BE5C753730DBFED}Prefabs/Props/Wrecks/M923A1_wreck/M923A1_wreck_static.et" {
  coords 2901.06 37.394 3157.542
  angles -2.654 148.598 1.619
-}
-Vehicle UH1H1 : "{70BAEEFC2D3FEE64}Prefabs/Vehicles/Helicopters/UH1H/UH1H.et" {
- components {
-  SlotManagerComponent "{55BCE45E438E4CFF}" {
-   Slots {
-    RegisteringComponentSlotInfo RotorMain {
-     Prefab "{BD3742EFEE3B885E}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Rotor/VehPart_UH1H_rotor_main_destroyed.et"
-    }
-   }
-  }
- }
- coords 1134.471 -2.051 3261.278
- angles 24.463 75.032 -32.075
 }
 $grp SCR_DestructibleBuildingEntity : "{728B436837CAC3ED}Prefabs/Props/Wrecks/ShipWreckMetal_03/ShipWreckMetal_03_base.et" {
  {
@@ -483,7 +467,7 @@ $grp GenericEntity : "{AB0A147B7BD27584}Prefabs/Compositions/Slotted/SlotFlatSma
   coords 1672.46 4.028 894.801
  }
  {
-  coords 1103.343 0.731 3400.627
+  coords 1142.36 0.731 3341.984
   angles 0 141.94 0
  }
 }
@@ -751,10 +735,6 @@ $grp GenericEntity : "{EC13D4E934B2ADD8}Prefabs/Items/Demining/MineFlags/MineFla
 GenericEntity : "{EE22BB8259C1A594}Prefabs/Props/Furniture/Armchair_03.et" {
  coords 1225.853 0.819 3268.953
  angles 0 -25.761 0
-}
-SCR_DestructibleBuildingEntity : "{F50905235FBAA094}Prefabs/Structures/Military/Houses/GuardBox_01/GuardBox_01_beige.et" {
- coords 1182.843 -0.008 3322.616
- angles 0 55.759 0
 }
 GenericEntity : "{F6CB9F9497340046}PrefabLibrary/DefaultLibrary/Infrastructure/Sings/SignBendRight.et" {
  coords 1171.955 1.192 3325.459
