@@ -2,9 +2,13 @@ GenericEntity : "{002F026117D0B492}Prefabs/Props/Signs/Industrial/SignIndustrial
  ID "F0DBA538AC2A0552"
  components {
   MeshObject "{5872F0EB7FA40561}" {
-   Object "{4A2DFEB81AA31AEE}Assets/Panneau/panneau.xob"
+   Object "{4A2DFEB81AA31AEE}DPFPanneaux/Assets/Panneau/panneau.xob"
    Materials {
-    MaterialAssignClass "{6B05237A3CE91293}" {
+    MaterialAssignClass "{6B2513C9F096F62F}" {
+     SourceMaterial "Uv1"
+     AssignedMaterial "{890499195B690C98}DPFPanneaux/Assets/Panneau/Data/QR.emat"
+    }
+    MaterialAssignClass "{6B2513C9F096F601}" {
      SourceMaterial "SignIndustrial_01_4002D253584655EF"
      AssignedMaterial "{264A7EB0E9191D02}Assets/Props/Signs/Industrial/Data/SignIndustrial_01_Horizontal_Crane_Helmet.emat"
     }
