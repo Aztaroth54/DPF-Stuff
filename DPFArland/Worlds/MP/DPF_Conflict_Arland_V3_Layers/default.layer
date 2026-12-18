@@ -1718,19 +1718,15 @@ $grp GenericEntity : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industri
    }
   }
   coords 1606.194 5.239 921.255
-  angles 0 123.035 0
+  angles 0 137.847 0
  }
  {
-  coords 1606.186 4.742 908.886
-  angles 0 49.651 0
+  coords 1606.186 4.675 908.886
+  angles 0 44.674 0
  }
  {
-  coords 1150.311 1.156 3308.771
-  angles 0 121.36 0
- }
- {
-  coords 1149.997 1.156 3295.76
-  angles 0 61.274 0
+  coords 1150.917 1.156 3296.274
+  angles 0 47.024 0
  }
 }
 $grp GenericEntity : "{09990A01FAB36C84}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/USSR/EquipmentBoxStack_USSR_01_V2.et" {

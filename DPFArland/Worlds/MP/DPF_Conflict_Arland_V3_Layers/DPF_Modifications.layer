@@ -94,6 +94,10 @@ StaticModelEntity : "{1DEC42524716D648}Prefabs/Structures/Military/Fortification
  coords 1653.527 36.772 1012.682
  angles 5.692 0 -0.416
 }
+GenericEntity : "{1E6DD26213FF47C0}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau QR.et" {
+ coords 1150.873 1.156 3308.397
+ angles 0 127.961 0
+}
 GenericEntity : "{1F3291C2A7E2BA00}Prefabs/Props/Wrecks/BRDM2_wreck/BRDM2_wreck_static.et" {
  coords 3012.696 36.05 2512.175
  angles -4.595 0 3.2
