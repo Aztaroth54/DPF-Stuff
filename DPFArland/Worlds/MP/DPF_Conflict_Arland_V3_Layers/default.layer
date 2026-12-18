@@ -71,7 +71,6 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{3B230AAC5252108F}Prefabs/MP/Modes/Co
   }
  }
  coords 26.726 0 10.962
- m_iControlPointsThreshold 2
  m_fVictoryTimer 450
  m_bSpawnRandomCaches 1
  m_bRandomSpawnpointsEnabled 1
@@ -1708,7 +1707,17 @@ GenericEntity : "{013297BA01640EB9}Prefabs/Props/Garbage/Military/Ammo/GarbageAm
 }
 $grp GenericEntity : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau Reglement.et" {
  {
-  coords 1606.194 4.742 921.255
+  components {
+   MeshObject "{5872F0EB7FA40561}" {
+    Materials {
+     MaterialAssignClass "{6B24EE4BBB94A4E0}" {
+      SourceMaterial "Uv1"
+      AssignedMaterial "{847456A49DA75976}DPFPanneaux/Assets/Panneau/Data/DPF_Panneau_TEST.emat"
+     }
+    }
+   }
+  }
+  coords 1606.194 5.239 921.255
   angles 0 123.035 0
  }
  {
@@ -2236,7 +2245,6 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bIsControlPoint 1
     m_sBaseName "#AR-MapLocation_MossHill"
     m_sBaseNameUpper "#AR-Campaign_Arland_MapLocation_MossHill-UC"
    }
@@ -3853,11 +3861,11 @@ GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DP
     }
     StaticModelEntity {
      ID "5D1EB451598085DC"
-     coords 0 0 -0
+     coords 0 0 0
      {
       GenericEntity {
        ID "5A532DC5A0F2DE6E"
-       coords -0 0.1 0
+       coords 0 0.1 0
       }
      }
     }
@@ -4040,7 +4048,7 @@ GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DP
     }
     StaticModelEntity {
      ID "5D1EB451168E76CA"
-     coords 0 0 -0
+     coords 0 0 0
      {
       GenericEntity {
        ID "5A532DC5A0F2DE6E"
