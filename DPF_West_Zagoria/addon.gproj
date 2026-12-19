@@ -1,0 +1,22 @@
+GameProject {
+ ID "DPF_West_Zagoria"
+ GUID "1E23C57D72941175"
+ TITLE "DPF_West_Zagoria"
+ Dependencies {
+  "58D0FB3206B6F859" "6B1521E57540A016" "6044F5AB4E6F9D5A"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

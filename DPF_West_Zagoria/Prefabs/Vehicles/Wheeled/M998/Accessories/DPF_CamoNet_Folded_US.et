@@ -1,0 +1,7 @@
+GenericEntity : "{0B49B43A41505E92}Prefabs/Structures/Military/CamoNets/US/CamoNet_Folded_US.et" {
+ ID "2292F59875DDDD38"
+ components {
+  Hierarchy "{E969BC7EF7A6E4B1}" {
+  }
+ }
+}

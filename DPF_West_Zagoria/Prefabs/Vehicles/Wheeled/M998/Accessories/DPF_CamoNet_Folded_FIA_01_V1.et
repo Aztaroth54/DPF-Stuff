@@ -1,0 +1,7 @@
+GenericEntity : "{343F1708E7B9E288}Prefabs/Structures/Military/CamoNets/FIA/CamoNet_Folded_FIA_01_V1.et" {
+ ID "6B4D3E3422C461DB"
+ components {
+  Hierarchy "{A031B50279D98EC6}" {
+  }
+ }
+}

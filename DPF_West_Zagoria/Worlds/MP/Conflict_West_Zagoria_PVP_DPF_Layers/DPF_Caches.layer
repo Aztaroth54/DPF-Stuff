@@ -1,0 +1,8 @@
+GenericEntity DPF_Cache_USSR_1 : "{D774D8C83D10DB68}Prefabs/Compositions/Slotted/SlotFlatSmall/SupplyCache_S_USSR_01.et" {
+ coords 3380 41.4375 2626
+ angles 0 86.67 0
+}
+GenericEntity DPF_Cache_USSR_2 : "{D774D8C83D10DB68}Prefabs/Compositions/Slotted/SlotFlatSmall/SupplyCache_S_USSR_01.et" {
+ coords 3440 42.78125 2670
+ angles 0 0 0
+}

@@ -1,0 +1,19 @@
+GenericEntity : "{002F026117D0B492}Prefabs/Props/Signs/Industrial/SignIndustrial_10x30_1_base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{4A2DFEB81AA31AEE}DPFPanneaux/Assets/Panneau/panneau.xob"
+   Materials {
+    MaterialAssignClass "{6B2545A36685442D}" {
+     SourceMaterial "Uv1"
+     AssignedMaterial "{98936E83021D06F7}DPFPanneaux/Assets/Panneau/Data/Uv1_QR_Code.emat"
+    }
+   }
+  }
+  SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+   Enabled 0
+  }
+  SlotManagerComponent "{6B252902554B9E4D}" {
+  }
+ }
+}

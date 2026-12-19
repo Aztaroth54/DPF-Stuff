@@ -1,0 +1,31 @@
+Turret : "{43249D582603232C}Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/Mi8MT_Hardpoints_base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{6B1113F140BC267D}" {
+     SourceMaterial "Exterier_35715EB3956D22B9"
+     AssignedMaterial "{E4A21E963B1FA777}Assets/Vehicles/Helicopters/Mi8/Data/DPF_Mi8MT_Arctic_Ghost.emat"
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   WeaponTemplate "{0D920C0DF31DC4D4}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_UB1657_Loaded_FRAG_S5MO.et"
+  }
+  WeaponSlotComponent "{61A4C94C413BD93B}" {
+   WeaponTemplate "{0D920C0DF31DC4D4}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_UB1657_Loaded_FRAG_S5MO.et"
+  }
+  WeaponSlotComponent "{61A4C94C43D3648B}" {
+   WeaponTemplate "{0D920C0DF31DC4D4}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_UB1657_Loaded_FRAG_S5MO.et"
+  }
+  WeaponSlotComponent "{61A4C94C450BB3F3}" {
+   WeaponTemplate "{0D920C0DF31DC4D4}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_UB1657_Loaded_FRAG_S5MO.et"
+  }
+  WeaponSlotComponent "{61A4C94C47BA46AE}" {
+   WeaponTemplate "{0D920C0DF31DC4D4}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_UB1657_Loaded_FRAG_S5MO.et"
+  }
+  WeaponSlotComponent "{61A4C94C58320613}" {
+   WeaponTemplate "{0D920C0DF31DC4D4}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_UB1657_Loaded_FRAG_S5MO.et"
+  }
+ }
+}

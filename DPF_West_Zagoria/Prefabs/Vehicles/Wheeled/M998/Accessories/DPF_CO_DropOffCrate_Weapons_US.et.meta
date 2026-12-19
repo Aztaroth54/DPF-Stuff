@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5EB30254255679E5}Prefabs/Vehicles/Wheeled/M998/Accessories/DPF_CO_DropOffCrate_Weapons_US.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

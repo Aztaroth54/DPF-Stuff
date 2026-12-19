@@ -1,0 +1,7 @@
+GenericEntity : "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et" {
+ ID "46FB1CCFFBEA74E7"
+ components {
+  Hierarchy "{CE8A92AD1BE26C02}" {
+  }
+ }
+}
