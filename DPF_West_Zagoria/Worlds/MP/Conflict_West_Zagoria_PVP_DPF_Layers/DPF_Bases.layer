@@ -28,7 +28,25 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_bDisableWhenUnusedAsHQ 0
    }
   }
-  coords 1020 15.71875 2090
+  coords 186.122 28.403 867.956
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
  MOB_USSR {
   components {
@@ -59,7 +77,29 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_bDisableWhenUnusedAsHQ 0
    }
   }
-  coords 3400 42.0625 2650
+  coords 4124.250 42.918 3908.587
+  {
+   SCR_CampaignSpawnPointGroup {
+    ID "5C6696731466AF36"
+    coords 0 0 0
+   }
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
  FOB_01 {
   components {
@@ -71,12 +111,31 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
     m_bCanBeHQ 0
     m_bIsControlPoint 1
-    m_sBaseName "FOB 01"
-    m_sBaseNameUpper "FOB 01"
+    m_sBaseName "FOB US"
+    m_sBaseNameUpper "FOB US"
     m_bIsSupplyHub 1
    }
   }
-  coords 1530 35.5625 1850
+  coords 615.130 21.612 2080.711
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_eGroupType SQUAD_RIFLE
+      m_bPickRandomGroupType 0
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
  FOB_02 {
   components {
@@ -88,12 +147,31 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
     m_bCanBeHQ 0
     m_bIsControlPoint 1
-    m_sBaseName "FOB 02"
-    m_sBaseNameUpper "FOB 02"
+    m_sBaseName "FOB USSR"
+    m_sBaseNameUpper "FOB USSR"
     m_bIsSupplyHub 1
    }
   }
-  coords 2990 47.40625 2300
+  coords 3192.489 17.993 4335.853
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_eGroupType SQUAD_RIFLE
+      m_bPickRandomGroupType 0
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
  Strategic_01 {
   components {
@@ -109,7 +187,26 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_sBaseNameUpper "STRATEGIC 01"
    }
   }
-  coords 2060 62.625 1730
+  coords 1845.517 62.375 1895.761
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_eGroupType SQUAD_RIFLE
+      m_bPickRandomGroupType 0
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
  Strategic_02 {
   components {
@@ -125,7 +222,26 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_sBaseNameUpper "STRATEGIC 02"
    }
   }
-  coords 2540 55.25 2220
+  coords 3960.518 314.344 585.279
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_eGroupType SQUAD_RIFLE
+      m_bPickRandomGroupType 0
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
  Strategic_03 {
   components {
@@ -141,7 +257,26 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_sBaseNameUpper "STRATEGIC 03"
    }
   }
-  coords 1910 26.78125 2690
+  coords 1559.543 16.839 4000.026
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_eGroupType SQUAD_RIFLE
+      m_bPickRandomGroupType 0
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
  Strategic_04 {
   components {
@@ -157,6 +292,60 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_sBaseNameUpper "STRATEGIC 04"
    }
   }
-  coords 2190 26.375 2980
+  coords 3141.099 33.376 2981.918
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_eGroupType SQUAD_RIFLE
+      m_bPickRandomGroupType 0
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
+ }
+ Strategic_05 {
+  components {
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    Enabled 1
+    m_fMaximumSeizingTime 90
+    m_fMinimumSeizingTime 15
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bCanBeHQ 0
+    m_bIsControlPoint 1
+    m_sBaseName "Strategic 05"
+    m_sBaseNameUpper "STRATEGIC 05"
+   }
+  }
+  coords 2525.493 40.217 2949.031
+  {
+   GenericEntity {
+    ID "5CCED514A5908822"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_eGroupType SQUAD_RIFLE
+      m_bPickRandomGroupType 0
+     }
+    }
+   }
+   GenericEntity {
+    ID "606078EE23DE48AC"
+    components {
+     SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+      m_bDPFSkipRegistration 1
+     }
+    }
+   }
+  }
  }
 }

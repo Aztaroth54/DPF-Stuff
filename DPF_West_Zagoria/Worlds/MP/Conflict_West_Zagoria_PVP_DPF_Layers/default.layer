@@ -7,7 +7,7 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{3B230AAC5252108F}Prefabs/MP/Modes/Co
    m_sHeaderTitle "DPF West Zagoria - Conflict PVP"
    m_BaseLayout SCR_DebriefingScreenUnevenFourTiles "{5D349E3023E18896}" {
     m_TopRightTile SCR_DebriefingScreenFinishedObjectivesContent "{5D349E305DB53338}" {
-     m_iMaxNumberOfObjectives 6
+     m_iMaxNumberOfObjectives 7
     }
    }
   }
@@ -25,7 +25,7 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{3B230AAC5252108F}Prefabs/MP/Modes/Co
   }
  }
  coords 0 0 0
- m_iControlPointsThreshold 6
+ m_iControlPointsThreshold 7
  m_fVictoryTimer 450
  m_iHQStartingSupplies 15000
  m_bINDFORCanSpawnOnBases 0
