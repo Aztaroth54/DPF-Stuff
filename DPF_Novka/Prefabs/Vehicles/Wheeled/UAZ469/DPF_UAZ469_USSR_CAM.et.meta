@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D9D4B1CDFC514DBF}Prefabs/Vehicles/Wheeled/UAZ469/DPF_UAZ469_USSR_CAM.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,52 @@
+Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et" {
+ ID "44EC665ABD2FF04B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F2326EF0FA47C}" {
+     SourceMaterial "M151A2_Body"
+     AssignedMaterial "{8E56AB1F90705C7A}Assets/Vehicles/Wheeled/M151A2/Data/M151A2_Body_MERDC.emat"
+    }
+    MaterialAssignClass "{6B0F2326EF0FA444}" {
+     SourceMaterial "M151A2_Body_int_EB6777DEDBC38FB3"
+     AssignedMaterial "{20D846F4C1EDAF65}Assets/Vehicles/Wheeled/M151A2/Data/M151A2_Body_MERDC_int.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#AR-Vehicle_M151A2_Name"
+    m_Image "{C4EF1FEA56C61A62}UI/Textures/EditorPreviews/Vehicles/Wheeled/M151A2/M151A2_transport_MERDC.edds"
+    m_sFaction "US"
+    m_aAutoLabels +{
+    }
+   }
+  }
+  SCR_FuelConsumptionComponent "{512CC5B0F07DA8F9}" {
+   m_fFuelConsumption 15.5
+   m_fFuelConsumptionIdle 0.3
+  }
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 65
+    }
+   }
+  }
+  VehicleWheeledSimulation "{731B26FCA2F19855}" {
+   Simulation Wheeled "{4D8B26DEA5F25978}" {
+    Engine Engine Engine {
+     MaxPower 90
+     MaxTorque 250
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{2C1E5C34A73DD234}Prefabs/Vehicles/Wheeled/M151A2/M151A2_canvas_roof_MERDC.et"
+    }
+   }
+  }
+ }
+}

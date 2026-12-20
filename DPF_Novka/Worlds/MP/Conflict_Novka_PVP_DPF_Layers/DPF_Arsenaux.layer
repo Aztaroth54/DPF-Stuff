@@ -1,0 +1,448 @@
+$grp GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSmall/DPF_Arsenal_Double_FIA.et" {
+ DPF_Arsenal_US {
+  components {
+   FactionAffiliationComponent "{6B0AA1092BA6DB08}" {
+    "faction affiliation" "US"
+   }
+  }
+  coords 284.334 68.772 2452.916
+  angles 0 101.384 0
+  {
+   GenericEntity {
+    ID "6B0AA1092BA6FCE1"
+    coords 2.287 0 -1.197
+    {
+     GenericEntity {
+      ID "5D3D2291493A178B"
+      coords 1.174 0.1 2.961
+      angles 0 -19.416 0
+     }
+     GenericEntity {
+      ID "5D1EB457A6B5F82D"
+      coords -1.939 0 2.982
+      angles 0 -18.823 0
+     }
+     GenericEntity {
+      ID "5D1EB457A6B5F86B"
+      coords -1.094 1.094 -2.945
+      angles 5.912 -159.54 -15.435
+     }
+     GenericEntity {
+      ID "5D1EB457A6B587DD"
+      coords -2.024 0 -3.049
+      angles 11.256 -130.992 0
+     }
+     GenericEntity {
+      ID "5D1EB457A6B587E0"
+      coords -2.189 0.066 1.912
+      angles 22.423 -102.915 -4.999
+     }
+     GenericEntity {
+      ID "5D1EB457A6B5F830"
+      coords 1.966 0 -2.622
+      angles 0 113.091 0
+     }
+     GenericEntity {
+      ID "5D1EB457A6B5F864"
+      coords -1.423 0 -3.278
+      angles 0 -172.294 0
+     }
+     GenericEntity {
+      ID "5D3D2291493A17F5"
+      coords -1.006 0.09 2.969
+      angles 0 -42.153 0
+     }
+     GenericEntity {
+      ID "5D1EB457A6B5F816"
+      coords -1.06 1.357 1.6
+      angles 54.375 -95.738 6.781
+     }
+     GenericEntity {
+      ID "5D1EB457A6B58796"
+      coords -2.41 0 -1.706
+      angles 31.563 -90 0
+     }
+     GenericEntity {
+      ID "5D371ACA25245B28"
+      components {
+       SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+        "faction affiliation" "US"
+       }
+      }
+      coords 0.158 0.088 3.033
+      angles 0 -4.825 0
+     }
+     GenericEntity {
+      ID "5D82CDCB07516141"
+      coords -0.104 0.1 1.566
+      {
+       GenericEntity {
+        ID "5D829951A03CFEF5"
+        coords -1.009 -0.001 0.156
+        angles 0 88.496 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFECA"
+        coords 0.148 -0.001 -2.453
+        angles 0 -89.634 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFECE"
+        coords 0.841 -0.001 -1.002
+        angles 0 -89.634 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFECF"
+        coords -0.66 -0.001 -1.057
+        angles 0 179.689 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFEC3"
+        coords 1.205 -0.011 -3.734
+        angles 0 -90 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFEC8"
+        coords -0.925 -0.011 -2.209
+        angles 0 90 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFEF2"
+        coords 1.193 -0.011 0.098
+        angles 0 -90 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFEC4"
+        coords 1.226 -0.001 -2.387
+        angles 0 90 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFEC6"
+        coords -1.039 -0.001 -3.506
+        angles 0 -90 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFEC1"
+        coords 0.095 0.005 -3.895
+        angles 0 2.412 0
+       }
+       GenericEntity {
+        ID "5D829951A03CFEF6"
+        coords 0.178 0.005 0.373
+        angles 0 -90 0
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D1EB457A6B587C1"
+      coords 1.916 0 -3.83
+      angles 0 65.966 0
+     }
+     GenericEntity {
+      ID "5D1EB451598085E7"
+      coords 0 0.691 -3.006
+      angles 0 -90 -85.518
+     }
+     GenericEntity {
+      ID "5D1EB457A6B587F1"
+      coords 2.229 0 -0.732
+      angles 35.37 90.552 0.32
+     }
+     GenericEntity {
+      ID "5D1EB457A6B5F801"
+      coords 0.403 1.656 -0.625
+      angles 0 0 10.716
+     }
+     GenericEntity {
+      ID "5D1EB457A6B587AB"
+      coords 2.343 0 2.092
+      angles 31.563 90 0
+     }
+     StaticModelEntity {
+      ID "5D1EB451598085DC"
+      coords 0 0 0
+      {
+       GenericEntity {
+        ID "5A532DC5A0F2DE6E"
+        coords 0 0.1 0
+       }
+      }
+     }
+    }
+   }
+   GenericEntity {
+    ID "6B0AA1092BA6FCF7"
+    coords -0.321 0 2.239
+    angles 0.653 1.876 0.729
+   }
+   GenericEntity {
+    ID "6B0AA1092BA6FCF4"
+    coords -2.719 0 -1.181
+    angles 1.01 -0.007 0.123
+    {
+     GenericEntity {
+      ID "5D1EB44825E2CA6E"
+      coords 2.035 0.025 3.083
+      angles 0 -3.124 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CAF1"
+      coords -1.422 1.2 2.649
+      angles 52.693 -73.903 12.928
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CB31"
+      coords 0.307 1.775 2.141
+      angles 71.106 0 -90
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA4A"
+      coords 0.958 0 -3.182
+      angles 0 -180 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA84"
+      coords -2.025 0.304 -0.434
+      angles 25.739 -102.161 -26.393
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CAAB"
+      coords -2.256 0 -1.138
+      angles 28.289 -90 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CAC7"
+      coords 1.419 1.237 1.928
+      angles 54.06 89.947 11.431
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CB20"
+      coords 0.078 1.757 2.288
+      angles 89.96 158.714 -89.957
+     }
+     GenericEntity {
+      ID "5D371ACA12DB6B57"
+      components {
+       SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+        "faction affiliation" "US"
+       }
+      }
+      coords 0.013 0.07 3.027
+      angles 0 0.037 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA5A"
+      coords 1.483 0 -3.167
+      angles 0 -180 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA97"
+      coords 2.149 0.132 0.479
+      angles 22.991 106.329 6.528
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CAD3"
+      coords 1.441 1.136 -0.596
+      angles 57.373 107.26 -70.969
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CAE7"
+      coords -1.324 1.203 -0.235
+      angles 47.43 -87.736 -11.156
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA7B"
+      coords 2.322 0.18 -2.198
+      angles 37.921 90 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2C9CC"
+      coords -1.69 -0.414 -3.241
+      angles 0 -180 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2C9D8"
+      coords -2.182 -0.414 1.384
+      angles 13.599 -90 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2C9E5"
+      coords 2.333 0 2.424
+      angles 28.921 90 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA01"
+      coords 2.202 0 -3.67
+      angles 0 49.415 0
+     }
+     GenericEntity {
+      ID "5D82CDCB4B81A9BC"
+      coords -0.06 0.1 2.244
+      {
+       GenericEntity {
+        ID "5D82CDCB5CD07A41"
+        coords 1.234 0 -4.334
+        angles 0 -90 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A44"
+        coords -1.044 0 -4.028
+        angles 0 90 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A75"
+        coords -1.046 0 -2.806
+        angles 0 90 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A70"
+        coords 0.919 0 -0.326
+        angles 0 93.052 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A71"
+        coords -0.093 0 -0.248
+        angles 0 -88.211 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A72"
+        coords -0.005 0 -2.894
+        angles 0 -88.211 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A48"
+        coords 1.005 0 -2.851
+        angles 0 -95.746 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A49"
+        coords -1.095 0 -0.272
+        angles 0 -90 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A4F"
+        coords 0.856 0 -1.548
+        angles 0 -180 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A47"
+        coords 0.138 0 -4.222
+        angles 0 -178.933 0
+       }
+       GenericEntity {
+        ID "5D82CDCB5CD07A4A"
+        coords -0.333 0 -1.53
+        angles 0 -90.851 0
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D1EB451168E769D"
+      coords 0.041 0.689 -2.988
+      angles 0 -90 -86.177
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA2B"
+      coords 0.068 1.733 -2.479
+      angles 0 -89.579 0
+     }
+     GenericEntity {
+      ID "5D1EB44825E2CA12"
+      coords -2.06 0 3.161
+     }
+     StaticModelEntity {
+      ID "5D1EB451168E76CA"
+      coords 0 0 0
+      {
+       GenericEntity {
+        ID "5A532DC5A0F2DE6E"
+        coords 0 0.1 0
+       }
+      }
+     }
+    }
+   }
+   GenericEntity {
+    ID "6B0AA1092BA6FCFE"
+    coords 1.474 0.1 -4.832
+    angles 0 86.399 0
+   }
+   GenericEntity {
+    ID "6B0AA1092BA6DB36"
+    coords -6.431 0 0.935
+    angles 0 -97.71 0
+   }
+   GenericEntity {
+    ID "6B0AA1092BA6DB37"
+    coords 5.949 0 1.475
+    angles 0 -99.26 0
+   }
+   StaticModelEntity {
+    ID "6B0AA1092BA6FCF1"
+    coords -0.35 0 2.199
+   }
+   GenericEntity DPF_Reglement_US_2 : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau Reglement.et" {
+    coords 6.681 -0.031 2.82
+    angles 0 -30 0
+   }
+   GenericEntity DPF_QR_code_us : "{B25162299B9748B4}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau qr code.et" {
+    coords -6.665 -0.119 2.393
+    angles 0 37.303 0
+   }
+  }
+ }
+ DPF_Arsenal_USSR {
+  components {
+   FactionAffiliationComponent "{6B0AA1092BA6DB08}" {
+    "faction affiliation" "USSR"
+   }
+  }
+  coords 2615.190 6.170 497.343
+  angles 0 -31.251 0
+  {
+   GenericEntity {
+    ID "6B0AA1092BA6FCE1"
+    {
+     GenericEntity {
+      ID "5D371ACA25245B28"
+      components {
+       SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+        "faction affiliation" "USSR"
+       }
+      }
+     }
+    }
+   }
+   GenericEntity {
+    ID "6B0AA1092BA6FCF4"
+    {
+     GenericEntity {
+      ID "5D371ACA12DB6B57"
+      components {
+       SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+        "faction affiliation" "USSR"
+       }
+      }
+     }
+     StaticModelEntity {
+      ID "5D1EB451168E76CA"
+      {
+       GenericEntity {
+        ID "5A532DC5A0F2DE6E"
+        coords 0 0.1 0
+       }
+      }
+     }
+    }
+   }
+   GenericEntity DPF_Reglement_USSR_1 : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau Reglement.et" {
+    coords 6.806 -0.062 2.849
+    angles 0 -35.004 0
+   }
+   GenericEntity DPF_QR_code_ussr : "{B25162299B9748B4}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau qr code.et" {
+    coords -6.941 -0.031 2.9
+    angles 0 34.92 0
+   }
+  }
+ }
+}

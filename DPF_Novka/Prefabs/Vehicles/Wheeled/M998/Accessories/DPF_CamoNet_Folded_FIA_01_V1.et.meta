@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E6CE4118D6570AD3}Prefabs/Vehicles/Wheeled/M998/Accessories/DPF_CamoNet_Folded_FIA_01_V1.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

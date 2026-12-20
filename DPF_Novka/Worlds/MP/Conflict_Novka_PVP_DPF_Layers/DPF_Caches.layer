@@ -1,0 +1,10 @@
+$grp GenericEntity : "{D774D8C83D10DB68}Prefabs/Compositions/Slotted/SlotFlatSmall/SupplyCache_S_USSR_01.et" {
+ DPF_Cache_USSR_1 {
+  coords 2557.109 7.567 539.678
+  angles 0 86.67 0
+ }
+ DPF_Cache_USSR_2 {
+  coords 2556.609 9.159 551.469
+  angles 0 84.888 0
+ }
+}

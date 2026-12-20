@@ -1,0 +1,67 @@
+GenericEntity DPF_FuelStorage_US : "{0AF1C4C9C7EF05F2}Prefabs/Compositions/Slotted/SlotFlatSmall/FuelStorage_S_US_01.et" {
+ coords 333.619 71.732 2478.564
+ angles 0 -90 0
+}
+GenericEntity DPF_VehicleMaintenance_S_USSR : "{1EB5949DF6738E38}Prefabs/Compositions/Slotted/SlotFlatSmall/VehicleMaintenance_S_USSR_01.et" {
+ coords 2583.795 6.993 511.022
+ angles 0 71.198 0
+ {
+  GenericEntity : "{450515CA8B7B05BC}Prefabs/Systems/Compositions/EntitySpawnerSlot/EntitySpawnerSlot_Vehicle_Medium.et" {
+   components {
+    Hierarchy "{7C2FFBC490D1B712}" {
+     Enabled 1
+    }
+   }
+   coords 0 -0.056 -10
+   angles 0 -90 0
+  }
+ }
+}
+GenericEntity DPF_VehicleMaintenance_M_USSR : "{4510C273B794F3A9}Prefabs/Compositions/Slotted/SlotFlatMedium/VehicleMaintenance_M_USSR_01.et" {
+ coords 2564.766 6.152 504.675
+ angles 0 119.432 0
+ {
+  GenericEntity : "{604E7BB9A76B7ED9}Prefabs/Systems/Compositions/EntitySpawnerSlot/EntitySpawnerSlot_Vehicle_Large.et" {
+   components {
+    Hierarchy "{7C2FFBC490D1B711}" {
+     Enabled 1
+    }
+   }
+   coords -20 -0.025 6
+  }
+ }
+}
+GenericEntity DPF_FuelStorage_USSR : "{73604060A04CBB85}Prefabs/Compositions/Slotted/SlotFlatSmall/FuelStorage_S_USSR_01.et" {
+ coords 2587.110 6.098 500.912
+ angles 0 157.166 0
+}
+GenericEntity DPF_LivingArea_US : "{77F90F896D5145C9}Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_Conflict_US_01.et" {
+ coords 284.828 69.242 2469.563
+ angles 0 107.484 0
+}
+GenericEntity DPF_FieldKitchen_USSR : "{AA96C0FB1A65B886}Prefabs/Props/Military/FieldKitchenTrailerUSSR_01.et" {
+ coords 2562.413 7.029 520.739
+ angles 0 35.12 0
+}
+GenericEntity DPF_VehicleMaintenance_S_US : "{ECB8E313DFBD3415}Prefabs/Compositions/Slotted/SlotFlatSmall/VehicleMaintenance_S_US_01.et" {
+ coords 320.941 70.202 2456.823
+ angles 0 -90 0
+ {
+  GenericEntity {
+   ID "5E6906881D34C0F4"
+   coords 0 0 1.891
+  }
+ }
+}
+GenericEntity DPF_FieldKitchen_US : "{FB0F12529D2FD0DA}Prefabs/Props/Military/FieldKitchenTrailerUS_01.et" {
+ coords 327.318 69.622 2441.572
+ angles 0 -180 0
+}
+GenericEntity DPF_VehicleMaintenance_M_US : "{FB18EFE9C1A81E29}Prefabs/Compositions/Slotted/SlotFlatMedium/VehicleMaintenance_M_US_01.et" {
+ coords 338.858 70.999 2458.169
+ angles 0 -43.057 0
+}
+GenericEntity DPF_LivingArea_USSR : "{FD952CFF9CAD3F2B}Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_USSR_01.et" {
+ coords 2626.134 5.998 508.401
+ angles 0 -86.436 0
+}

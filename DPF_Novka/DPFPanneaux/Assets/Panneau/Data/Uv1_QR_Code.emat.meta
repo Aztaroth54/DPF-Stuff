@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{98936E83021D06F7}DPFPanneaux/Assets/Panneau/Data/Uv1_QR_Code.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

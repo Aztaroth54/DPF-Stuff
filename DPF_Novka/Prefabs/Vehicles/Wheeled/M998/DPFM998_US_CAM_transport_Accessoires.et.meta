@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C02E29D7F5D6EE77}Prefabs/Vehicles/Wheeled/M998/DPFM998_US_CAM_transport_Accessoires.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
