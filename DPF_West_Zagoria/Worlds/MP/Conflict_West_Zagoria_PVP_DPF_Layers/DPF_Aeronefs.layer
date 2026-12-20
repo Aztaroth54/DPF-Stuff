@@ -1,6 +1,9 @@
+GenericEntity DPF_Helipad_USSR : "{525C793E1943EA06}Prefabs/Compositions/Slotted/SlotFlatLarge/Helipad_L_Conflict_USSR_01.et" {
+ coords 4102.72 42.811 3857.98
+ angles 0 122.972 0
+}
 GenericEntity DPF_Helipad_US : "{A13F6A7F82DF031C}Prefabs/Compositions/Slotted/SlotFlatLarge/Helipad_L_Conflict_US_01.et" {
- coords 156.122 29.3112 893.956
- angles 0 0 0
+ coords 180.127 28.569 917.705
  {
   GameEntity {
    ID "6308889467A8769E"
@@ -12,8 +15,4 @@ GenericEntity DPF_Helipad_US : "{A13F6A7F82DF031C}Prefabs/Compositions/Slotted/S
    }
   }
  }
-}
-GenericEntity DPF_Helipad_USSR : "{525C793E1943EA06}Prefabs/Compositions/Slotted/SlotFlatLarge/Helipad_L_Conflict_USSR_01.et" {
- coords 4172.250 41.5311 3904.587
- angles 0 180 0
 }

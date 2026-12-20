@@ -1,9 +1,6 @@
 $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMilitaryBase.et" {
  MOB_US {
   components {
-   SCR_FactionAffiliationComponent "{5AFC974A2595F05D}" {
-    "faction affiliation" "US"
-   }
    SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
     Enabled 0
    }
@@ -20,12 +17,15 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     }
     m_bIsSource 1
    }
+   SCR_FactionAffiliationComponent "{5AFC974A2595F05D}" {
+    "faction affiliation" "US"
+   }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
     m_bIsControlPoint 0
-    m_sBaseName "MOB US"
-    m_sBaseNameUpper "MOB US"
     m_bCanBeHQ 1
     m_bDisableWhenUnusedAsHQ 0
+    m_sBaseName "MOB US"
+    m_sBaseNameUpper "MOB US"
    }
   }
   coords 186.122 28.403 867.956
@@ -46,13 +46,14 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
      }
     }
    }
+   SCR_CampaignSpawnPointGroup {
+    ID "5C6696731466AF36"
+    coords 0 -0.001 0
+   }
   }
  }
  MOB_USSR {
   components {
-   SCR_FactionAffiliationComponent "{5AFC974A2595F05D}" {
-    "faction affiliation" "USSR"
-   }
    SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
     Enabled 0
    }
@@ -69,20 +70,20 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     }
     m_bIsSource 1
    }
+   SCR_FactionAffiliationComponent "{5AFC974A2595F05D}" {
+    "faction affiliation" "USSR"
+   }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
     m_bIsControlPoint 0
-    m_sBaseName "MOB USSR"
-    m_sBaseNameUpper "MOB USSR"
     m_bCanBeHQ 1
     m_bDisableWhenUnusedAsHQ 0
+    m_sBaseName "MOB USSR"
+    m_sBaseNameUpper "MOB USSR"
    }
   }
-  coords 4124.250 42.918 3908.587
+  coords 4121.237 42.687 3903.278
+  angles 0 -150.421 0
   {
-   SCR_CampaignSpawnPointGroup {
-    ID "5C6696731466AF36"
-    coords 0 0 0
-   }
    GenericEntity {
     ID "5CCED514A5908822"
     components {
@@ -99,6 +100,10 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
      }
     }
    }
+   SCR_CampaignSpawnPointGroup {
+    ID "5C6696731466AF36"
+    coords 0 0 0
+   }
   }
  }
  FOB_01 {
@@ -109,14 +114,14 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bCanBeHQ 0
     m_bIsControlPoint 1
+    m_bCanBeHQ 0
+    m_bIsSupplyHub 1
     m_sBaseName "FOB US"
     m_sBaseNameUpper "FOB US"
-    m_bIsSupplyHub 1
    }
   }
-  coords 615.130 21.612 2080.711
+  coords 615.13 21.612 2080.711
   {
    GenericEntity {
     ID "5CCED514A5908822"
@@ -145,11 +150,11 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bCanBeHQ 0
     m_bIsControlPoint 1
+    m_bCanBeHQ 0
+    m_bIsSupplyHub 1
     m_sBaseName "FOB USSR"
     m_sBaseNameUpper "FOB USSR"
-    m_bIsSupplyHub 1
    }
   }
   coords 3192.489 17.993 4335.853
@@ -181,8 +186,8 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bCanBeHQ 0
     m_bIsControlPoint 1
+    m_bCanBeHQ 0
     m_sBaseName "Strategic 01"
     m_sBaseNameUpper "STRATEGIC 01"
    }
@@ -216,8 +221,8 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bCanBeHQ 0
     m_bIsControlPoint 1
+    m_bCanBeHQ 0
     m_sBaseName "Strategic 02"
     m_sBaseNameUpper "STRATEGIC 02"
    }
@@ -251,8 +256,8 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bCanBeHQ 0
     m_bIsControlPoint 1
+    m_bCanBeHQ 0
     m_sBaseName "Strategic 03"
     m_sBaseNameUpper "STRATEGIC 03"
    }
@@ -286,8 +291,8 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bCanBeHQ 0
     m_bIsControlPoint 1
+    m_bCanBeHQ 0
     m_sBaseName "Strategic 04"
     m_sBaseNameUpper "STRATEGIC 04"
    }
@@ -321,8 +326,8 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     m_fMinimumSeizingTime 15
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bCanBeHQ 0
     m_bIsControlPoint 1
+    m_bCanBeHQ 0
     m_sBaseName "Strategic 05"
     m_sBaseNameUpper "STRATEGIC 05"
    }

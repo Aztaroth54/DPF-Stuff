@@ -222,7 +222,7 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
       SCR_EntityCatalogMultiListEntry "{FE0E6DECCDA8C3C6}" {
        m_aEntities {
         SCR_EntityCatalogEntry "{65F80394ABEB9ACC}" {
-         m_bEnabled 0
+         m_bEnabled 1
         }
         SCR_EntityCatalogEntry "{65F80394A4A29CF2}" {
          m_bEnabled 0
@@ -594,7 +594,7 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
       SCR_EntityCatalogMultiListEntry "{F9A7B522F1ED8C36}" {
        m_aEntities {
         SCR_EntityCatalogEntry "{629EFC7206137383}" {
-         m_bEnabled 0
+         m_bEnabled 1
         }
         SCR_EntityCatalogEntry "{629EFC720467968B}" {
          m_bEnabled 0

@@ -5,7 +5,8 @@ $grp GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSma
     "faction affiliation" "US"
    }
   }
-  coords 200.122 26.7474 829.956
+  coords 172.037 28.999 882.771
+  angles 0 101.384 0
   {
    GenericEntity {
     ID "6B0AA1092BA6FCE1"
@@ -396,8 +397,8 @@ $grp GenericEntity : "{820F21FDCD2A1110}Prefabs/Compositions/Slotted/SlotFlatSma
     "faction affiliation" "USSR"
    }
   }
-  coords 4142.250 40.1912 3938.587
-  angles 0 180 0
+  coords 4125.156 42.718 3883.712
+  angles 0 -31.251 0
   {
    GenericEntity {
     ID "6B0AA1092BA6FCE1"
