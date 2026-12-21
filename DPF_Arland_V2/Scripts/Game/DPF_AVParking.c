@@ -34,8 +34,24 @@ modded class SCR_CampaignMilitaryBaseComponent
    lightLeft=1.1102;
    lightRight=1.10978;
   }
-  // Fall back to the game if the faction composition changes.
-  if (fleet.Count()!=5 || fleet[0]!=truck || fleet[1]!=truck || fleet[2]!=truck || fleet[3]!=truck || fleet[4]!=jeep)
+  // Workbench can canonicalize Prefabs differently after a local override.
+  // Compare immutable resource GUIDs and preserve the faction's actual models.
+  bool matchFleet=fleet.Count()==5;
+  if (matchFleet)
+  {
+   foreach (int idx, ResourceName vehiclePath:fleet)
+   {
+    string actual=vehiclePath;
+    string expected=truck;
+    if (idx==4) expected=jeep;
+    if (actual.Length()<18 || expected.Length()<18 || actual.Substring(0,18)!=expected.Substring(0,18))
+    {
+     matchFleet=false;
+     break;
+    }
+   }
+  }
+  if (!matchFleet)
   {
    super.SpawnStartingVehicles();
    return;

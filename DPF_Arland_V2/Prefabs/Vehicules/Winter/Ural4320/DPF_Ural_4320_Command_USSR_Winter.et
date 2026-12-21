@@ -1,0 +1,13 @@
+Vehicle {
+ ID "5206D4E7C4A16F13"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Ural Hiver - Commandement"
+    m_aAutoLabels {
+     FACTION_USSR SIZE_M VEHICLE_TRUCK
+    }
+   }
+  }
+ }
+}
