@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{77CD627FAB2FBB6F}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/DPFE_Headquarters_S_Conflict_US_01.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

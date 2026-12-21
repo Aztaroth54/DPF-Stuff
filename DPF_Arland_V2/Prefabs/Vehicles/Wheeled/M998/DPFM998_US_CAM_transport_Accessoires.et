@@ -1,0 +1,229 @@
+Vehicle : "{6B24D5AFD884D64C}Prefabs/Vehicles/Wheeled/M998/M998_uncovered_MERDC.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_FuelConsumptionComponent "{512CC5B0F07DA8F9}" {
+   m_fFuelConsumption 12
+   m_fFuelConsumptionIdle 0.25
+  }
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 94.6
+    }
+   }
+  }
+  VehicleWheeledSimulation "{731B26FCA2F19855}" {
+   Simulation Wheeled "{4D8B26DEA5F25978}" {
+    Engine Engine Engine {
+     MaxPower 183.875
+     MaxTorque 500
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_SalvageVehicleSlotInfo VehicleSalvageActionEntity {
+    }
+    RegisteringComponentSlotInfo Brushguard {
+     Enabled 1
+     Prefab "{4C242990BA760EFF}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_brushguard.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo SupplyStorage_01 {
+     Enabled 0
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo SupplyStorage_02 {
+     Enabled 0
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo SupplyStorage_03 {
+     Enabled 0
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo antenne_supplementaire {
+     Offset 2.0041 -0.0042 0.0144
+     Enabled 1
+     Prefab "{BB50F31C226E6F47}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_antenna_rear.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo roue_humvee_secours {
+     Offset -0.2156 1.2172 -1.5116
+     Enabled 1
+     Prefab "{DA6ED52690D48C8A}Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_MERDC_wheel_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo roue_secours2 {
+     Offset 0.2579 1.2172 -1.5116
+     Angles 0 179.7406 0.743
+     Enabled 1
+     Prefab "{DA6ED52690D48C8A}Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_MERDC_wheel_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo jerricans {
+     Offset 0.5204 0.8971 -2.1544
+     Enabled 1
+     Prefab "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo jerricans2 {
+     Offset 0.3528 0.8971 -2.1544
+     Enabled 1
+     Prefab "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo jerricans3 {
+     Offset 0.1852 0.8971 -2.1544
+     Enabled 1
+     Prefab "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo jericans4 {
+     Offset 0.0135 0.8971 -2.1544
+     Enabled 1
+     Prefab "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo jerricans5 {
+     Offset -0.1602 0.8971 -2.1544
+     Enabled 1
+     Prefab "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo jerricans6 {
+     Offset -0.3348 0.8971 -2.1544
+     Enabled 1
+     Prefab "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo jerricans7 {
+     Offset -0.5326 0.8971 -2.1544
+     Angles 0 -15.5872 0
+     Enabled 1
+     Prefab "{62B2ADC4243454F9}Prefabs/Props/Civilian/Jerrycan_01.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo sac_a_dos {
+     Offset 0.3267 1.0323 -1.5311
+     Angles 5.3898 8.0074 73.9728
+     Enabled 1
+     Prefab "{95D4766BBE46F23D}Prefabs/Items/Equipment/Backpacks/Backpack_IIFS_FieldPack.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo sac_a_dos2 {
+     Offset 0.749 1.1941 -1.4887
+     Angles 10.5233 91.3167 -0.069
+     Enabled 1
+     Prefab "{95D4766BBE46F23D}Prefabs/Items/Equipment/Backpacks/Backpack_IIFS_FieldPack.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo sac_a_dos3 {
+     Offset 0.727 1.26 -1.8893
+     Angles -11.635 91.3218 -0.5761
+     Enabled 1
+     Prefab "{95D4766BBE46F23D}Prefabs/Items/Equipment/Backpacks/Backpack_IIFS_FieldPack.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo sac_a_dos4 {
+     Offset 0.8377 1.3395 -2.1849
+     Angles -31.5177 141.4619 14.6143
+     Enabled 1
+     Prefab "{06B68C58B72EAAC6}Prefabs/Items/Equipment/Backpacks/Backpack_ALICE_Medium.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo sac_a_dos5 {
+     Offset -0.2553 1.1275 -1.5867
+     Angles 6.9164 -172.63879 90.3541
+     Enabled 1
+     Prefab "{95D4766BBE46F23D}Prefabs/Items/Equipment/Backpacks/Backpack_IIFS_FieldPack.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo caisse_a_munitions {
+     Offset -0.0525 1.1649 -0.4025
+     Angles -89.4486 -79.618 170.0139
+     Enabled 1
+     Prefab "{587076AAD5B4A6E6}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/CO_DropOffCrate_Weapons_US.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7" {
+     Offset -0.2041 0.8958 -0.9901
+     Angles -0.5163 179.739 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.2" {
+     Offset -0.2041 0.8958 -0.8268
+     Angles -0.5163 179.739 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.3" {
+     Offset -0.2041 0.8958 -0.6626
+     Angles -0.5163 179.739 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.4" {
+     Offset -0.2041 0.8958 -0.5007
+     Angles -0.5163 179.739 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.5" {
+     Offset -0.2041 0.8958 -0.3357
+     Angles -0.5163 179.739 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.8" {
+     Offset -0.2041 1.0813 -0.482
+     Angles -0.5163 122.5753 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.9" {
+     Offset -0.1687 1.0813 -0.8057
+     Angles -0.5163 96.0987 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.6" {
+     Offset -0.2162 0.8958 -0.1046
+     Angles -0.5163 136.84241 0.3963
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo "caisse12.7.7" {
+     Offset -0.2206 1.1619 -0.108
+     Angles -89.5493 58.6495 121.4822
+     Enabled 1
+     Prefab "{C820846B0521423B}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_4AP_1APIT.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo camouflage {
+     Offset -0.7662 1.1627 -1.8229
+     Angles 0.3896 -179.8649 0.3844
+     Enabled 1
+     Prefab "{343F1708E7B9E288}Prefabs/Structures/Military/CamoNets/FIA/CamoNet_Folded_FIA_01_V1.et"
+     DisablePhysicsInteraction 1
+    }
+    RegisteringComponentSlotInfo camohumvee {
+     Offset 0.0398 1.34 -2.0366
+     Angles 0.3947 91.6667 -0.3792
+     Enabled 1
+     Prefab "{0B49B43A41505E92}Prefabs/Structures/Military/CamoNets/US/CamoNet_Folded_US.et"
+     DisablePhysicsInteraction 1
+    }
+   }
+  }
+ }
+ coords -0.743 0.94 0.085
+}

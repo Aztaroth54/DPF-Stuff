@@ -1,0 +1,38 @@
+Vehicle : "{98225ED6D5F724D7}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_armed_gunship_empty.et" {
+ ID "5A7CEB06421662F8"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B1113E402A23A9F}" {
+     SourceMaterial "Exterier_35715EB3956D22B9"
+     AssignedMaterial "{E4A21E963B1FA777}Assets/Vehicles/Helicopters/Mi8/Data/DPF_Mi8MT_Arctic_Ghost.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#AR-Vehicle_Mi8MT_Gunship_Name_HE"
+    m_Image "{E5760A69CF030784}UI/Textures/EditorPreviews/Vehicles/Helicopters/Mi8MT/Mi8MT_armed_gunship_HE.edds"
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 2625
+     }
+     SCR_EntityBudgetValue "{611E87CA7FF4ED82}" {
+      m_BudgetType RANK_CAPTAIN
+      m_Value 5
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WeaponRackSlotInfo Hardpoints {
+     Prefab "{629B8F3526406B55}Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/DPF_Mi8MT_Hardpoints_HE_Arctic_Ghost.et"
+    }
+    RegisteringComponentSlotInfo CockpitArmor {
+     Prefab "{003586C08D84649E}Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/DPF_Mi8MT_Armor_Arctic_Ghost.et"
+    }
+   }
+  }
+ }
+}

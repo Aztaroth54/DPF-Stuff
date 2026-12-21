@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{19C2DD781A386E6C}Prefabs/Vehicles/Tracked/M2A2/DPF_ArlandV2_M2A2_BUSK_USSR.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
