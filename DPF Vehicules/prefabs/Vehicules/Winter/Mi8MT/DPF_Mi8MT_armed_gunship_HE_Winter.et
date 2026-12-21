@@ -1,0 +1,29 @@
+Vehicle : "{3C6B3ED0C3AC30D5}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_armed_gunship_HE.et" {
+ ID "5A7CEB06421662F8"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6EC1F88B74E43682}" {
+     SourceMaterial "Exterier_35715EB3956D22B9"
+     AssignedMaterial "{0AB5B6FC72C18F74}Assets/DPF/Winter/Mi8_Body_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF Mi-8MT armed gunship HE Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WeaponRackSlotInfo Hardpoints {
+     Prefab "{5C877ACE7A009BFA}prefabs/Vehicules/Winter/Parts/DPF_Mi8MT_Hardpoints_HE_Winter.et"
+    }
+    RegisteringComponentSlotInfo CockpitArmor {
+     Prefab "{549ED5A873015633}prefabs/Vehicules/Winter/Parts/DPF_Mi8MT_armor_Winter.et"
+    }
+   }
+  }
+ }
+}

@@ -23,11 +23,6 @@ PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/Per
 }
 SCR_GameModeCampaign DPF_ArlandV2_Mode : "{3B230AAC5252108F}Prefabs/MP/Modes/Conflict/GameMode_Campaign.et" {
  components {
-  SCR_XPHandlerComponent "{5CAAA397E5408ABF}" {
-   m_fWCS_FIASeizeXpMultiplier 0.35
-   m_sXPRewardsConfig "{3B3E64B4C669678C}Configs/Campaign/ArlandV2_XP.conf"
-   m_rWCSLogisticsRewardConfig "{2FE2F433798FDE46}Configs/Campaign/ArlandV2_Logistics.conf"
-  }
   SCR_CacheManagerComponent "{691E6E472CBA6978}" {
    m_iAmount 3
    m_sTerrainConfig "{8E573788A979EBAB}Configs/Campaign/CampaignCachePool/CampaignCachePool_Arland.conf"
@@ -74,24 +69,29 @@ SCR_GameModeCampaign DPF_ArlandV2_Mode : "{3B230AAC5252108F}Prefabs/MP/Modes/Con
     }
    }
   }
+  SCR_XPHandlerComponent "{5CAAA397E5408ABF}" {
+   m_sXPRewardsConfig "{3B3E64B4C669678C}Configs/Campaign/ArlandV2_XP.conf"
+   m_rWCSLogisticsRewardConfig "{2FE2F433798FDE46}Configs/Campaign/ArlandV2_Logistics.conf"
+   m_fWCS_FIASeizeXpMultiplier 0.35
+  }
  }
  coords 26.726 0 10.962
  m_iControlPointsThreshold 5
  m_fVictoryTimer 600
- m_iMinStartingSupplies 1500
- m_iMaxStartingSupplies 1500
- m_iSuppliesArrivalInterval 5
- m_iSuppliesArrivalIntervalSource 5
  m_iSuppliesReplenishThreshold 15000
  m_iQuickSuppliesReplenishThreshold 0
- m_bSuppliesAutoRegenerationEnabled 1
+ m_iSuppliesArrivalInterval 5
  m_iRegularSuppliesIncome 100
  m_iRegularSuppliesIncomeBase 10
  m_iRegularSuppliesIncomeExtra 0
  m_iHQStartingSupplies 15000
+ m_iMinStartingSupplies 1500
+ m_iMaxStartingSupplies 1500
  m_bINDFORCanSpawnOnBases 0
  m_bSpawnRandomCaches 1
  m_bRandomSpawnpointsEnabled 1
+ m_bSuppliesAutoRegenerationEnabled 1
+ m_iSuppliesArrivalIntervalSource 5
 }
 ScriptedChatEntity : "{536D80EB494DDC43}Prefabs/MP/Campaign/CampaignMPChatEntity.et" {
  coords 20.291 0 5.837
@@ -104,6 +104,12 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
      m_aMultiLists {
       SCR_EntityCatalogMultiListEntry "{605697836F02AFD9}" {
        m_aEntities {
+        SCR_EntityCatalogEntry "{66D695938B846982}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6064E51CDD8FF121}" {
+         m_bEnabled 0
+        }
         SCR_EntityCatalogEntry "{652707EC8B4F0139}" {
          m_bEnabled 0
         }
@@ -323,12 +329,13 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     }
    }
    m_aStartingVehicles {
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{BC9049451A485739}Prefabs/Vehicles/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et"
-    "{A1B42427DEFC20E4}Prefabs/Vehicles/Wheeled/UAZ469/DPF_UAZ469_USSR_CAM.et"
+    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{46C07EE2D756FB92}prefabs/Vehicules/Winter/UAZ469/DPF_UAZ469_USSR_CAM_Winter.et"
    }
+   m_MobileHQPrefab "{107B4239477816BF}prefabs/Vehicules/Winter/Campaign/DPF_CampaignMobileAssemblyEast_Winter.et"
    m_BaseBuildingSupplyDepot "{69F179CCDA5BE533}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyStorage_S_USSR_01.et"
   }
   SCR_CampaignFaction "{50B30C3ADB052C80}" {
@@ -337,6 +344,12 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
      m_aMultiLists {
       SCR_EntityCatalogMultiListEntry "{60569780DE4EE17A}" {
        m_aEntities {
+        SCR_EntityCatalogEntry "{66D69589A3F06A5A}" {
+         m_bEnabled 0
+        }
+        SCR_EntityCatalogEntry "{6064E51C196084B2}" {
+         m_bEnabled 0
+        }
         SCR_EntityCatalogEntry "{6484BA2451EAD6CE}" {
          m_bEnabled 0
         }
@@ -695,12 +708,13 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     }
    }
    m_aStartingVehicles {
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{DEC5D6D2FFA9A89F}Prefabs/Vehicles/Wheeled/M923A1/DPFM923A1_transport_MERDC.et"
-    "{42671D7B487713AF}Prefabs/Vehicles/Wheeled/M998/DPFM998_US_CAM_transport_Accessoires.et"
+    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
+    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
+    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
+    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
+    "{DC8F33485B6C3F1D}prefabs/Vehicules/Winter/M998/DPFM998_US_CAM_transport_Accessoires_Winter.et"
    }
+   m_MobileHQPrefab "{1D468D99986C3D8C}prefabs/Vehicules/Winter/Campaign/DPF_CampaignMobileAssemblyWest_Winter.et"
    m_BaseBuildingSupplyDepot "{94D9E9B690F98756}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_US_01.et"
   }
   SCR_CampaignFaction "{56F0C3A6336375DC}" {
@@ -2172,7 +2186,7 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     ID "606078EE23DE48AC"
     coords 20.578 -0.611 -9.751
    }
-   $grp GenericEntity : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau Reglement.et" {
+   $grp GenericEntity : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau_qr_code.et" {
     panneau_regle_ussr {
      components {
       MeshObject "{5872F0EB7FA40561}" {
@@ -2227,11 +2241,11 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     ID "606078EE23DE48AC"
     coords 0 0 28.291
    }
-   GenericEntity panneau_qr_code_us : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau Reglement.et" {
+   GenericEntity panneau_qr_code_us : "{07BF5203615F2D64}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau_qr_code.et" {
     coords -6.748 0 13.817
     angles 0 47.024 0
    }
-   GenericEntity panneau_regle_us : "{1E6DD26213FF47C0}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau QR.et" {
+   GenericEntity panneau_regle_us : "{1E6DD26213FF47C0}DPFPanneaux/Prefabs/Props/Signs/Industrial/Panneau_regle.et" {
     coords -6.792 0 25.94
     angles 0 127.961 0
    }
@@ -2650,7 +2664,7 @@ GenericEntity : "{1A8791C2BC2B8B75}Prefabs/Structures/Military/Flags/FlagPole_01
  coords 2535.025 143.661 2256.48
 }
 GenericEntity : "{1EB5949DF6738E38}Prefabs/Compositions/Slotted/SlotFlatSmall/VehicleMaintenance_S_USSR_01.et" {
- coords 1178.596 1.156 3318.513
+ coords 1180.433 1.125 3303.727
  angles 0 -90.024 0
 }
 $grp GenericEntity : "{1FE6CA907FA552E7}Prefabs/Compositions/Slotted/SlotFlatSmall/SupplyCache_S_FIA_04.et" {
@@ -3015,8 +3029,19 @@ $grp GenericEntity : "{3AE1A95C1023F894}Prefabs/Compositions/Slotted/SlotFlatSma
  }
 }
 GenericEntity : "{4510C273B794F3A9}Prefabs/Compositions/Slotted/SlotFlatMedium/VehicleMaintenance_M_USSR_01.et" {
- coords 1173.105 1.125 3309.009
- angles 0 -90.939 0
+ coords 1147.589 1.156 3326.974
+ angles 0 173.962 0
+ {
+  GenericEntity {
+   ID "5D45393C2BCAFA5E"
+   coords -8.88 0.001 7.836
+  }
+  GenericEntity {
+   ID "5E6906883925CB36"
+   coords 0 0 0
+   angles 0 4.516 0
+  }
+ }
 }
 GenericEntity : "{47789BA6E9CA2928}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_03_Campaign.et" {
  coords 1413.305 35.717 2353.958
@@ -3072,6 +3097,9 @@ GenericEntity Tower : "{522DCD528AE27052}Prefabs/Systems/MilitaryBase/ConflictRe
    angles 0 8.918 0
   }
  }
+}
+GenericEntity : "{525C793E1943EA06}Prefabs/Compositions/Slotted/SlotFlatLarge/Helipad_L_Conflict_USSR_01.et" {
+ coords 1597.933 4.575 890.79
 }
 GenericEntity : "{54523DB76981D7E0}PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CzechHedgehog_S_01_painted.et" {
  coords 1674.423 34.97 3236.443
@@ -3550,8 +3578,8 @@ $grp GenericEntity : "{6FD54E69CFDD6B07}Prefabs/Props/Industrial/BarrelFuel_01_c
  }
 }
 GenericEntity : "{73604060A04CBB85}Prefabs/Compositions/Slotted/SlotFlatSmall/FuelStorage_S_USSR_01.et" {
- coords 1198.721 0.906 3276.527
- angles 0 -66.142 0
+ coords 1200.394 2.246 3338.494
+ angles 0 -72.746 0
 }
 GenericEntity : "{74843BB0BF08A845}Prefabs/Vegetation/Cuttings/Corylus_avellana_small_01.et" {
  coords 3187.85 9.993 2823.355
@@ -3652,8 +3680,20 @@ GenericEntity : "{777E1B31B83D74E4}PrefabsEditable/Auto/Compositions/Misc/SubCom
  angles 0 97.597 0
 }
 GenericEntity : "{77F90F896D5145C9}Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_Conflict_US_01.et" {
- coords 1670.9 5.814 911.944
+ coords 1687.171 5.917 903.796
  angles -3.775 -84.588 -7.493
+ {
+  GenericEntity {
+   ID "630682527EC5D40E"
+   coords 2.606 0 1.042
+   {
+    StaticModelEntity {
+     ID "5CB6B284E99923C6"
+     coords -0.384 0 0
+    }
+   }
+  }
+ }
 }
 $grp GenericEntity : "{78E7F5C4FFC687D5}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_02_Campaign.et" {
  {
@@ -6491,6 +6531,10 @@ GenericEntity : "{9F9924B626C5FA2C}Prefabs/Compositions/Slotted/SlotRoadLarge/Ch
  coords 2017.624 13.555 3468.788
  angles -2.787 -81.534 0
 }
+GenericEntity : "{A13F6A7F82DF031C}Prefabs/Compositions/Slotted/SlotFlatLarge/Helipad_L_Conflict_US_01.et" {
+ coords 1202.292 0.906 3289.239
+ angles 0 -177.807 0
+}
 $grp StaticModelEntity : "{A46D45922F8CAD6C}Prefabs/Props/Military/Fortification/CzechHedgehog_01_painted.et" {
  {
   components {
@@ -6549,7 +6593,7 @@ GenericEntity : "{A9CF5E8C5D91C476}Prefabs/Compositions/Misc/SubCompositions/Dec
  angles 0 128.452 0
 }
 GenericEntity : "{AA96C0FB1A65B886}Prefabs/Props/Military/FieldKitchenTrailerUSSR_01.et" {
- coords 1211.039 0.905 3291.523
+ coords 1178.749 1.125 3310.958
  angles 0 0 1.79
 }
 $grp GenericEntity : "{AB1A97B1BAE8C395}Prefabs/Compositions/Slotted/SlotFlatSmall/SupplyCache_S_FIA_01.et" {
@@ -7999,11 +8043,23 @@ $grp GenericEntity : "{D6EF54367CECE1D9}Prefabs/Weapons/Explosives/Mine_TM62M/Mi
 }
 $grp GenericEntity : "{D774D8C83D10DB68}Prefabs/Compositions/Slotted/SlotFlatSmall/SupplyCache_S_USSR_01.et" {
  {
-  coords 1143.816 1.189 3279.961
-  angles 0 86.67 0
+  coords 1220.528 0.906 3293.162
+  angles 0 -85.99 0
  }
  {
   coords 1161.193 0.842 3263.744
+  {
+   GenericEntity {
+    ID "62EACD0CC8BFE73D"
+    {
+     GenericEntity {
+      ID "62F4A41DAC20AB94"
+      coords 0.788 0.03 0.486
+      angles 0 3.049 0
+     }
+    }
+   }
+  }
  }
 }
 $grp GenericEntity : "{D7F69BF7D2DCA0A8}Prefabs/Props/Industrial/Pallets/Pallet_01.et" {
@@ -8206,8 +8262,23 @@ $grp GenericEntity : "{E93A6A28B2681AB7}Prefabs/Compositions/Misc/SubComposition
  }
 }
 GenericEntity : "{ECB8E313DFBD3415}Prefabs/Compositions/Slotted/SlotFlatSmall/VehicleMaintenance_S_US_01.et" {
- coords 1644.325 4.59 909.265
- angles 3.717 4.949 -1.472
+ coords 1663.093 4.725 907.67
+ angles 1.569 93.489 3.677
+ {
+  GenericEntity {
+   ID "5D088D17AECAF9C6"
+   coords -0.049 0 2.89
+  }
+  GenericEntity {
+   ID "5D088D17AECAF951"
+   {
+    GenericEntity {
+     ID "5CB0D997DE277E19"
+     coords 0.461 -0.098 -0.412
+    }
+   }
+  }
+ }
 }
 $grp StaticModelEntity : "{EF39F5715EF2323E}Prefabs/Structures/Walls/BarbedWire/BarbedTape_01/BarbedTape_01_Short.et" {
  {
@@ -8372,12 +8443,12 @@ $grp GenericEntity : "{FA7A86697340C58C}Prefabs/Compositions/Slotted/SlotFlatSma
  }
 }
 GenericEntity : "{FB0F12529D2FD0DA}Prefabs/Props/Military/FieldKitchenTrailerUS_01.et" {
- coords 1669.62 6.973 921.62
- angles 7.935 -0.749 -5.408
+ coords 1678.381 7.901 921.972
+ angles -4.375 -83.227 -8.545
 }
 GenericEntity : "{FB18EFE9C1A81E29}Prefabs/Compositions/Slotted/SlotFlatMedium/VehicleMaintenance_M_US_01.et" {
- coords 1621.015 5.723 932.72
- angles 0.428 -85.428 -5.339
+ coords 1687.858 9.432 927.375
+ angles 2.955 56.598 4.469
 }
 $grp GenericEntity : "{FCBEDECB2A39B6BC}Prefabs/Props/Military/Generators/GeneratorPortable_USSR_01.et" {
  {
@@ -8390,6 +8461,6 @@ $grp GenericEntity : "{FCBEDECB2A39B6BC}Prefabs/Props/Military/Generators/Genera
  }
 }
 GenericEntity : "{FD952CFF9CAD3F2B}Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_USSR_01.et" {
- coords 1206.04 0.987 3295.934
- angles 0 -90.974 0
+ coords 1183.444 0.864 3315.73
+ angles 0 -89.301 0
 }

@@ -1,0 +1,41 @@
+Vehicle : "{126B6A143263C207}prefabs/Vehicules/Wheeled/M998/DPF_M998_Covered_Long_MERDC_US.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F2321D84A4AFE}" {
+     SourceMaterial "Assets/Vehicles/Wheeled/M998/Data/HMMWV_Body"
+     AssignedMaterial "{6B3F252606F9BA4A}Assets/DPF/Winter/HMMWV_Body_Merdc_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF M998 Bache longue Winter"
+    m_sFaction "US"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{5EF2BBF83F4AA908}prefabs/Vehicules/Winter/Parts/M998_MERDC_wheel_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{5EF2BBF83F4AA908}prefabs/Vehicules/Winter/Parts/M998_MERDC_wheel_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{5EF2BBF83F4AA908}prefabs/Vehicules/Winter/Parts/M998_MERDC_wheel_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{5EF2BBF83F4AA908}prefabs/Vehicules/Winter/Parts/M998_MERDC_wheel_01_Winter.et"
+    }
+    RegisteringComponentSlotInfo Tailgate {
+     Prefab "{D1E7B2BE22A0255C}prefabs/Vehicules/Winter/Parts/M998_tailgate_MERDC_Winter.et"
+    }
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{8BBA18A1199A14C3}prefabs/Vehicules/Winter/Parts/M998_canvas_long_MERDC_Winter.et"
+    }
+   }
+  }
+ }
+}

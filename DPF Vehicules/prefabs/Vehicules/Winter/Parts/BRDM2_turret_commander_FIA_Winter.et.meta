@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{92BC65C107D95C7A}prefabs/Vehicules/Winter/Parts/BRDM2_turret_commander_FIA_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

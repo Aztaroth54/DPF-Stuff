@@ -1,0 +1,12 @@
+GenericEntity : "{262E8E2506FF681D}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/FIA/Ural4320_FIA_fuel_tank.et" {
+ ID "509C81749AA060EF"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5C7AFE7053F7F555}" {
+     AssignedMaterial "{99F16FABAE0DC743}Assets/DPF/Winter/Ural_4320_Cistern_FIA_Winter.emat"
+    }
+   }
+  }
+ }
+}

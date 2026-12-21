@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E7877FF1FF9D278C}prefabs/Vehicules/Winter/UH1H/DPF_UH1H_armed_gunship_HEDP_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

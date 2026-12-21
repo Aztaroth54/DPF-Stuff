@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0788EF919790FBE5}Assets/DPF/Winter/M151A2_Body_MERDC_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

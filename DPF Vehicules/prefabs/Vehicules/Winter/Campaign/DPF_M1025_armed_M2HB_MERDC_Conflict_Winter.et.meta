@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F381491924CEA6A0}prefabs/Vehicules/Winter/Campaign/DPF_M1025_armed_M2HB_MERDC_Conflict_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

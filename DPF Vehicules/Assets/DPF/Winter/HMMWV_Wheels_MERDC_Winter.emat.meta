@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A6AEDE4C00D2AE43}Assets/DPF/Winter/HMMWV_Wheels_MERDC_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

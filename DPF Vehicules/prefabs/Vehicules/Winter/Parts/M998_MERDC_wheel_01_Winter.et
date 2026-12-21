@@ -1,0 +1,12 @@
+GenericEntity : "{DA6ED52690D48C8A}Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_MERDC_wheel_01.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5C850E583AE65621}" {
+     AssignedMaterial "{A6AEDE4C00D2AE43}Assets/DPF/Winter/HMMWV_Wheels_MERDC_Winter.emat"
+    }
+   }
+  }
+ }
+}

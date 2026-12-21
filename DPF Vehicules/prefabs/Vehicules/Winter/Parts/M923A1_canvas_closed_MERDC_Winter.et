@@ -1,0 +1,12 @@
+GenericEntity : "{574DCC9E7018F54B}Prefabs/Vehicles/Wheeled/M923A1/VehParts/M923A1_canvas_closed_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{585ADA90E0EA3E73}" {
+     AssignedMaterial "{7120C60B8A06698C}Assets/DPF/Winter/M923A1_Cargo_canvas_MERDC_Winter.emat"
+    }
+   }
+  }
+ }
+}

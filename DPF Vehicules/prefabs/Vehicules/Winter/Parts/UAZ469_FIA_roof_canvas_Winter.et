@@ -1,0 +1,15 @@
+GenericEntity : "{DE64F7587A2A8B7A}Prefabs/Vehicles/Wheeled/UAZ469/VehParts/Roof/UAZ469_FIA_roof_canvas.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{64F0D7B78F099B88}" {
+     AssignedMaterial "{88573809C2254F03}Assets/DPF/Winter/UAZ469_Details_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{64F0D7B78F099B63}" {
+     AssignedMaterial "{9CD15CC5AA1FF21D}Assets/DPF/Winter/UAZ469_Details_FIA_int_Winter.emat"
+    }
+   }
+  }
+ }
+}

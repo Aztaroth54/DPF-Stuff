@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{FDBB54A85690E66D}prefabs/Vehicules/Winter/Parts/M151A2_canvas_roof_MERDC_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

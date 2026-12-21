@@ -1,0 +1,30 @@
+Vehicle : "{43EE5E7C160576C5}prefabs/Vehicules/Wheeled/Ural4320/DPF_Ural4320_Repair_USSR.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F232BE8C4BF6F}" {
+     SourceMaterial "Ural_Body"
+     AssignedMaterial "{355D648B52AB5621}Assets/DPF/Winter/Ural_4320_Body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F232BE8C4BF73}" {
+     SourceMaterial "Ural_Details"
+     AssignedMaterial "{5FE5E722D5A8D836}Assets/DPF/Winter/Ural_4320_Details_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF Ural-4320 Reparation Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo RepairBox {
+     Prefab "{A13EA186BE265CCD}prefabs/Vehicules/Winter/Parts/Ural4320_FIA_repair_box_Winter.et"
+    }
+   }
+  }
+ }
+}

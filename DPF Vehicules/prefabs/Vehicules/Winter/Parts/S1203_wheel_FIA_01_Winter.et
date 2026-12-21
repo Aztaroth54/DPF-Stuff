@@ -1,0 +1,12 @@
+GenericEntity : "{7997B6F756342D9A}Prefabs/Vehicles/Wheeled/S1203/VehParts/Wheels/S1203_wheel_FIA_01.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6A3EA959333A74FC}" {
+     AssignedMaterial "{71048D3C101F6BF6}Assets/DPF/Winter/S1203_wheels_FIA_Winter.emat"
+    }
+   }
+  }
+ }
+}

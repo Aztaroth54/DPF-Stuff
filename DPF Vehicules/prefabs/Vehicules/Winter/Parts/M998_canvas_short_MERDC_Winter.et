@@ -1,0 +1,12 @@
+GenericEntity : "{5191CB03113ED331}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_canvas_short_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{555CC374D1BE75FD}" {
+     AssignedMaterial "{5F062DC9E708DE5A}Assets/DPF/Winter/HMMWV_Body_Merdc_Cloth_Winter.emat"
+    }
+   }
+  }
+ }
+}

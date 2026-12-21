@@ -1,0 +1,30 @@
+Vehicle : "{EFB8520591F8E613}prefabs/Vehicules/Wheeled/M151A2/DPF_M151A2_Transport_MERDC_US.et" {
+ ID "44EC665ABD2FF04B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F2326EF0FA47C}" {
+     SourceMaterial "M151A2_Body"
+     AssignedMaterial "{0788EF919790FBE5}Assets/DPF/Winter/M151A2_Body_MERDC_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F2326EF0FA444}" {
+     SourceMaterial "M151A2_Body_int_EB6777DEDBC38FB3"
+     AssignedMaterial "{32BE6D843B68542B}Assets/DPF/Winter/M151A2_Body_MERDC_int_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF M151A2 Transport Winter"
+    m_sFaction "US"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{FDBB54A85690E66D}prefabs/Vehicules/Winter/Parts/M151A2_canvas_roof_MERDC_Winter.et"
+    }
+   }
+  }
+ }
+}

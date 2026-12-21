@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2253F40E87218067}prefabs/Vehicules/Winter/Mi8MT/DPF_Mi8MT_armed_gunship_HE_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

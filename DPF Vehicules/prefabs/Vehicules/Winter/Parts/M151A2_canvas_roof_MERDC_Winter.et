@@ -1,0 +1,18 @@
+GenericEntity : "{2C1E5C34A73DD234}Prefabs/Vehicles/Wheeled/M151A2/M151A2_canvas_roof_MERDC.et" {
+ ID "3EBB276DD409FFB3"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{65048D4537D92B91}" {
+     AssignedMaterial "{32BE6D843B68542B}Assets/DPF/Winter/M151A2_Body_MERDC_int_Winter.emat"
+    }
+    MaterialAssignClass "{65048D45259DD7AB}" {
+     AssignedMaterial "{6FC0AA1FC7EE0191}Assets/DPF/Winter/M151A2_Canvas_MERDC_Winter.emat"
+    }
+    MaterialAssignClass "{65048D45259DD7A6}" {
+     AssignedMaterial "{FCC04E101EAF3E9A}Assets/DPF/Winter/M151A2_Canvas_MERDC_int_Winter.emat"
+    }
+   }
+  }
+ }
+}

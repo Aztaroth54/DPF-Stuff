@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{FB75734B8478DF22}prefabs/Vehicules/Winter/UAZ469/DPF_UAZ_469_Uncovered_USSR_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

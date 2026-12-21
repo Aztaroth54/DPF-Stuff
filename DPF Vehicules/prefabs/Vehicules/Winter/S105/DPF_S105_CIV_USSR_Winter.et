@@ -1,0 +1,39 @@
+Vehicle : "{72C90C74BF31B734}prefabs/Vehicules/Wheeled/S105/DPF_S105_CIV_USSR.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F232EFA3B1F8F}" {
+     SourceMaterial "S105Body_mat"
+     AssignedMaterial "{86351309DA6706CA}Assets/DPF/Winter/S105Body_mat_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F232EFA3B1F91}" {
+     SourceMaterial "S105Body_mat_int_FC800CBC7671EDFD"
+     AssignedMaterial "{5600347E17D4F541}Assets/DPF/Winter/S105Body_mat_FIA_int_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF S105 Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{807196EB4DD59EAE}prefabs/Vehicules/Winter/Parts/S105_wheel_FIA_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{807196EB4DD59EAE}prefabs/Vehicules/Winter/Parts/S105_wheel_FIA_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{807196EB4DD59EAE}prefabs/Vehicules/Winter/Parts/S105_wheel_FIA_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{807196EB4DD59EAE}prefabs/Vehicules/Winter/Parts/S105_wheel_FIA_01_Winter.et"
+    }
+   }
+  }
+ }
+}

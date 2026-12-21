@@ -1,0 +1,13 @@
+GenericEntity : "{11163822C9E62B3E}Prefabs/MP/Campaign/Assets/CampaignMobileAssemblyCargoEast.et" {
+ ID "5206D4E7CE97EC05"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5C7AFE704304EC72}" {
+     SourceMaterial "Ural_4320_Com_Exterior"
+     AssignedMaterial "{05DD6739111D97F5}Assets/DPF/Winter/Ural_4320_Com_FIA_Winter.emat"
+    }
+   }
+  }
+ }
+}

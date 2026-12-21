@@ -1,0 +1,12 @@
+GenericEntity : "{8ECB3331C5586A7B}Prefabs/Vehicles/Wheeled/M998/VehParts/M997_maxi_ambulance_box_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5D8CE448289525EB}" {
+     AssignedMaterial "{F3D3E187300DEE23}Assets/DPF/Winter/M997_Ambulance_Exterior_MERDC_Winter.emat"
+    }
+   }
+  }
+ }
+}

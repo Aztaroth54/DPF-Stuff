@@ -1,0 +1,13 @@
+Turret : "{43249D582603232C}Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/Mi8MT_Hardpoints_base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{1268B4996A526491}" {
+     SourceMaterial "Exterier_35715EB3956D22B9"
+     AssignedMaterial "{0AB5B6FC72C18F74}Assets/DPF/Winter/Mi8_Body_Winter.emat"
+    }
+   }
+  }
+ }
+}

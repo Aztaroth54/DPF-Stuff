@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{88B0FEA046B8DE9B}prefabs/Vehicules/Winter/Campaign/DPF_LAV25_MERDC_Conflict_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

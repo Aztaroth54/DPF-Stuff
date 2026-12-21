@@ -1,0 +1,29 @@
+Vehicle : "{4F6229D5BD61BFFC}prefabs/Vehicules/Wheeled/M998/DPF_M997_Maxi_Ambulance_MERDC_US.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F23220D416806}" {
+     SourceMaterial "Assets/Vehicles/Wheeled/M998/Data/HMMWV_Body"
+     AssignedMaterial "{6B3F252606F9BA4A}Assets/DPF/Winter/HMMWV_Body_Merdc_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF M997 Ambulance Winter"
+    m_sFaction "US"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo MaxiAmbuBox {
+     Prefab "{FD0B3B10EF67C237}prefabs/Vehicules/Winter/Parts/M997_maxi_ambulance_box_MERDC_Winter.et"
+    }
+    RegisteringComponentSlotInfo Doors_front {
+     Prefab "{AA3147277D4676AC}prefabs/Vehicules/Winter/Parts/M997_doors_front_MERDC_Winter.et"
+    }
+   }
+  }
+ }
+}

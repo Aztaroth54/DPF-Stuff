@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2CFD7F2BD5E6C94A}prefabs/Vehicules/Winter/UAZ469/DPF_UAZ_469_PKM_USSR_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

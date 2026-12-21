@@ -1,0 +1,30 @@
+Vehicle : "{53E35DEECAD5CF14}prefabs/Vehicules/Wheeled/Ural4320/DPF_Ural_4320_Tanker1_USSR.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F233CD24EA30C}" {
+     SourceMaterial "Ural_Body"
+     AssignedMaterial "{355D648B52AB5621}Assets/DPF/Winter/Ural_4320_Body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F233CD24EA314}" {
+     SourceMaterial "Ural_Details"
+     AssignedMaterial "{5FE5E722D5A8D836}Assets/DPF/Winter/Ural_4320_Details_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF Ural-4320 Citerne Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Tank {
+     Prefab "{E310D7E5D904C2CC}prefabs/Vehicules/Winter/Parts/Ural4320_FIA_fuel_tank_Winter.et"
+    }
+   }
+  }
+ }
+}

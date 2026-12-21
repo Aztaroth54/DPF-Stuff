@@ -1,0 +1,12 @@
+Turret : "{A31F0FF0EF0B74C8}Prefabs/Vehicles/Wheeled/BTR70/VehParts/Turret/BTR70_FIA_Turret.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{5C7AF5E718C24AFB}" {
+     AssignedMaterial "{F8DE40D1E5AB3D96}Assets/DPF/Winter/BTR_70_base_exterior_Body_FIA_Winter.emat"
+    }
+   }
+  }
+ }
+}

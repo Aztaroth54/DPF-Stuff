@@ -1,0 +1,30 @@
+Vehicle : "{F73A3BBE6678B2B8}prefabs/Vehicules/Wheeled/Ural4320/DPF_Ural_4320_Engineer_USSR.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F233DE02B862D}" {
+     SourceMaterial "Ural_Body"
+     AssignedMaterial "{355D648B52AB5621}Assets/DPF/Winter/Ural_4320_Body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F233DE02B8630}" {
+     SourceMaterial "Ural_Details"
+     AssignedMaterial "{5FE5E722D5A8D836}Assets/DPF/Winter/Ural_4320_Details_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF Ural-4320 Genie Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo EngineerBox {
+     Prefab "{4EC8AACA532DA62F}prefabs/Vehicules/Winter/Parts/Ural4320_FIA_engineer_box_Winter.et"
+    }
+   }
+  }
+ }
+}

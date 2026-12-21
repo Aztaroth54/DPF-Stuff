@@ -1,0 +1,30 @@
+Vehicle : "{0768CD8C4165A25A}prefabs/Vehicules/Wheeled/Ural4320/DPF_Ural_4320_Command_USSR.et" {
+ ID "5206D4E7C4A16F13"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F233D56777197}" {
+     SourceMaterial "Ural_Body"
+     AssignedMaterial "{355D648B52AB5621}Assets/DPF/Winter/Ural_4320_Body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F233D5677719A}" {
+     SourceMaterial "Ural_Details"
+     AssignedMaterial "{5FE5E722D5A8D836}Assets/DPF/Winter/Ural_4320_Details_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF Ural-4320 Commandement Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Radio {
+     Prefab "{2261E8FA740B8A78}prefabs/Vehicules/Winter/Parts/Ural4320_FIA_combox_Winter.et"
+    }
+   }
+  }
+ }
+}

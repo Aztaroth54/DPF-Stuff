@@ -1,0 +1,19 @@
+Vehicle : "{01F65EFB8D767A91}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{8EC5BD4D4BC8C325}" {
+     SourceMaterial "uaz452_body"
+     AssignedMaterial "{09FDD97DC4D5F598}Assets/DPF/Winter/uaz452_body_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF UAZ452 cargo Winter"
+    m_sFaction "USSR"
+   }
+  }
+ }
+}

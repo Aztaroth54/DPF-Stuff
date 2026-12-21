@@ -1,0 +1,15 @@
+GenericEntity : "{5BCB9E7C56EDF34E}Prefabs/Vehicles/Wheeled/UAZ469/VehParts/Doors/FIA/UAZ469_FIA_door_R02_bottom.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{64F0F4C030FDD7CE}" {
+     AssignedMaterial "{BC9C2C2C3989962A}Assets/DPF/Winter/UAZ469_Body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{64F0F4C030FDD7AB}" {
+     AssignedMaterial "{9CD15CC5AA1FF21D}Assets/DPF/Winter/UAZ469_Details_FIA_int_Winter.emat"
+    }
+   }
+  }
+ }
+}

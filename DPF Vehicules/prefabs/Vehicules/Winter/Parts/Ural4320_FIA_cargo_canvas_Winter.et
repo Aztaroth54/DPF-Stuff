@@ -1,0 +1,19 @@
+GenericEntity : "{12D7EB72A88C923F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/FIA/Ural4320_FIA_cargo_canvas.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5C7AFE706486FF8F}" {
+     AssignedMaterial "{1D705323DE610F44}Assets/DPF/Winter/Ural_4320_Cargo_FIA_Winter.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{5D83561ABAB4ED0D}" {
+   Slots {
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{0158F521FB9829CD}prefabs/Vehicules/Winter/Parts/Ural4320_FIA_canvas_Winter.et"
+    }
+   }
+  }
+ }
+}

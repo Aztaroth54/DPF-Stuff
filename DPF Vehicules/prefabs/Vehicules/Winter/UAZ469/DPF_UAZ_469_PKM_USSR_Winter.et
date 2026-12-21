@@ -1,0 +1,39 @@
+Vehicle : "{25AB892EDE0AC71B}prefabs/Vehicules/Wheeled/UAZ469/DPF_UAZ_469_PKM_USSR.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F232FA9915A1C}" {
+     SourceMaterial "UAZ469_Body"
+     AssignedMaterial "{BC9C2C2C3989962A}Assets/DPF/Winter/UAZ469_Body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F232FA9915AE0}" {
+     SourceMaterial "UAZ469_Details"
+     AssignedMaterial "{88573809C2254F03}Assets/DPF/Winter/UAZ469_Details_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF UAZ-469 PKM Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Door_L01 {
+     Prefab "{41487D86FB7E147D}prefabs/Vehicules/Winter/Parts/UAZ469_FIA_door_L01_Winter.et"
+    }
+    RegisteringComponentSlotInfo Door_R01 {
+     Prefab "{582B7275DC767C83}prefabs/Vehicules/Winter/Parts/UAZ469_FIA_door_R01_Winter.et"
+    }
+    RegisteringComponentSlotInfo Door_L02 {
+     Prefab "{5EE3AD738B0C2E78}prefabs/Vehicules/Winter/Parts/UAZ469_FIA_door_L02_Winter.et"
+    }
+    RegisteringComponentSlotInfo Door_R02 {
+     Prefab "{6597BFD8C402F938}prefabs/Vehicules/Winter/Parts/UAZ469_FIA_door_R02_Winter.et"
+    }
+   }
+  }
+ }
+}

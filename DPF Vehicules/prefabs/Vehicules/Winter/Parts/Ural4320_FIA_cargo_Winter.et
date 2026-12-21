@@ -1,0 +1,12 @@
+GenericEntity : "{655D7F2D222AACA8}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/FIA/Ural4320_FIA_cargo.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5C7AFE700E3DBC29}" {
+     AssignedMaterial "{1D705323DE610F44}Assets/DPF/Winter/Ural_4320_Cargo_FIA_Winter.emat"
+    }
+   }
+  }
+ }
+}

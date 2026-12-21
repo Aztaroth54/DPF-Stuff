@@ -1,0 +1,26 @@
+Vehicle : "{BD75A18920BD1278}Prefabs/Vehicles/Wheeled/Conflict_Variants/BTR70_Conflict.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F232C83C4E148}" {
+     SourceMaterial "BTR_70_base_exterior_Body"
+     AssignedMaterial "{F8DE40D1E5AB3D96}Assets/DPF/Winter/BTR_70_base_exterior_Body_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF BTR-70 Conflict Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{5CE38BB803A04246}prefabs/Vehicules/Winter/Parts/BTR70_FIA_Turret_Winter.et"
+    }
+   }
+  }
+ }
+}

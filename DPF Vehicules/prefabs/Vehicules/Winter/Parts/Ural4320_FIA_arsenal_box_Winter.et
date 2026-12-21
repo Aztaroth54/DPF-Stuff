@@ -1,0 +1,19 @@
+GenericEntity : "{AE98BF4439787E34}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Ural4320_FIA_arsenal_box.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5D18864FD1454763}" {
+     AssignedMaterial "{1D705323DE610F44}Assets/DPF/Winter/Ural_4320_Cargo_FIA_Winter.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{5CDEDAF3F117B260}" {
+   Slots {
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{35DE218DCA0C27CD}prefabs/Vehicules/Winter/Parts/Ural4320_FIA_canvas_closed_Winter.et"
+    }
+   }
+  }
+ }
+}

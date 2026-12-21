@@ -1,0 +1,29 @@
+Vehicle : "{F7B9B434FCFF00B3}Prefabs/Vehicles/Wheeled/Conflict_Variants/BRDM2_Conflict.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F232D016AB988}" {
+     SourceMaterial "BRDM2_body_exterior_1"
+     AssignedMaterial "{C6F0971B979A17C4}Assets/DPF/Winter/BRDM2_body_exterior_1_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF BRDM-2 Conflict Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{97F00DFCDCB3E5A8}prefabs/Vehicules/Winter/Parts/BRDM2_turret_FIA_Winter.et"
+    }
+    RegisteringComponentSlotInfo CommanderTurret {
+     Prefab "{92BC65C107D95C7A}prefabs/Vehicules/Winter/Parts/BRDM2_turret_commander_FIA_Winter.et"
+    }
+   }
+  }
+ }
+}

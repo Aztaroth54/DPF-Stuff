@@ -1,0 +1,15 @@
+GenericEntity : "{D31AE7DED1589687}Prefabs/Vehicles/Wheeled/M923A1/VehParts/M923A1_cargo_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{64CC80CB710C8705}" {
+     AssignedMaterial "{0EB03FE81DF6B85F}Assets/DPF/Winter/M923A1_Cargo_MERDC_Winter.emat"
+    }
+    MaterialAssignClass "{64CC80CB710C86DE}" {
+     AssignedMaterial "{65C055B500F74299}Assets/DPF/Winter/M923A1_Cargo_MERDC_int_Winter.emat"
+    }
+   }
+  }
+ }
+}

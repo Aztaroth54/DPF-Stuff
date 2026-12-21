@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B20DA80BE4F1BFC5}Assets/DPF/Winter/LAV25_body_exterior_MERDC_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

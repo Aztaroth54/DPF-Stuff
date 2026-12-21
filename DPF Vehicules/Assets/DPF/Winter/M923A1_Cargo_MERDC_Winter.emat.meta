@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0EB03FE81DF6B85F}Assets/DPF/Winter/M923A1_Cargo_MERDC_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

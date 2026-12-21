@@ -1,0 +1,26 @@
+Vehicle : "{198549313A4B813B}prefabs/Vehicules/Wheeled/LAV25/DPF_LAV25_MERDC_US.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F2325E93CEC7D}" {
+     SourceMaterial "LAV25_body_exterior"
+     AssignedMaterial "{B20DA80BE4F1BFC5}Assets/DPF/Winter/LAV25_body_exterior_MERDC_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF LAV-25 Winter"
+    m_sFaction "US"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{35CB70F7CEBC55A1}prefabs/Vehicules/Winter/Parts/LAV25_turret_MERDC_Winter.et"
+    }
+   }
+  }
+ }
+}

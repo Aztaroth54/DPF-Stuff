@@ -1,0 +1,12 @@
+GenericEntity : "{2B47747D85EE91A6}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/FIA/Ural4320_FIA_canvas.et" {
+ ID "7782E7168503CFC1"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5C7AFE7037CBD957}" {
+     AssignedMaterial "{E0CF91A652AE5F2B}Assets/DPF/Winter/Ural_4320_Canvas_FIA_Winter.emat"
+    }
+   }
+  }
+ }
+}

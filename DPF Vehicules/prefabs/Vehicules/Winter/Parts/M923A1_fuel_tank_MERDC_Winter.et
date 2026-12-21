@@ -1,0 +1,12 @@
+GenericEntity : "{29DC3751588E54E7}Prefabs/Vehicles/Wheeled/M923A1/VehParts/M923A1_fuel_tank_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{555C7C11D41635FD}" {
+     AssignedMaterial "{47B4BC58407CCC86}Assets/DPF/Winter/M923A1_Fuel_tank_MERDC_Winter.emat"
+    }
+   }
+  }
+ }
+}

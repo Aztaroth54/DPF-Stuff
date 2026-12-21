@@ -1,0 +1,19 @@
+GenericEntity : "{CE15E5F69BA814FC}Prefabs/Vehicles/Wheeled/M923A1/VehParts/M923A1_MERDC_arsenal_box.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5CDEDAF2419B0CEB}" {
+     AssignedMaterial "{0EB03FE81DF6B85F}Assets/DPF/Winter/M923A1_Cargo_MERDC_Winter.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{5CDEDAF2200A8040}" {
+   Slots {
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{247F3F3DB4BA66C2}prefabs/Vehicules/Winter/Parts/M923A1_canvas_closed_MERDC_Winter.et"
+    }
+   }
+  }
+ }
+}

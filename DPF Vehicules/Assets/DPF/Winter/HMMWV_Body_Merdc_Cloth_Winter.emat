@@ -1,0 +1,6 @@
+MatPBRMulti : "{B5F8D6372E8E8615}Assets/Vehicles/Wheeled/M998/Data/HMMWV_Body_Merdc_Cloth.emat" {
+ Color_1 0.906 0.922 0.914 1
+ Color_2 0.086 0.133 0.176 1
+ Color_3 0.282 0.392 0.463 1
+ Color_4 0.624 0.722 0.761 1
+}

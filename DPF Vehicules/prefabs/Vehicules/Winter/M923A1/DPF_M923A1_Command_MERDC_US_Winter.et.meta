@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7C56DD31E37B16EA}prefabs/Vehicules/Winter/M923A1/DPF_M923A1_Command_MERDC_US_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

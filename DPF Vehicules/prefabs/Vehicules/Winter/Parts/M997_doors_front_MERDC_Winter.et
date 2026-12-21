@@ -1,0 +1,12 @@
+GenericEntity : "{3F903AF6FB521851}Prefabs/Vehicles/Wheeled/M998/VehParts/M997_doors_front_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5D8CE448FD910061}" {
+     AssignedMaterial "{BE9F301B2778C8C7}Assets/DPF/Winter/HMMWV_Body_Merdc_Roof_Winter.emat"
+    }
+   }
+  }
+ }
+}

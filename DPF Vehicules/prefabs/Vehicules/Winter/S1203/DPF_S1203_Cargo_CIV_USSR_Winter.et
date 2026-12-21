@@ -1,0 +1,43 @@
+Vehicle : "{C35EA5D54EE04565}prefabs/Vehicules/Wheeled/S1203/DPF_S1203_Cargo_CIV_USSR.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F232E02CCC2D4}" {
+     SourceMaterial "S1203_body"
+     AssignedMaterial "{15A51FC131C92FDE}Assets/DPF/Winter/S1203_body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F232E02CCC2DB}" {
+     SourceMaterial "S1203_body_int_E3C99AF8C813F493"
+     AssignedMaterial "{2B6245BBCB092150}Assets/DPF/Winter/S1203_body_FIA_int_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F232E02CCC2D9}" {
+     SourceMaterial "S1203_interior"
+     AssignedMaterial "{7951315E79657562}Assets/DPF/Winter/S1203_interior_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF S1203 Cargo Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{C641C44599A1E5B6}prefabs/Vehicules/Winter/Parts/S1203_wheel_FIA_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{C641C44599A1E5B6}prefabs/Vehicules/Winter/Parts/S1203_wheel_FIA_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{C641C44599A1E5B6}prefabs/Vehicules/Winter/Parts/S1203_wheel_FIA_01_Winter.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{C641C44599A1E5B6}prefabs/Vehicules/Winter/Parts/S1203_wheel_FIA_01_Winter.et"
+    }
+   }
+  }
+ }
+}

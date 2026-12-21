@@ -1,0 +1,12 @@
+GenericEntity : "{246C60FDE9B73D97}Prefabs/Vehicles/Wheeled/M923A1/VehParts/M923A1_MERDC_repair_box.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5D649D7E7905B564}" {
+     AssignedMaterial "{00E41823A8B89242}Assets/DPF/Winter/M944A1_Repair_Truck_Body_MERDC_Winter.emat"
+    }
+   }
+  }
+ }
+}

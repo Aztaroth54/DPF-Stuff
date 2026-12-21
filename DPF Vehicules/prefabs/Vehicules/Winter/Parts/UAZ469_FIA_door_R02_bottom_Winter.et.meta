@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E82BC1B870B3997A}prefabs/Vehicules/Winter/Parts/UAZ469_FIA_door_R02_bottom_Winter.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,12 @@
+GenericEntity : "{7E7F465C4741B5D7}Prefabs/MP/Campaign/Assets/CampaignMobileAssemblyCargoWest.et" {
+ ID "5206D4E7EFE2C051"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5554D0E4A8570A47}" {
+     AssignedMaterial "{CC5AD66FA1A123DE}Assets/DPF/Winter/M923a1_COM_MERDC_Winter.emat"
+    }
+   }
+  }
+ }
+}

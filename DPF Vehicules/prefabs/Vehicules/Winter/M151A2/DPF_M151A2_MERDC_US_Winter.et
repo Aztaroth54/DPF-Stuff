@@ -1,0 +1,23 @@
+Vehicle : "{F5DB305EC55408A9}prefabs/Vehicules/Wheeled/M151A2/DPF_M151A2_MERDC_US.et" {
+ ID "44EC665ABD2FF04B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F232766799B47}" {
+     SourceMaterial "M151A2_Body"
+     AssignedMaterial "{0788EF919790FBE5}Assets/DPF/Winter/M151A2_Body_MERDC_Winter.emat"
+    }
+    MaterialAssignClass "{6B0F232766799B4E}" {
+     SourceMaterial "M151A2_Body_int_EB6777DEDBC38FB3"
+     AssignedMaterial "{32BE6D843B68542B}Assets/DPF/Winter/M151A2_Body_MERDC_int_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF M151A2 Winter"
+    m_sFaction "US"
+   }
+  }
+ }
+}

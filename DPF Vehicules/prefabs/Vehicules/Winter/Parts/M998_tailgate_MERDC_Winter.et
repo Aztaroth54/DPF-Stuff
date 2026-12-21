@@ -1,0 +1,12 @@
+GenericEntity : "{7DF13DB0BA17A6F7}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_tailgate_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{5AC6D59085581F73}" {
+     AssignedMaterial "{6B3F252606F9BA4A}Assets/DPF/Winter/HMMWV_Body_Merdc_Winter.emat"
+    }
+   }
+  }
+ }
+}

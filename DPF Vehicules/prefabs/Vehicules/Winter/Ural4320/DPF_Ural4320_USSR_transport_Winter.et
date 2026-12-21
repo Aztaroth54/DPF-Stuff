@@ -1,0 +1,30 @@
+Vehicle : "{55A8FB55219A5FA0}prefabs/Vehicules/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{5C7AFE77FF9F3125}" {
+     SourceMaterial "Ural_Body"
+     AssignedMaterial "{355D648B52AB5621}Assets/DPF/Winter/Ural_4320_Body_FIA_Winter.emat"
+    }
+    MaterialAssignClass "{5C7AFE77FF9F31CF}" {
+     SourceMaterial "Ural_Details"
+     AssignedMaterial "{5FE5E722D5A8D836}Assets/DPF/Winter/Ural_4320_Details_FIA_Winter.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF Ural-4320 Transport Winter"
+    m_sFaction "USSR"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Cargo {
+     Prefab "{6BBC04E48C64ACFE}prefabs/Vehicules/Winter/Parts/Ural4320_FIA_cargo_Winter.et"
+    }
+   }
+  }
+ }
+}
