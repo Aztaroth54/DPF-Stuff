@@ -329,10 +329,10 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     }
    }
    m_aStartingVehicles {
-    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
-    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
-    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
-    "{BAFD7EA8143267B2}prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
+    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
     "{46C07EE2D756FB92}prefabs/Vehicules/Winter/UAZ469/DPF_UAZ469_USSR_CAM_Winter.et"
    }
    m_MobileHQPrefab "{107B4239477816BF}prefabs/Vehicules/Winter/Campaign/DPF_CampaignMobileAssemblyEast_Winter.et"
@@ -2315,8 +2315,8 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
     m_bIsControlPoint 1
     m_bIsSupplyHub 1
-    m_sBaseName "Borregard"
-    m_sBaseNameUpper "BORREGARD"
+    m_sBaseName "Beauregard"
+    m_sBaseNameUpper "BEAUREGARD"
    }
   }
   coords 3297.467 2 2860.182
