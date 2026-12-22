@@ -155,7 +155,21 @@ modded class SCR_CampaignMilitaryBaseComponent
    for (int i=0;i<c.GetContainerCount();i++)
    {
     SCR_ResourceContainer bin=c.GetContainerQueue().GetContainerAt(i);
-    if(bin && bin.GetStorageType()==EResourceContainerStorageType.STORED) stores.Insert(bin);
+    if (!bin || bin.GetStorageType()!=EResourceContainerStorageType.STORED) continue;
+    // The deployable depot mirrors three physical 1000-unit containers.
+    // Exclude its capacity from trimming without shifting the cut to other stores.
+    IEntity owner=bin.GetOwner();
+    if (owner && owner.GetPrefabData())
+    {
+     string depotPrefab=owner.GetPrefabData().GetPrefabName();
+     if (depotPrefab.Contains("{E8064D678E35371C}") || depotPrefab.Contains("{DCF98C52604D3EE2}") ||
+         depotPrefab.Contains("{D882E25557A0ABC6}") || depotPrefab.Contains("{A68CCD91BEC95C7B}"))
+     {
+      excess-=bin.GetMaxResourceValue();
+      continue;
+     }
+    }
+    stores.Insert(bin);
    }
    foreach (SCR_ResourceContainer storage:stores)
    {
