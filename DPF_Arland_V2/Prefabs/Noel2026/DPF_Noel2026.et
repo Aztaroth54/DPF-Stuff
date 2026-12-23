@@ -1,0 +1,17 @@
+SCR_DestructibleEntity : "{54C82F5580D6C936}Prefabs/Structures/Signs/SignLarge_02/SignLarge_02_345x166.et" {
+ ID "50D67C36F4200F97"
+ components {
+  MeshObject "{54969A6AAAADA251}" {
+   Materials {
+    MaterialAssignClass "{65A874ACDD989723}" {
+     SourceMaterial "SignLarge_02_345x240"
+     AssignedMaterial "{0502260A6DD698B4}Prefabs/Noel2026/Noel.emat"
+    }
+    MaterialAssignClass "{65A874ACDD98973B}" {
+     SourceMaterial "SignLarge_02_345x240_MLOD"
+     AssignedMaterial "{32A66B86D77B3981}Prefabs/Noel2026/Noel_MLOD.emat"
+    }
+   }
+  }
+ }
+}

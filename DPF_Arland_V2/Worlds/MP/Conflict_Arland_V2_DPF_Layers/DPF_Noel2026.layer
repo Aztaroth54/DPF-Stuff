@@ -1,0 +1,32 @@
+SCR_DestructibleEntity DPF_Noel_HQWest : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 1155.7700 1.9762 3292.7550
+ angles 0 -0.00001 0
+}
+SCR_DestructibleEntity DPF_Noel_HQEast : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 1619.6900 5.0011 910.7840
+ angles 0 -0.00001 0
+}
+SCR_DestructibleEntity DPF_Noel_AirportNorth : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 941.3039 39.2617 2889.0565
+ angles 0 -126.03305 0
+}
+SCR_DestructibleEntity DPF_Noel_MossHill : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 2284.4853 90.3716 1224.9396
+ angles 0 -66.60131 0
+}
+SCR_DestructibleEntity DPF_Noel_MilitarySouth : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 1411.3500 11.8180 1865.6650
+ angles 0 -0.00001 0
+}
+SCR_DestructibleEntity DPF_Noel_Farm : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 2208.6147 54.2698 2889.6201
+ angles 0 -163.58719 0
+}
+SCR_DestructibleEntity DPF_Noel_BeauregardBase : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 3291.5771 2.8455 2866.1480
+ angles 0 -30.21101 0
+}
+SCR_DestructibleEntity DPF_Noel_ArlevilleBase : "{9E73F8FC2B36EF84}Prefabs/Noel2026/DPF_Noel2026.et" {
+ coords 2720.0557 78.4203 1685.3023
+ angles 0 -42.40150 0
+}

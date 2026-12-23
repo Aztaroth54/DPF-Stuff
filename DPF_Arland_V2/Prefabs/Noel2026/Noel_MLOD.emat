@@ -1,0 +1,4 @@
+MatPBRBasic : "{E75D56E5A303EA8B}Assets/Structures/Signs/SignLarge_02/Data/SignLarge_02_345x240_MLOD.emat" {
+ MetalnessScale 0
+ BCRMap "{8A6E326E6C01A109}Prefabs/Noel2026/Noel_BCR.edds"
+}
