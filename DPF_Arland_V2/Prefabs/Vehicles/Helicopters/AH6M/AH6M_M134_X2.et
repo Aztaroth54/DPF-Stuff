@@ -3,11 +3,11 @@ Vehicle {
  components {
   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "AH-6M M134 x2 - Major"
+    Name "AH-6M M134 x2 - Capitaine"
     m_EntityBudgetCost {
      SCR_EntityBudgetValue "{5EF07CE9B4A73374}" {
-      m_BudgetType RANK_MAJOR
-      m_Value 6
+      m_BudgetType RANK_CAPTAIN
+      m_Value 5
      }
     }
    }
