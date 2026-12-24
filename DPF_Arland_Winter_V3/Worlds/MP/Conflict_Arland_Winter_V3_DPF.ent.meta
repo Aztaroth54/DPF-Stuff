@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C1780AE401F5A0DC}Worlds/MP/Conflict_Arland_Winter_V3_DPF.ent"
+ Configurations {
+  ENTResourceClass PC {
+  }
+  ENTResourceClass XBOX_ONE : PC {
+  }
+  ENTResourceClass XBOX_SERIES : PC {
+  }
+  ENTResourceClass PS4 : PC {
+  }
+  ENTResourceClass PS5 : PC {
+  }
+  ENTResourceClass HEADLESS : PC {
+  }
+ }
+}

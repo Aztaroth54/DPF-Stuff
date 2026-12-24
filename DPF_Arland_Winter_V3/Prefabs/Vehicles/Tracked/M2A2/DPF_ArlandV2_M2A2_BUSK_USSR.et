@@ -1,0 +1,216 @@
+Tank : "{ABCC1FF0D6096E47}Prefabs/Vehicles/Tracked/M2A2/M2A2_Base.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  BaseLightManagerComponent "{51E210F17D2534F7}" {
+   LightSlots {
+    SCR_LightSlot "{5EE66843C88311FB}" {
+     LightPositionInfo EntitySlotInfo "{51DAAC8FC2824EEC}" {
+      Offset 1.4987 1.6749 3.6616
+     }
+    }
+    SCR_LightSlot "{5EE66843C99040C0}" {
+     LightPositionInfo EntitySlotInfo "{51DAAC8FC2824EEC}" {
+      Offset -1.1951 1.6749 3.6742
+     }
+    }
+    SCR_LightSlot "{5EE66843CAFDE67B}" {
+     LightPositionInfo EntitySlotInfo "{51E17746999D1D6E}" {
+      Offset 1.4987 1.6749 3.6616
+     }
+    }
+    SCR_LightSlot "{5EE66843CBCB7C81}" {
+     LightPositionInfo EntitySlotInfo "{51E17746999D1D6E}" {
+      Offset -1.2106 1.6749 3.6661
+     }
+    }
+    SCR_LightSlot "{6A0D8F3E1B000101}" {
+     LightPositionInfo EntitySlotInfo "{6A0D8F3E1B000102}" {
+      Offset -1.3531 1.8798 3.6609
+     }
+    }
+    SCR_LightSlot "{6A0D8F3E1B000103}" {
+     LightPositionInfo EntitySlotInfo "{6A0D8F3E1B000104}" {
+      Offset 1.6526 1.8798 3.6609
+     }
+    }
+   }
+   EmissiveSurfaceSlots {
+    SCR_EmissiveLightSurfaceSlot LHeadlight {
+     Offset 0.08 0.2 0
+    }
+    SCR_EmissiveLightSurfaceSlot RHeadlight {
+     Offset 0.08 0.2 0
+    }
+    SCR_EmissiveLightSurfaceSlot LFrontIndicator {
+     Offset 0.08 0.2 0
+    }
+    SCR_EmissiveLightSurfaceSlot RFrontIndicator {
+     Offset 0.08 0.2 0
+    }
+   }
+  }
+  RigidBody "{51DAA09FECF52BBF}" {
+   Mass 32000
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#WCS-Vehicle_M2A2_BUSK_Name"
+    m_Image "{54C2A6976F6B1643}UI/Textures/EditorPreviews/Vehicles/Tracked/M2A2/M2A2_BUSK_OD.edds"
+    m_sFaction "USSR"
+    m_aAutoLabels {
+     FACTION_USSR SIZE_M
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 2500
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{631366138943B0C8}" {
+   Attributes SCR_ItemAttributeCollection "{63136613F05224BD}" {
+    CustomAttributes {
+     PreviewRenderAttributes "{59168B38E29AEE78}" {
+      PreviewPrefab "{FA1383EA7F2E8750}Prefabs/Vehicles/Tracked/M2A2/M2A2_BUSK_Base.et"
+     }
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "USSR"
+  }
+  VehicleWheeledSimulation "{731B26FCA2F19855}" {
+   Simulation Wheeled "{4D8B26DEA5F25978}" {
+    Axles {
+     Axle "{4D8B26DF957A8E1C}" {
+      Suspension Suspension "{630F536A8C8847C7}" : "{DD12D82367649EC4}Prefabs/Vehicles/Tracked/M2A2/Configs/VehicleSimulationSuspensionFront_M2A2_BUSK_WCS.conf" {
+       MaxSteeringAngle 30
+      }
+     }
+     Axle "{4D8B26DF8CF2F3D8}" {
+      Suspension Suspension "{630F536A88CBDD85}" : "{16128BAF2F551F58}Prefabs/Vehicles/Tracked/M2A2/Configs/VehicleSimulationSuspensionMiddle_M2A2_BUSK_WCS.conf" {
+       MaxSteeringAngle 20
+      }
+     }
+     Axle "{5EE6684A6377DA4C}" {
+      Suspension Suspension "{630F536AF4FD6E4F}" : "{16128BAF2F551F58}Prefabs/Vehicles/Tracked/M2A2/Configs/VehicleSimulationSuspensionMiddle_M2A2_BUSK_WCS.conf" {
+       MaxSteeringAngle 0
+      }
+     }
+     Axle "{5EE6684A6304D5D4}" {
+      Suspension Suspension "{630F536AF1562203}" : "{16128BAF2F551F58}Prefabs/Vehicles/Tracked/M2A2/Configs/VehicleSimulationSuspensionMiddle_M2A2_BUSK_WCS.conf" {
+       MaxSteeringAngle 0
+      }
+     }
+     Axle "{5EE6684A64D9159A}" {
+      Suspension Suspension "{630F536AFD07114B}" : "{16128BAF2F551F58}Prefabs/Vehicles/Tracked/M2A2/Configs/VehicleSimulationSuspensionMiddle_M2A2_BUSK_WCS.conf" {
+       MaxSteeringAngle -20
+      }
+     }
+     Axle "{5EE6684A64EEE7E2}" {
+      Suspension Suspension "{630F536AE4C2A474}" : "{AF9B9FF5FE3A3FC3}Prefabs/Vehicles/Tracked/M2A2/Configs/VehicleSimulationSuspensionRear_M2A2_BUSK_WCS.conf" {
+       MaxSteeringAngle -30
+      }
+     }
+    }
+    InertiaOverride 130000 148000 47000
+    TyreModel Pacejka2002 "{933153074E3C0365}" {
+     NominalLoad 26500
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{5846B1E04C33931E}Prefabs/Vehicles/Tracked/M2A2/VehParts/Turret/M2A2/M2A2_Turret_BUSK_Base.et"
+    }
+    EntitySlotInfo LightMount {
+     Offset 0.08 0.2 0
+    }
+    RegisteringComponentSlotInfo BUSK_Main {
+     MergePhysics 1
+     Prefab "{DF7393FAA5CDF590}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/M2A2_BUSK_Block_Main.et"
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_FL {
+     MergePhysics 1
+     Prefab "{03B42EC50BC4F3C9}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_FL.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_FM {
+     MergePhysics 1
+     Prefab "{E628623C072164A2}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_FM.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_FR {
+     MergePhysics 1
+     Prefab "{7EACC23D6E57CF50}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_FR.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_L01 {
+     MergePhysics 1
+     Prefab "{E7945F184ED1566C}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_L01.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_L02 {
+     MergePhysics 1
+     Prefab "{DD2E674EDC2A00CB}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_L02.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_L03 {
+     MergePhysics 1
+     Prefab "{38B22BB7D0CF97A0}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_L03.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_L04 {
+     MergePhysics 1
+     Prefab "{05860E8FA5A31E97}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_L04.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_L05 {
+     MergePhysics 1
+     Prefab "{E01A4276A94689FC}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_L05.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_R01 {
+     MergePhysics 1
+     Prefab "{7E0A88E3B04D8EA5}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_R01.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_R02 {
+     MergePhysics 1
+     Prefab "{125EBC030C89018B}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_R02.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_R03 {
+     MergePhysics 1
+     Prefab "{F7C2F0FA006C96E0}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_R03.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_R04 {
+     MergePhysics 1
+     Prefab "{CAF6D5C275001FD7}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_R04.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo BUSK_R05 {
+     MergePhysics 1
+     Prefab "{2F6A993B79E588BC}Prefabs/Vehicles/Tracked/M2A2/VehParts/ERA/Body/Olive/M2A2_BUSK_Block_Olive_R05.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+   }
+  }
+ }
+}

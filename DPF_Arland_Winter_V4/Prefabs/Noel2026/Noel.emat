@@ -1,0 +1,16 @@
+MatPBRMulti : "{0189787005ADA234}Assets/Structures/Signs/SignLarge_02/Data/SignLarge_USSR_02_345x166_motherland_02.emat" {
+ UVTransform_4 MatUVTransform "{5E92CEE0B31566D8}" {
+  TilingU 1
+  TilingV 2
+  Rotation 0
+ }
+ Color_4 1 1 1 1
+ BCR_4 "{8A6E326E6C01A109}Prefabs/Noel2026/Noel_BCR.edds"
+ OverlayBlackPower 0
+ OverlayWhitePower 0
+ DirtOpacity 0
+ MudOpacity 0
+ DetNormal_4 0
+ Roughness_4 0.9
+ Metalness_4 0
+}

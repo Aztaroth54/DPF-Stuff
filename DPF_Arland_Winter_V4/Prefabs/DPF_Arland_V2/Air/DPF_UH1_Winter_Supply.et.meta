@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F1161BEA1BD529F3}Prefabs/DPF_Arland_V2/Air/DPF_UH1_Winter_Supply.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

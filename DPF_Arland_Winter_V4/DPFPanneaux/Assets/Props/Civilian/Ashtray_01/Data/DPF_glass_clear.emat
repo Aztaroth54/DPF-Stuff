@@ -1,0 +1,35 @@
+MatPBRBasicGlass {
+ Color 0.937 0.91 0.82 1
+ DiffuseIBL 0.558 0.558 0.558 1
+ Diffuse 0.018 0.018 0.018 1
+ ZWrite 0
+ Cull none
+ Sort translucent
+ CastShadow 0
+ NoDecals 1
+ SurfaceProperties "{3DC7C8A918E3F4A5}Common/Materials/Game/glass.gamemat"
+ BlendMode AlphaBlend
+ RoughnessScale 0.139
+ MetalnessScale 0.764
+ CavityFromAO 0.1
+ OpacityMap "{60972A1E2BFE9D6F}Assets/_SharedData/Glass/ST_Glass_Dirt_01_A.edds"
+ NormalPower 0.4
+ NMOMap "{5E9B5A9AF633BD94}Assets/_SharedData/Metal/ST_Steel_Battered_NMO.edds"
+ GlobalMapsUVTransform MatUVTransform "{6050C48D97309604}" {
+  TilingU 4
+  TilingV 4
+ }
+ DetailNormalPower 0.134
+ DetailNormalMap "{7E9A15F454E44987}Assets/_SharedData/Metal/ST_Scratches_03_N.edds"
+ DetailNormalMapUVTransform MatUVTransform "{6050C48F2FE33429}" {
+  TilingU 2
+  TilingV 2
+ }
+ FresnelPower 4.36
+ FresnelBias 0.21
+ Backscatterig 0.6
+ RefractionIntensity 0.05
+ ChromaticIntensity 0.13
+ ApplyWorldNormal 1
+ DimIntensity 0.65
+}

@@ -1,0 +1,31 @@
+GenericEntity CollineAuxFeux : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMilitaryBase.et" {
+ components {
+  SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+   m_fMaximumSeizingTime 90
+   m_fMinimumSeizingTime 15
+  }
+  SCR_FactionAffiliationComponent "{5AFC974A2595F05D}" {
+   "faction affiliation" "FIA"
+  }
+  SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+   m_bIsControlPoint 1
+   m_sBaseName "Colline-aux-Feux"
+   m_sBaseNameUpper "COLLINE-AUX-FEUX"
+  }
+ }
+ coords 2534.04 147.64 2284.509
+ {
+  GenericEntity {
+   ID "5CCED514A5908822"
+   coords 0 0 11.606
+  }
+  SCR_CampaignSpawnPointGroup {
+   ID "5C6696731466AF36"
+   coords -0.012 0 0
+  }
+  WCS_Core_BaseEnemyPresenceTriggerEntity {
+   ID "69BAAE24E4660292"
+   coords 0 0 0
+  }
+ }
+}

@@ -1,0 +1,10 @@
+Vehicle : "{90070ED7E5470277}prefabs/Vehicules/Winter/UH1H/DPF_UH1H_Winter.et" {
+ ID "5DB688595BAB2FD7"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "UH-1 Winter Supply"
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{AC5C2A5C9EF57CAD}Assets/Panneau/Data/Park_NoticeBoard_BCR.edds"
+ NMOMap "{948491CE47822E33}Assets/Panneau/Data/Park_NoticeBoard_NMO.edds"
+}

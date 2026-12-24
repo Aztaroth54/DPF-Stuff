@@ -1,0 +1,63 @@
+Vehicle : "{9B1BF9644E0378D6}Prefabs/Vehicles/Wheeled/M998/M998_covered_long.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B0F2321D84A4AFE}" {
+     SourceMaterial "Assets/Vehicles/Wheeled/M998/Data/HMMWV_Body"
+     AssignedMaterial "{036B6135DAF74E00}Assets/Vehicles/Wheeled/M998/Data/HMMWV_Body_Merdc.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#AR-Vehicle_M998_Canopy_Name"
+    m_Image "{923C2E141B1206BC}UI/Textures/EditorPreviews/Vehicles/Wheeled/M998/M998_covered_long_MERDC.edds"
+    m_sFaction "US"
+    m_aAutoLabels +{
+    }
+   }
+  }
+  SCR_FuelConsumptionComponent "{512CC5B0F07DA8F9}" {
+   m_fFuelConsumption 24
+   m_fFuelConsumptionIdle 0.5
+  }
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 94
+    }
+   }
+  }
+  VehicleWheeledSimulation "{731B26FCA2F19855}" {
+   Simulation Wheeled "{4D8B26DEA5F25978}" {
+    Engine Engine Engine {
+     MaxPower 184
+     MaxTorque 500
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{DA6ED52690D48C8A}Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_MERDC_wheel_01.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{DA6ED52690D48C8A}Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_MERDC_wheel_01.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{DA6ED52690D48C8A}Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_MERDC_wheel_01.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{DA6ED52690D48C8A}Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_MERDC_wheel_01.et"
+    }
+    RegisteringComponentSlotInfo Tailgate {
+     Prefab "{7DF13DB0BA17A6F7}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_tailgate_MERDC.et"
+    }
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{A87E86B68F7909DB}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_canvas_long_MERDC.et"
+    }
+   }
+  }
+ }
+}

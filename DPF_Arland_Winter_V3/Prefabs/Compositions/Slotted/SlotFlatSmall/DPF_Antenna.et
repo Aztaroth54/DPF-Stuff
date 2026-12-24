@@ -1,0 +1,137 @@
+GenericEntity : "{6E9190BC2713551D}Prefabs/Compositions/Slotted/BuildableComposition_Base.et" {
+ ID "5282DCB5DFC8538F"
+ components {
+  FactionAffiliationComponent "{6B0C953064595C8A}" {
+   "faction affiliation" ""
+  }
+  RigidBody "{5E96A067A67C5029}" {
+   Geometries {
+    PhysicsBoxGeometry UserAction {
+     Extents 5 0.5 5
+    }
+   }
+  }
+  SCR_CampaignBuildingCompositionComponent "{5E96A067C097D570}" {
+   m_AudioSourceConfigurationSpawn SCR_AudioSourceConfiguration "{5E96A067C355978C}" {
+    m_sSoundEventName "SOUND_BUILD_ANTENNA"
+   }
+  }
+  ActionsManagerComponent "{5D66ED1096104FD8}" {
+   additionalActions {
+    SCR_RadioRelayBuildingDisassemblyUserAction "{66F87AAA0DDFF5C3}" {
+    }
+   }
+  }
+  Hierarchy "{6B0C953064595CB8}" {
+   Enabled 1
+  }
+ }
+ coords 0 0 0
+ {
+  GameEntity : "{10377ABE6825CC96}Prefabs/Props/Military/Generators/GeneratorMilitary_USSR_01/GeneratorMilitary_USSR_01_camo_open.et" {
+   ID "6B0C953064583FA7"
+   components {
+    Hierarchy "{6B0C953064595CA9}" {
+     Enabled 1
+    }
+   }
+   coords 0.037 0 -3.538
+   angles 0 129.064 0
+  }
+  GenericEntity : "{265A6993697C9FE7}Prefabs/Compositions/Misc/SubCompositions/Decorations/CableReel_Radio_01.et" {
+   ID "6B0C953064583FA4"
+   coords -3.984 0 1.512
+   angles 0 74.62 0
+  }
+  GenericEntity : "{6CD65604C7945A66}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_03.et" {
+   ID "6B0C953064583FA2"
+   coords 0.397 0.1 0.457
+   angles 0 19.218 0
+  }
+  GenericEntity : "{7A4078C035F198C1}Prefabs/Structures/Military/CamoNets/FIA/CamoNet_Medium_FIA_01_V1.et" {
+   ID "6B0C953064583FA0"
+   coords 0 0 0
+  }
+  GenericEntity : "{A419F4547954DA05}Prefabs/Props/Construction/CableReel/CableReelWooden_01.et" {
+   ID "6B0C953064583FAC"
+   components {
+    Hierarchy "{6B0C953064595D53}" {
+     Enabled 1
+    }
+   }
+   coords -3.464 0.1 2.591
+   angles 0 10.472 0
+  }
+  GenericEntity : "{A4E14002C47285EE}Prefabs/Systems/Compositions/PatrolPoint/PatrolPoint_LoiterPoint_LeanLeft.et" {
+   ID "6B0C953064583FAD"
+   components {
+    Hierarchy "{6B0C953064595D58}" {
+     Enabled 1
+    }
+   }
+   coords 0.75 0 -0.04
+   angles 0 -180 0
+  }
+  GenericEntity : "{DD49716491710760}Prefabs/Props/Military/Compositions/FIA/Antenna_01_FIA.et" {
+   ID "6B0C953064583FAA"
+   coords 0 0 0
+   angles 0 -39.253 0
+  }
+  $grp GenericEntity : "{EFA7233213E77C2E}Prefabs/Systems/SpawnPoints/SpawnPosition.et" {
+   {
+    ID "6B0C953064583FAB"
+    components {
+     Hierarchy "{6B0C953064595D5E}" {
+      Enabled 1
+     }
+    }
+    coords -2.583 0.01 -2.04
+    angles 0 14.578 0
+   }
+   {
+    ID "6B0C95306459C483"
+    components {
+     Hierarchy "{6B0C953064595D42}" {
+      Enabled 1
+     }
+    }
+    coords 2.291 0.01 0.239
+    angles 0 -36.778 0
+   }
+  }
+  $grp GenericEntity : "{F0DCB55B7FDB746B}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Footprints_02.et" {
+   {
+    ID "6B0C95306459C480"
+    coords -4.772 0.1 -0.988
+    angles 0 -28.411 0
+   }
+   {
+    ID "6B0C95306459C481"
+    coords 3.737 0.1 -4.003
+    angles 0 -132.278 0
+   }
+  }
+  $grp GenericEntity : "{F76BD5785C7FE191}Prefabs/Systems/Compositions/PatrolPoint/PatrolPoint_ObservationPoint.et" {
+   {
+    ID "6B0C953064595C80"
+    components {
+     Hierarchy "{6B0C953064595D71}" {
+      Enabled 1
+     }
+    }
+    coords 6.068 0 0.481
+    angles 0 5.703 0
+   }
+   {
+    ID "6B0C95306459C49E"
+    components {
+     Hierarchy "{6B0C953064595D4C}" {
+      Enabled 1
+     }
+    }
+    coords -2.35 0 6.171
+    angles 0 -78.046 0
+   }
+  }
+ }
+}

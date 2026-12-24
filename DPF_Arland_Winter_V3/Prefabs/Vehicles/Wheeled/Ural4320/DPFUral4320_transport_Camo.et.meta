@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{94BF3FA0C124941C}Prefabs/Vehicles/Wheeled/Ural4320/DPFUral4320_transport_Camo.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
