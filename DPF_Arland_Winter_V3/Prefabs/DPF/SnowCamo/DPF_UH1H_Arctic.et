@@ -1,0 +1,32 @@
+Vehicle : "{D00D145619283A7B}Prefabs/DPF_Arland_V2/Air/DPF_UH1_Winter_Transport.et" {
+ ID "5FB4D37BFF4945C5"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{5602D61DB830DA51}" {
+     SourceMaterial "UH_1H_Body01_6224CA051369DE45"
+     AssignedMaterial "{3038BC6034D54A7F}Assets/DPF/SnowCamo/DPF_UH1H_Arctic.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "UH1H - DPF Neige"
+   }
+  }
+ }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000021"
+   coords 1.26 2.41 0.4
+   angles 0 90 0
+   scale 1.3
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000022"
+   coords -1.26 2.41 0.4
+   angles 0 -90 0
+   scale 1.3
+  }
+ }
+}

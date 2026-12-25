@@ -1,0 +1,12 @@
+MatPBRDecal {
+ Color 1 1 1 1
+ SortBias 1
+ CastShadow 0
+ DisablePriorityProbes 1
+ AlphaTest 0.3
+ BlendMode AlphaBlend
+ RoughnessScale 1.15
+ MetalnessScale 0
+ BCRMap "{8F75CCFBDD474F26}Assets/DPF/SnowCamo/DPF_Hood_Logo_BCR.edds"
+ OpacityMap "{CD2A41A9B3524536}Assets/DPF/SnowCamo/DPF_Hood_Logo_A.edds"
+}

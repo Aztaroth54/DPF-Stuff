@@ -1,0 +1,36 @@
+Vehicle : "{FB75734B8478DF22}prefabs/Vehicules/Winter/UAZ469/DPF_UAZ_469_Uncovered_USSR_Winter.et" {
+ ID "B5EC1976969D4DEE"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "UAZ469 - DPF Neige"
+   }
+  }
+ }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000011"
+   coords 0 0.83 2.245
+   angles 0 0 0
+   scale 1
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000012"
+   coords 0.945 0.87 0.5
+   angles 0 90 0
+   scale 1.1
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000013"
+   coords -0.945 0.87 0.5
+   angles 0 -90 0
+   scale 1.1
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000014"
+   coords 0 0.72 -1.895
+   angles 0 180 0
+   scale 1
+  }
+ }
+}

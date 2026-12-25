@@ -1,0 +1,8 @@
+GenericEntity {
+ ID "6B2DCC85A1564D0D"
+ components {
+  MeshObject "{532CCC5BEF1D4F32}" {
+   Object "{63166B81FD02494C}Assets/DPF/SnowCamo/DPF_Hood_Logo.xob"
+  }
+ }
+}

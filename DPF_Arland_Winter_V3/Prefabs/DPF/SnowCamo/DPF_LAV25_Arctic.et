@@ -1,0 +1,30 @@
+Vehicle : "{7333329929FF13C7}prefabs/Vehicules/Winter/LAV25/DPF_LAV25_MERDC_US_Winter.et" {
+ ID "802FFEFBF9734BC9"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "LAV25 - DPF Neige"
+   }
+  }
+ }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000008"
+   coords 0 1.10 3.235
+   angles 0 0 0
+   scale 1
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000009"
+   coords 1.275 1.42 0.65
+   angles 0 90 0
+   scale 1.5
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000000A"
+   coords -1.275 1.42 0.65
+   angles 0 -90 0
+   scale 1.5
+  }
+ }
+}

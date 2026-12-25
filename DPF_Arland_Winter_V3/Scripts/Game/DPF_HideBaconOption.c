@@ -28,3 +28,43 @@ modded class SCR_ArsenalComponent
   }
  }
 }
+
+// Filter at the player's native interaction list as well. Unlike arsenal init,
+// this runs whenever the player looks at an entity, including newly built boxes.
+// No Bacon or WCS source, prefab, or dependency is modified.
+class DPF_BaconMenu
+{
+ static bool IsBacon(BaseUserAction action)
+ {
+  return action && action.Type().ToString()=="Bacon_GunBuilderOpenAction";
+ }
+
+ static int FilterActions(array<BaseUserAction> actionsList, array<bool> canPerformList)
+ {
+  if(!actionsList || !canPerformList || actionsList.Count()!=canPerformList.Count())return 0;
+  int removed=0;
+  for(int i=actionsList.Count()-1;i>=0;i--)
+  {
+   if(!IsBacon(actionsList[i]) || !DPF_AVRules.Active())continue;
+   actionsList.RemoveOrdered(i);
+   canPerformList.RemoveOrdered(i);
+   removed++;
+  }
+  return removed;
+ }
+}
+
+modded class SCR_InteractionHandlerComponent
+{
+ override void AggregateActions(array<BaseUserAction> actionsList, array<bool> canPerformList)
+ {
+  DPF_BaconMenu.FilterActions(actionsList,canPerformList);
+  super.AggregateActions(actionsList,canPerformList);
+ }
+
+ override void DoProcessInteraction(ChimeraCharacter user, UserActionContext context, BaseUserAction action, bool canPerform, bool performInput, float timeSlice, SCR_BaseInteractionDisplay display)
+ {
+  if(DPF_BaconMenu.IsBacon(action) && DPF_AVRules.Active())return;
+  super.DoProcessInteraction(user,context,action,canPerform,performInput,timeSlice,display);
+ }
+}

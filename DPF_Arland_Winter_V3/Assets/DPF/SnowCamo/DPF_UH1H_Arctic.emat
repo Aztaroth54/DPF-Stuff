@@ -1,0 +1,39 @@
+MatPBRMulti {
+ Color 1 1 1 1
+ RoughnessScale 1.15
+ GlobalMCRMap "{19ABB71E08563DA9}Assets/Vehicles/Helicopters/UH1H/Data/UH_1H_New_Body_MCR.edds"
+ UVSrcGlobalMaps "UV set 2"
+ MaskMap "{D99C744139A9837A}Assets/Vehicles/Helicopters/UH1H/Data/UH_1H_New_Body_GLOBAL_MASK.edds"
+
+ UVSrcDetail "UV set 2"
+ Enabled_4 1
+ Color_4 1 1 1 1
+ BCR_4 "{D7F68AAB219E40CF}Assets/DPF/SnowCamo/DPF_UH1_Snow_BCR.edds"
+ NMO_4 "{5E9B5A9AF633BD94}Assets/_SharedData/Metal/ST_Steel_Battered_NMO.edds"
+ UVTransform_4 MatUVTransform "{5E75BD2C970D4864}" { TilingU 2 TilingV 2 }
+ Roughness_4 1.5
+ Metalness_4 0
+ Enabled_3 1
+ Color_3 1 1 1 1
+ BCR_3 "{D7F68AAB219E40CF}Assets/DPF/SnowCamo/DPF_UH1_Snow_BCR.edds"
+ NMO_3 "{5E9B5A9AF633BD94}Assets/_SharedData/Metal/ST_Steel_Battered_NMO.edds"
+ UVTransform_3 MatUVTransform "{B44564EDB6794464}" { TilingU 2 TilingV 2 }
+ DetNormal_3 0.4
+ Roughness_3 1.5
+ Metalness_3 0
+ Enabled_2 1
+ Color_2 1 1 1 1
+ BCR_2 "{D7F68AAB219E40CF}Assets/DPF/SnowCamo/DPF_UH1_Snow_BCR.edds"
+ NMO_2 "{5E9B5A9AF633BD94}Assets/_SharedData/Metal/ST_Steel_Battered_NMO.edds"
+ UVTransform_2 MatUVTransform "{6ED8FF68BE1F4236}" { TilingU 2 TilingV 2 }
+ DetNormal_2 0.4
+ Roughness_2 1.5
+ Metalness_2 0
+ Color_1 1 1 1 1
+ BCR_1 "{D7F68AAB219E40CF}Assets/DPF/SnowCamo/DPF_UH1_Snow_BCR.edds"
+ NMO_1 "{5E9B5A9AF633BD94}Assets/_SharedData/Metal/ST_Steel_Battered_NMO.edds"
+ UVTransform_1 MatUVTransform "{3124BFAC1BD84878}" { TilingU 2 TilingV 2 }
+ DetNormal_1 0.4
+ Roughness_1 1.5
+ Metalness_1 0
+}

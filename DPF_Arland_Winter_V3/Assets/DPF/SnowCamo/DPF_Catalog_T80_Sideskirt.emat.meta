@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D98A893DA1FB4E68}Assets/DPF/SnowCamo/DPF_Catalog_T80_Sideskirt.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,11 @@
+MetaFileClass {
+ Name "{92140EC7E3F9428B}Prefabs/DPF/SnowCamo/DPF_S1203_Arctic.et"
+ Configurations {
+  EntityTemplateResourceClass PC {}
+  EntityTemplateResourceClass XBOX_ONE : PC {}
+  EntityTemplateResourceClass XBOX_SERIES : PC {}
+  EntityTemplateResourceClass PS4 : PC {}
+  EntityTemplateResourceClass PS5 : PC {}
+  EntityTemplateResourceClass HEADLESS : PC {}
+ }
+}

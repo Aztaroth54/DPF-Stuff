@@ -1,0 +1,36 @@
+Vehicle : "{237A0E5150CEAC25}prefabs/Vehicules/Winter/M151A2/DPF_M151A2_MERDC_US_Winter.et" {
+ ID "C1B73A0BA17A4505"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "M151A2 - DPF Neige"
+   }
+  }
+ }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000001"
+   coords 0 0.7 1.785
+   angles 0 0 0
+   scale 0.9
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000002"
+   coords 0.765 0.83 0.08
+   angles 0 90 0
+   scale 1.05
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000003"
+   coords -0.765 0.83 0.08
+   angles 0 -90 0
+   scale 1.05
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000004"
+   coords 0 0.68 -1.805
+   angles 0 180 0
+   scale 0.9
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A54AA0677BE34B7E}Assets/DPF/SnowCamo/DPF_Catalog_Mi24_ext3.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

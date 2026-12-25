@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{63166B81FD02494C}Assets/DPF/SnowCamo/DPF_Hood_Logo.xob"
+ Configurations {
+  FBXResourceClass PC {
+   SourceFile "DPF_Hood_Logo.fbx"
+   MaterialAssigns {
+    MaterialAssignClass "{FF8CA7E91B4B4C99}" {
+     SourceMaterial "DPF_Logo"
+     AssignedMaterial "{3851C3AD1AC54378}Assets/DPF/SnowCamo/DPF_Hood_Logo.emat"
+    }
+   }
+   MeshParams {
+    MeshParam DPF_Logo {
+    }
+   }
+   Common TXOCommonClass "{F092105A591446DA}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.0"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+  }
+  FBXResourceClass PS4 : PC {
+  }
+  FBXResourceClass PS5 : PC {
+  }
+  FBXResourceClass HEADLESS : PC {
+  }
+ }
+}

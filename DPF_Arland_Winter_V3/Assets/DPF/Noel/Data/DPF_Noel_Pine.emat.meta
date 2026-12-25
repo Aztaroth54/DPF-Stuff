@@ -1,0 +1,11 @@
+MetaFileClass {
+ Name "{9A0179ACCA7944D6}Assets/DPF/Noel/Data/DPF_Noel_Pine.emat"
+ Configurations {
+  EMATResourceClass PC {}
+  EMATResourceClass XBOX_ONE : PC {}
+  EMATResourceClass XBOX_SERIES : PC {}
+  EMATResourceClass PS4 : PC {}
+  EMATResourceClass PS5 : PC {}
+  EMATResourceClass HEADLESS : PC {}
+ }
+}

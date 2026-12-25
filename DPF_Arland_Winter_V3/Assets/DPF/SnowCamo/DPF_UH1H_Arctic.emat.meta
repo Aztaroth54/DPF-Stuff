@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3038BC6034D54A7F}Assets/DPF/SnowCamo/DPF_UH1H_Arctic.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

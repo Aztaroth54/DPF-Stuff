@@ -1,0 +1,7 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ RoughnessScale 1.15
+ MetalnessScale 0
+ BCRMap "{D7F68AAB219E40CF}Assets/DPF/SnowCamo/DPF_UH1_Snow_BCR.edds"
+ NMOMap "{6ACACBE77F389E9A}Assets/Vehicles/Tracked/T80U/Data/Hull_Mid_PLate.002_NMO.edds"
+}

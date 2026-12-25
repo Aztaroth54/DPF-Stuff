@@ -1,0 +1,36 @@
+Vehicle : "{64801436F0478897}prefabs/Vehicules/Winter/UAZ452/DPF_UAZ452_transport_Winter.et" {
+ ID "A01ABD16CF2A47B2"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "UAZ452 - DPF Neige"
+   }
+  }
+ }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000001D"
+   coords 0 0.75 2.065
+   angles 0 0 0
+   scale 1.1
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000001E"
+   coords 1.005 0.78 0
+   angles 0 90 0
+   scale 1.29
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000001F"
+   coords -1.005 0.78 0
+   angles 0 -90 0
+   scale 1.29
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000020"
+   coords 0 0.75 -2.155
+   angles 0 180 0
+   scale 1.1
+  }
+ }
+}

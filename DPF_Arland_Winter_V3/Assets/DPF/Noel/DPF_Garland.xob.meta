@@ -1,0 +1,49 @@
+MetaFileClass {
+ Name "{088D0D9F681E49DD}Assets/DPF/Noel/DPF_Garland.xob"
+ Configurations {
+  FBXResourceClass PC {
+   SourceFile "DPF_Garland.fbx"
+   MaterialAssigns {
+    MaterialAssignClass "{61F8EBA43ED9476E}" {
+     SourceMaterial "DPF_Noel_Cable"
+     AssignedMaterial "{26AE2DB113B74E13}Assets/DPF/Noel/Data/DPF_Noel_Cable.emat"
+    }
+    MaterialAssignClass "{222AA1F33EBA45F4}" {
+     SourceMaterial "DPF_Noel_Red"
+     AssignedMaterial "{DEF0DB756F3B4A50}Assets/DPF/Noel/Data/DPF_Noel_Red.emat"
+    }
+    MaterialAssignClass "{3117C55665F64464}" {
+     SourceMaterial "DPF_Noel_Gold"
+     AssignedMaterial "{C27B38F77521425D}Assets/DPF/Noel/Data/DPF_Noel_Gold.emat"
+    }
+    MaterialAssignClass "{57C7DC0AE7E34FCC}" {
+     SourceMaterial "DPF_Noel_Green"
+     AssignedMaterial "{9C82AA8F0A72457E}Assets/DPF/Noel/Data/DPF_Noel_Green.emat"
+    }
+    MaterialAssignClass "{FB38C095C0474F5B}" {
+     SourceMaterial "DPF_Noel_Blue"
+     AssignedMaterial "{4DF0F6260D79447C}Assets/DPF/Noel/Data/DPF_Noel_Blue.emat"
+    }
+   }
+   MeshParams {
+    MeshParam DPF_Garland {
+    }
+   }
+   Common TXOCommonClass "{353DBB70DDB04726}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.0"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+  }
+  FBXResourceClass PS4 : PC {
+  }
+  FBXResourceClass PS5 : PC {
+  }
+  FBXResourceClass HEADLESS : PC {
+  }
+ }
+}

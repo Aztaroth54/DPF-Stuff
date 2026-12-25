@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{171C71CCE1D04B8D}Assets/DPF/SnowCamo/DPF_Catalog_K4386_Hull_Parts_Mat.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

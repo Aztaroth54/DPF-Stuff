@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "FE30F4EF56374EB7"
+ components {
+  Hierarchy "{6B0C9530A1DE4071}" {
+   Enabled 1
+  }
+  MeshObject "{6A22351A01CB4731}" {
+   Object "{088D0D9F681E49DD}Assets/DPF/Noel/DPF_Garland.xob"
+  }
+ }
+}
+

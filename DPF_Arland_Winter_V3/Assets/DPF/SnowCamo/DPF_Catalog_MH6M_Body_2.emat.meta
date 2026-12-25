@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3CAB9E92D83D43EF}Assets/DPF/SnowCamo/DPF_Catalog_MH6M_Body_2.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

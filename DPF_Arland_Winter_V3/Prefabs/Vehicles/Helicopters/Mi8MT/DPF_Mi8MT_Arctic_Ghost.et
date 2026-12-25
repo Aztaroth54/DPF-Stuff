@@ -35,4 +35,18 @@ Vehicle : "{98225ED6D5F724D7}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_armed_guns
    }
   }
  }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000025"
+   coords 1.37 2.84 0.1
+   angles 0 90 0
+   scale 1.65
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000026"
+   coords -1.37 2.84 0.1
+   angles 0 -90 0
+   scale 1.65
+  }
+ }
 }

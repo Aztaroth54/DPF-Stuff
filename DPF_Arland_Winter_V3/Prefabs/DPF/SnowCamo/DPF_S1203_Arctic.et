@@ -1,0 +1,36 @@
+Vehicle : "{F553ED6D07BAA0BA}prefabs/Vehicules/Winter/S1203/DPF_S1203_Transport_CIV_USSR_Winter.et" {
+ ID "09921947808242D1"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "S1203 - DPF Neige"
+   }
+  }
+ }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000019"
+   coords 0 0.64 2.185
+   angles 0 0 0
+   scale 1.02
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000001A"
+   coords 0.855 0.73 0.03
+   angles 0 90 0
+   scale 1.4
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000001B"
+   coords -0.855 0.73 0.03
+   angles 0 -90 0
+   scale 1.4
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000001C"
+   coords 0 0.62 -2.185
+   angles 0 180 0
+   scale 1.02
+  }
+ }
+}

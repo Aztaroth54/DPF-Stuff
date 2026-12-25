@@ -1,0 +1,30 @@
+Vehicle : "{197C418B50441D0E}prefabs/Vehicules/Winter/BTR70/DPF_BTR_70_USSR_Winter.et" {
+ ID "2B67DEC7DB4F4FB8"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "BTR70 - DPF Neige"
+   }
+  }
+ }
+ {
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000000E"
+   coords 0 1.22 3.535
+   angles 0 0 0
+   scale 1.15
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF011000000000F"
+   coords 1.285 1.53 0.65
+   angles 0 90 0
+   scale 1.7
+  }
+  GenericEntity : "{77FECB36CB104378}Prefabs/DPF/Noel/DPF_Garland.et" {
+   ID "DAF0110000000010"
+   coords -1.285 1.53 0.65
+   angles 0 -90 0
+   scale 1.7
+  }
+ }
+}
