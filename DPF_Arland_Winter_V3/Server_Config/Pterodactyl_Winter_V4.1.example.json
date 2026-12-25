@@ -1,0 +1,363 @@
+{
+  "bindAddress": "0.0.0.0",
+  "bindPort": 2001,
+  "publicPort": 2001,
+  "a2s": {
+    "address": "0.0.0.0",
+    "port": 17777
+  },
+  "game": {
+    "name": "[FR] DIVISION PHANTOM |PVP| PS5/XBOX/PC",
+    "scenarioId": "{3915DF3458A1BF6D}Missions/Conflict_Arland_Winter_V3_DPF.conf",
+    "maxPlayers": 125,
+    "visible": true,
+    "crossPlatform": true,
+    "gameProperties": {
+      "VONCanTransmitCrossFaction": false,
+      "VONDisableDirectSpeechUI": false,
+      "VONDisableUI": false,
+      "battlEye": true,
+      "disableThirdPerson": false,
+      "fastValidation": true,
+      "networkViewDistance": 500,
+      "serverMaxViewDistance": 1600,
+      "serverMinGrassDistance": 50
+    },
+    "mods": [
+      {
+        "modId": "65A1B8C2D4E9F301",
+        "name": "Server Auto Team Balancer"
+      },
+      {
+        "modId": "6A732594654D91EE",
+        "name": "Resurrect Scoreboard"
+      },
+      {
+        "modId": "61BA4EB5C886D396",
+        "name": "WCS_VehicleLock"
+      },
+      {
+        "modId": "6AC4E52062034736",
+        "name": "Zagoria 89 UAZ-469 Variants"
+      },
+      {
+        "modId": "5D1880C4AD410C14",
+        "name": "WCS_M1A1"
+      },
+      {
+        "modId": "629B2BA37EFFD577",
+        "name": "WCS_Armaments"
+      },
+      {
+        "modId": "65F13722156C41A6",
+        "name": "CIE_Weather_Mod"
+      },
+      {
+        "modId": "61ECB5EFAA346151",
+        "name": "TacticalAnimationOverhaul TEST"
+      },
+      {
+        "modId": "6ADD7915CA595151",
+        "name": "DPF-Pacth-Note-2"
+      },
+      {
+        "modId": "6EC3205AF8D61E65",
+        "name": "Phaseline - M4A1 Block II"
+      },
+      {
+        "modId": "16024E2E933ABDBD",
+        "name": "Congos Squad Composition"
+      },
+      {
+        "modId": "0354F63B3E811BBC",
+        "name": "Phaseline - Weapon Core"
+      },
+      {
+        "modId": "6ACACBE70343E8BD",
+        "name": "Zagoria 89 T-80U 2.0"
+      },
+      {
+        "modId": "6273146ADFE8241D",
+        "name": "WCS_AH-6M"
+      },
+      {
+        "modId": "645F08FA9E7CDEDE",
+        "name": "Attachment Framework"
+      },
+      {
+        "modId": "5AAAC70D754245DD",
+        "name": "Server Admin Tools"
+      },
+      {
+        "modId": "628933A0D3A0D700",
+        "name": "WCS_Mi-24V"
+      },
+      {
+        "modId": "606B100247F5C709",
+        "name": "Bacon Loadout Editor"
+      },
+      {
+        "modId": "615CC2D870A39838",
+        "name": "WCS_Arsenal"
+      },
+      {
+        "modId": "631C3C1AEE9C90BC",
+        "name": "WCS_Sounds"
+      },
+      {
+        "modId": "6A50528453E5FF27",
+        "name": "WCS_RHS_Vehicles"
+      },
+      {
+        "modId": "65AD7C75826B46C6",
+        "name": "ACE Radio Dev"
+      },
+      {
+        "modId": "6AD55500E0DA59AE",
+        "name": "DPF-Patch -Not"
+      },
+      {
+        "modId": "65CF7AE8574E06D2",
+        "name": "WCS_Weapons"
+      },
+      {
+        "modId": "595F2BF2F44836FB",
+        "name": "RHS - Status Quo"
+      },
+      {
+        "modId": "65AD7D0D9941A380",
+        "name": "ACE Core Dev"
+      },
+      {
+        "modId": "669749EEE3382993",
+        "name": "HK416"
+      },
+      {
+        "modId": "61E42AE6714A3CC2",
+        "name": "WCS_Armbands"
+      },
+      {
+        "modId": "6AC7037A64D2421A",
+        "name": "Zagoria 89 HMMWV Variants"
+      },
+      {
+        "modId": "696AFA6207142000",
+        "name": "TALOS"
+      },
+      {
+        "modId": "6AAE2A3269AD5C39",
+        "name": "WCS_RHS_Sounds"
+      },
+      {
+        "modId": "68F006D910E7546F",
+        "name": "WCS_Weapon_Scripts"
+      },
+      {
+        "modId": "64900A5A31F5DCB5",
+        "name": "WCS_MRZR"
+      },
+      {
+        "modId": "6AD8DB137AF79196",
+        "name": "Zagoria 89 Yotota Kilux"
+      },
+      {
+        "modId": "3B8081D9CAD979D2",
+        "name": "WCS_RHS_Scopes"
+      },
+      {
+        "modId": "6152CB0BD0684837",
+        "name": "WCS_Clothing"
+      },
+      {
+        "modId": "5D0551624969C92E",
+        "name": "Zeliks Character"
+      },
+      {
+        "modId": "64722DADC53CB75E",
+        "name": "NV-System"
+      },
+      {
+        "modId": "5965550F24A0C152",
+        "name": "Where Am I"
+      },
+      {
+        "modId": "61C74A8B647617DA",
+        "name": "WCS_Attachments"
+      },
+      {
+        "modId": "614D1A3874A23AD9",
+        "name": "WCS_Interface"
+      },
+      {
+        "modId": "5E389BB9F58B79A6",
+        "name": "WCS_SpaceCore"
+      },
+      {
+        "modId": "69293A8ED08A262D",
+        "name": "FORTEX - UTG"
+      },
+      {
+        "modId": "64610AFB74AA9842",
+        "name": "WCS_Core"
+      },
+      {
+        "modId": "60DF519BEC7A5649",
+        "name": "Force Garbage Collect"
+      },
+      {
+        "modId": "6A06D038F879DCFB",
+        "name": "FORTEX RTG Asset pack"
+      },
+      {
+        "modId": "6AAEEB19367529A1",
+        "name": "WCS_RHS_Clothing"
+      },
+      {
+        "modId": "687CD82F6E41D627",
+        "name": "Attachment Framework-Core"
+      },
+      {
+        "modId": "661ABA8D329DC6EA",
+        "name": "WCS old blacklist launcher"
+      },
+      {
+        "modId": "615806DC6C57AF02",
+        "name": "WCS_NATO"
+      },
+      {
+        "modId": "615A80027C5C9170",
+        "name": "WCS_Vehicles"
+      },
+      {
+        "modId": "64ED6553B8AF6B62",
+        "name": "Atmospheric Weather Mod"
+      },
+      {
+        "modId": "BADC0DEDABBEDA5E",
+        "name": "RHS - Content Pack 02"
+      },
+      {
+        "modId": "3A326A29B87C5C33",
+        "name": "Phaseline - Optics"
+      },
+      {
+        "modId": "1337C0DE5DABBEEF",
+        "name": "RHS - Content Pack 01"
+      },
+      {
+        "modId": "61A25BD1C99515B5",
+        "name": "WCS_Commands"
+      },
+      {
+        "modId": "65AD7C379CBD394D",
+        "name": "ACE Carrying Dev"
+      },
+      {
+        "modId": "6A68E18470531D4B",
+        "name": "WCS_ViewDistance"
+      },
+      {
+        "modId": "62CCD69DD17E4F2F",
+        "name": "AKI_Core"
+      },
+      {
+        "modId": "6602C1EC7E5A4A87",
+        "name": "WCS_Clothing_Assets"
+      },
+      {
+        "modId": "5E92F5A4A1B75A75",
+        "name": "Player Map Markers"
+      },
+      {
+        "modId": "6AAEF34C791421D1",
+        "name": "WCS_LoadoutEditor_V2"
+      },
+      {
+        "modId": "66C2ED22F25B05C9",
+        "name": "FORTEX Framework"
+      },
+      {
+        "modId": "6A717EEA63A35E67",
+        "name": "WCS_RHS_Attachments"
+      },
+      {
+        "modId": "62A668F513428630",
+        "name": "WCS_Scopes"
+      },
+      {
+        "modId": "65F929DF622BAD50",
+        "name": "WCS_RHS_Weapons"
+      },
+      {
+        "modId": "63120AE07E6C0966",
+        "name": "WCS_M2A2"
+      },
+      {
+        "modId": "615818DA7C0343FD",
+        "name": "WCS_RU"
+      },
+      {
+        "modId": "6B1521E57540A016",
+        "name": "DPF Vehicules"
+      },
+      {
+        "modId": "647CB046E0EDE0D9",
+        "name": "FORTEX - Russian Tactical Gear"
+      },
+      {
+        "modId": "6B26B8ACC7F0812B",
+        "name": "DPF Mechanics"
+      },
+      {
+        "modId": "69C4F1D85803A966",
+        "name": "BTC_custom_names"
+      },
+      {
+        "modId": "00E1C60B00143E54",
+        "name": "Arma Squad Winter"
+      },
+      {
+        "modId": "84732505B3134954",
+        "name": "Division Fantome - Poele WCS"
+      },
+      {
+        "modId": "6A2F10D504E00B0E",
+        "name": "SFD RHS Hearing Off"
+      },
+      {
+        "modId": "61C94A1E4456B722",
+        "name": "Frying Pan"
+      },
+      {
+        "modId": "5FFD0A84AC3A49C8",
+        "name": "Division Fantome - Aurores"
+      },
+      {
+        "modId": "6202D71060375C2D",
+        "name": "Zagoria 89 Winter Gear"
+      },
+      {
+        "modId": "158A26560CE8BE58",
+        "name": "DPF Arland Winter V3"
+      },
+      {
+        "modId": "612F512CD4CB21D5",
+        "name": "WCS_Earplugs"
+      },
+      {
+        "modId": "6A489A5F40EFA7C4",
+        "name": "TLL_NoFriendlyDamage"
+      }
+    ],
+    "password": ""
+  },
+  "operating": {
+    "aiLimit": -1,
+    "disableAI": false,
+    "joinQueue": {
+      "maxSize": 0
+    },
+    "lobbyPlayerSynchronise": true,
+    "slotReservationTimeout": 60
+  }
+}

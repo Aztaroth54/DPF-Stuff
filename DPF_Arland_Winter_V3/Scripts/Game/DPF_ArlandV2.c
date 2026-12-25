@@ -15,6 +15,24 @@ class DPF_AVRules
   return SCR_CampaignMilitaryBaseComponent.Cast(ent.FindComponent(SCR_CampaignMilitaryBaseComponent));
  }
 
+ // Resolve ownership from the replicated base, not from radio coverage or a map callback.
+ static bool OwnedBy(SCR_CampaignMilitaryBaseComponent site, Faction side)
+ {
+  if (!site || !side) return false;
+  Faction owner=site.GetFaction();
+  if (!owner) return false;
+  return owner.GetFactionKey()==side.GetFactionKey();
+ }
+
+ static SCR_CampaignFaction MapOwner(SCR_CampaignMilitaryBaseComponent site)
+ {
+  if (!site) return null;
+  SCR_CampaignFaction owner=SCR_CampaignFaction.Cast(site.GetFaction());
+  if (!owner) return null;
+  if (owner.GetFactionKey()=="US" || owner.GetFactionKey()=="USSR") return owner;
+  return null;
+ }
+
  static bool CanAdvance(string key, SCR_CampaignFaction side)
  {
   if (!side || !side.IsPlayable()) return false;
@@ -26,7 +44,7 @@ class DPF_AVRules
   for (int j=i+step; j>=0 && j<Route.Count(); j+=step)
   {
    SCR_CampaignMilitaryBaseComponent prior = Site(Route[j]);
-   if (!prior || prior.GetFaction() != side) return false;
+   if (!OwnedBy(prior,side)) return false;
   }
   return true;
  }
@@ -50,24 +68,44 @@ modded class SCR_CampaignMilitaryBaseManager
   {
    SCR_CampaignFaction side = SCR_CampaignFaction.Cast(f);
    if (!side || !side.IsPlayable()) continue;
-   string home = "AirportNorth";
-   if (side.GetFactionKey() == "USSR") home = "MossHill";
-   else if (side.GetFactionKey() != "US") continue;
+   if (side.GetFactionKey() != "US" && side.GetFactionKey() != "USSR") continue;
    int held = 0;
+   bool blocked = false;
    foreach (string key : DPF_AVRules.Route)
    {
-    if (key == home) continue;
     SCR_CampaignMilitaryBaseComponent site = DPF_AVRules.Site(key);
-    if (site && site.IsInitialized() && site.GetFaction() == side) held++;
+    if (!site || !site.IsInitialized() || site.IsHQ() || !DPF_AVRules.OwnedBy(site,side)) continue;
+    held++;
+    SCR_EBaseCaptureState state=site.GetCaptureState();
+    if (state==SCR_EBaseCaptureState.CONTESTED || state==SCR_EBaseCaptureState.CAPTURING)
+     blocked=true;
    }
-   m_Campaign.SetControlPointsHeld(side, held);
-   if (side.GetPauseByBlockTimestamp() != 0) side.SetPauseByBlockTimestamp(null);
-   if (held != DPF_AVRules.Route.Count()-1 || !DPF_AVRules.Site(home) || DPF_AVRules.Site(home).GetFaction()!=side)
+
+   // Losing ownership cancels the 7/7 victory countdown entirely.
+   // Contestation while retaining all seven bases only freezes remaining time.
+   if (held != DPF_AVRules.Route.Count())
    {
     if (side.GetVictoryTimestamp() != 0) side.SetVictoryTimestamp(null);
+    if (side.GetPauseByBlockTimestamp() != 0) side.SetPauseByBlockTimestamp(null);
    }
-   else if (side.GetVictoryTimestamp() == 0)
-    side.SetVictoryTimestamp(now.PlusSeconds(m_Campaign.GetVictoryTimer()));
+   else
+   {
+    if (side.GetVictoryTimestamp()==0)
+     side.SetVictoryTimestamp(now.PlusSeconds(m_Campaign.GetVictoryTimer()));
+    if (blocked)
+    {
+     if (side.GetPauseByBlockTimestamp()==0)
+      side.SetPauseByBlockTimestamp(now);
+    }
+    else if (side.GetPauseByBlockTimestamp()!=0)
+    {
+     float pausedDuration=now.DiffMilliseconds(side.GetPauseByBlockTimestamp());
+     side.SetVictoryTimestamp(side.GetVictoryTimestamp().PlusMilliseconds(Math.Max(0,pausedDuration)));
+     side.SetPauseByBlockTimestamp(null);
+    }
+   }
+   if (side.GetControlPointsHeld()!=held)
+    m_Campaign.SetControlPointsHeld(side,held);
   }
  }
 }
@@ -128,7 +166,7 @@ modded class SCR_CampaignMilitaryBaseComponent
  {
   if (DPF_AVRules.Active() && (IsHQ() || GetOwner().GetName()=="Tower")) return false;
   if (DPF_InRoute())
-   return GetFaction()!=faction && DPF_AVRules.CanAdvance(GetOwner().GetName(),faction);
+   return !DPF_AVRules.OwnedBy(this,faction) && DPF_AVRules.CanAdvance(GetOwner().GetName(),faction);
   return super.IsValidTarget(faction);
  }
 
@@ -160,6 +198,8 @@ modded class SCR_CampaignMilitaryBaseComponent
 
   if (prior.GetVictoryTimestamp()!=0) prior.SetVictoryTimestamp(null);
   if (prior.GetPauseByBlockTimestamp()!=0) prior.SetPauseByBlockTimestamp(null);
+  SCR_GameModeCampaign campaign=SCR_GameModeCampaign.Cast(GetGame().GetGameMode());
+  if (campaign) campaign.DPF_UpdateRouteVictory();
  }
 
  override protected void SupplyIncomeTimer(bool reset = false)
@@ -275,7 +315,16 @@ modded class SCR_CampaignSeizingComponent
    m_PrevailingFaction=null;
    m_iSeizingCharacters=0;
    OnPrevailingFactionChanged();
-   m_fInterruptedCaptureDuration=0;
+  }
+  m_fInterruptedCaptureDuration=0;
+  m_fInterruptedCaptureTimestamp=null;
+  // Also clear orphaned timestamps when no prevailing faction is left.
+  if (m_fSeizingStartTimestamp!=0 || m_fSeizingEndTimestamp!=0)
+  {
+   m_fSeizingStartTimestamp=null;
+   m_fSeizingEndTimestamp=null;
+   OnSeizingTimestampChanged();
+   Replication.BumpMe();
   }
   if (!contested)
   {
@@ -291,6 +340,21 @@ modded class SCR_CampaignSeizingComponent
    Rpc(RpcDo_OnCaptureStateChanged);
    RpcDo_OnCaptureStateChanged();
   }
+ }
+
+ // This engine version uses the tag system (rather than the older trigger callback).
+ // Recheck actual eligible participants before progressing or resuming a capture.
+ protected bool DPF_HasFactionPresent(SCR_Faction expected)
+ {
+  if (!m_TagSystem || !expected) return false;
+  array<IEntity> nearby={};
+  m_TagSystem.GetTagsInRange(nearby,GetOwner().GetOrigin(),m_iRadius,ETagCategory.Character);
+  foreach(IEntity ent:nearby)
+  {
+   SCR_Faction side=EvaluateEntityFaction(ent);
+   if (side && side.GetFactionKey()==expected.GetFactionKey()) return true;
+  }
+  return false;
  }
 
  override protected void EvaluatePrevailingFaction()
@@ -316,7 +380,18 @@ modded class SCR_CampaignSeizingComponent
    Rpc(RpcDo_OnCaptureStateChanged);
    RpcDo_OnCaptureStateChanged();
   }
+  if (m_DPFPausedSide && !DPF_HasFactionPresent(m_DPFPausedSide))
+  {
+   m_DPFPausedSide=null;
+   m_DPFElapsed=0;
+  }
   super.EvaluatePrevailingFaction();
+  SCR_CampaignFaction advancing=SCR_CampaignFaction.Cast(m_PrevailingFaction);
+  if (!advancing || !m_Base.IsValidTarget(advancing) || !DPF_HasFactionPresent(advancing))
+  {
+   DPF_Stop(false);
+   return;
+  }
   if (m_DPFPausedSide)
   {
    if (m_PrevailingFaction==m_DPFPausedSide && m_fSeizingStartTimestamp!=0)
@@ -329,6 +404,7 @@ modded class SCR_CampaignSeizingComponent
   }
  }
 
+ protected float m_DPFVerifyEvery;
  override void EOnFrame(IEntity owner,float timeSlice)
  {
   if (m_fSeizingEndTimestamp!=0 && m_Base && m_Base.DPF_InRoute() && Replication.IsServer())
@@ -340,10 +416,20 @@ modded class SCR_CampaignSeizingComponent
     return;
    }
    ChimeraWorld world=owner.GetWorld();
-   if (world.GetServerTimestamp().GreaterEqual(m_fSeizingEndTimestamp) && DPF_HasConflict())
+   m_DPFVerifyEvery-=timeSlice;
+   if (m_DPFVerifyEvery<=0 || world.GetServerTimestamp().GreaterEqual(m_fSeizingEndTimestamp))
    {
-    DPF_Stop(true);
-    return;
+    m_DPFVerifyEvery=0.25;
+    if (DPF_HasConflict())
+    {
+     DPF_Stop(true);
+     return;
+    }
+    if (!DPF_HasFactionPresent(side))
+    {
+     DPF_Stop(false);
+     return;
+    }
    }
   }
   super.EOnFrame(owner,timeSlice);
@@ -351,6 +437,21 @@ modded class SCR_CampaignSeizingComponent
 }
 modded class SCR_GameModeCampaign
 {
+ // Reconcile all seven ownership records before the engine advances its
+ // replicated match countdown or declares a winner.
+ override protected void CheckForWinner()
+ {
+  if (DPF_AVRules.Active() && !IsProxy() && !GetIsMatchOver() && m_BaseManager)
+   m_BaseManager.EvaluateControlPoints();
+  super.CheckForWinner();
+ }
+
+ void DPF_UpdateRouteVictory()
+ {
+  if (DPF_AVRules.Active() && !IsProxy() && !GetIsMatchOver() && HasStarted())
+   CheckForWinner();
+ }
+
  override void OnGameStart()
  {
   super.OnGameStart();
@@ -420,15 +521,22 @@ modded class SCR_RadioCoverageMapDescriptorComponent
  }
 }
 
-// Winter V3: every observer sees only its own seven-point holdings.
+// Winter V3: both factions see the owner of all seven capture points.
 modded class SCR_CampaignMapUIBase
 {
  protected SCR_CampaignFaction DPF_MapOwner()
  {
-  SCR_CampaignFaction side = m_Base.GetCampaignFaction();
-  if (!side || side != SCR_FactionManager.SGetLocalPlayerFaction()) return null;
-  if (side.GetFactionKey()=="US" || side.GetFactionKey()=="USSR") return side;
-  return null;
+  return DPF_AVRules.MapOwner(m_Base);
+ }
+
+ // Reapply each base's current owner independently after native map updates.
+ void DPF_RefreshOwnershipIcon()
+ {
+  if (!m_Base || !m_Base.DPF_InRoute()) return;
+  SCR_CampaignFaction side=DPF_MapOwner();
+  SetIconFaction(side);
+  UpdateBaseIcon(EFactionMapID.UNKNOWN);
+  SetBaseIconFactionColor(side);
  }
 
  override protected void SetIconFaction(Faction faction)
@@ -467,7 +575,7 @@ modded class SCR_CampaignMapUIBase
  override bool OnMouseEnter(Widget w, int x, int y)
  {
   bool result=super.OnMouseEnter(w,x,y);
-  if (m_Base && m_Base.DPF_InRoute() && !DPF_MapOwner() && m_wServices)
+  if (m_Base && m_Base.DPF_InRoute() && !DPF_AVRules.OwnedBy(m_Base,SCR_FactionManager.SGetLocalPlayerFaction()) && m_wServices)
    m_wServices.SetVisible(false);
   return result;
  }
@@ -475,23 +583,42 @@ modded class SCR_CampaignMapUIBase
 
 modded class SCR_CampaignMilitaryBaseMapDescriptorComponent
 {
+ // Style must be applied in both directions. Returning to a friendly base must
+ // actively replace the yellow unknown outline/background left by earlier setup.
+ void DPF_RefreshOwnershipStyle()
+ {
+  if (!m_CampaignBase || !m_CampaignBase.DPF_InRoute()) return;
+  MapItem item=Item();
+  if (!item) return;
+  SCR_CampaignFaction side=DPF_AVRules.MapOwner(m_CampaignBase);
+  EFactionMapID icon=EFactionMapID.UNKNOWN;
+  Color shade=Color.FromRGBA(249,210,103,255);
+  if (side)
+  {
+   icon=EFactionMapID.WEST;
+   if (side.GetFactionKey()=="USSR") icon=EFactionMapID.EAST;
+   shade=side.GetFactionColor();
+  }
+  item.SetFactionIndex(icon);
+  MapDescriptorProps props=item.GetProps();
+  if (!props || !shade) return;
+  props.SetOutlineColor(shade);
+  Color background=Color.FromRGBA(249,210,103,255);
+  if (side) background=Color.FromInt(shade.PackToInt());
+  background.SetA(0.1);
+  props.SetBackgroundColor(background);
+  item.SetProps(props);
+ }
+
  override void HandleMapInfo(SCR_CampaignFaction playerFactionCampaign = null)
  {
   super.HandleMapInfo(playerFactionCampaign);
-  if (!m_CampaignBase || !m_CampaignBase.DPF_InRoute() || !Item()) return;
-  Faction side = m_CampaignBase.GetFaction();
-  EFactionMapID icon = EFactionMapID.UNKNOWN;
-  if (side && side == SCR_FactionManager.SGetLocalPlayerFaction())
-  {
-   if (side.GetFactionKey()=="US") icon=EFactionMapID.WEST;
-   if (side.GetFactionKey()=="USSR") icon=EFactionMapID.EAST;
-  }
-  Item().SetFactionIndex(icon);
+  DPF_RefreshOwnershipStyle();
  }
 
  override protected void UpdateServices(bool isInRange)
  {
-  if (m_CampaignBase && m_CampaignBase.DPF_InRoute() && m_CampaignBase.GetFaction()!=SCR_FactionManager.SGetLocalPlayerFaction())
+  if (m_CampaignBase && m_CampaignBase.DPF_InRoute() && !DPF_AVRules.OwnedBy(m_CampaignBase,SCR_FactionManager.SGetLocalPlayerFaction()))
    isInRange=false;
   super.UpdateServices(isInRange);
  }
@@ -499,47 +626,35 @@ modded class SCR_CampaignMilitaryBaseMapDescriptorComponent
  override void MapSetup(notnull Faction faction)
  {
   super.MapSetup(faction);
-  if (!m_CampaignBase || !m_CampaignBase.DPF_InRoute() || !Item()) return;
-  if (m_CampaignBase.GetFaction()==faction) return;
-  MapDescriptorProps props=Item().GetProps();
-  Color shade=Color.FromRGBA(249,210,103,255);
-  props.SetOutlineColor(shade);
-  shade.SetA(0.1);
-  props.SetBackgroundColor(shade);
-  Item().SetProps(props);
+  DPF_RefreshOwnershipStyle();
  }
 }
-
-// Do not disclose enemy progress via the score strip on the tactical map.
+// Show both team scores. Clear the global victory overlay on loss of a point.
 modded class SCR_CampaignInfoDisplay
 {
  override protected void UpdateHUDValues()
  {
   super.UpdateHUDValues();
-  if (!DPF_AVRules.Active()) return;
-  Faction localSide=SCR_FactionManager.SGetLocalPlayerFaction();
-  bool us=localSide && localSide.GetFactionKey()=="US";
-  bool east=localSide && localSide.GetFactionKey()=="USSR";
-  m_wLeftScore.SetVisible(us);
-  m_wRightScore.SetVisible(east);
+  if (!DPF_AVRules.Active() || !m_Campaign) return;
+  if (m_wLeftScore) m_wLeftScore.SetVisible(true);
+  if (m_wRightScore) m_wRightScore.SetVisible(true);
   int winnerId=m_Campaign.GetWinningFactionId();
-  if (winnerId>=0 && GetGame().GetFactionManager().GetFactionByIndex(winnerId)!=localSide)
+  SCR_CampaignFaction winner;
+  if (winnerId>=0) winner=SCR_CampaignFaction.Cast(GetGame().GetFactionManager().GetFactionByIndex(winnerId));
+  if (!winner || winner.GetControlPointsHeld()!=DPF_AVRules.Route.Count() || m_Campaign.GetVictoryTimestamp()==0)
   {
-   m_wCountdownOverlay.SetVisible(false);
-   m_wFlavour.SetVisible(false);
-   m_wWinScoreSideLeft.SetColor(Color.FromInt(Color.WHITE));
-   m_wWinScoreSideRight.SetColor(Color.FromInt(Color.WHITE));
-   m_wWinScore.SetColor(Color.FromInt(Color.WHITE));
+   if (m_wCountdownOverlay) m_wCountdownOverlay.SetVisible(false);
+   if (m_wFlavour) m_wFlavour.SetVisible(false);
   }
  }
 }
-
 // Tactical overlay, projected from the live entities so that positions have one source.
 modded class SCR_MapCampaignUI
 {
  protected CanvasWidget m_DPFCanvas;
  protected ref array<ref CanvasWidgetCommand> m_DPFLines={};
  protected float m_DPFNext;
+ protected float m_DPFNextOwnerRefresh;
 
  override void OnMapOpen(MapConfiguration config)
  {
@@ -551,6 +666,7 @@ modded class SCR_MapCampaignUI
   FrameSlot.SetAnchorMax(m_DPFCanvas,1,1);
   FrameSlot.SetOffsets(m_DPFCanvas,0,0,0,0);
   m_DPFNext=0;
+  m_DPFNextOwnerRefresh=0;
  }
 
  override void OnMapClose(MapConfiguration config)
@@ -575,6 +691,20 @@ modded class SCR_MapCampaignUI
  {
   super.Update(timeSlice);
   if (!m_DPFCanvas || !m_MapEntity) return;
+  m_DPFNextOwnerRefresh-=timeSlice;
+  if (m_DPFNextOwnerRefresh<=0)
+  {
+   m_DPFNextOwnerRefresh=0.5;
+   foreach (string key:DPF_AVRules.Route)
+   {
+    SCR_CampaignMilitaryBaseComponent site=DPF_AVRules.Site(key);
+    if (!site) continue;
+    SCR_CampaignMapUIBase ui=site.GetMapUI();
+    if (ui) ui.DPF_RefreshOwnershipIcon();
+    SCR_CampaignMilitaryBaseMapDescriptorComponent descriptor=site.GetMapDescriptor();
+    if (descriptor) descriptor.DPF_RefreshOwnershipStyle();
+   }
+  }
   m_DPFNext-=timeSlice;
   if (m_DPFNext>0) return;
   m_DPFNext=0.033;
@@ -680,27 +810,5 @@ modded class SCR_ArsenalComponent
   }
   filteredArsenalItems=valid;
   return !valid.IsEmpty();
- }
-}
-
-// Exclude the two native visual notices which otherwise disclose enemy advances.
-modded class SCR_CampaignFeedbackComponent
-{
- override protected void OnMatchSituationChanged()
- {
-  if (!DPF_AVRules.Active()) super.OnMatchSituationChanged();
- }
-}
-
-modded class SCR_PopUpNotification
-{
- override void PopupMsg(string text, float duration = DEFAULT_DURATION, string text2 = "", int prio = -1, string param1 = "", string param2 = "", string param3 = "", string param4 = "", string text2param1 = "", string text2param2 = "", string text2param3 = "", string text2param4 = "", string sound = "", SCR_EPopupMsgFilter category = SCR_EPopupMsgFilter.ALL,
-		WorldTimestamp progressStart = null,
-		WorldTimestamp progressEnd = null
-	)
- {
-  if (text=="#AR-Campaign_BaseSeized-UC" && DPF_AVRules.Active() && prio==SCR_ECampaignPopupPriority.BASE_LOST)
-   return;
-  super.PopupMsg(text,duration,text2,prio,param1,param2,param3,param4,text2param1,text2param2,text2param3,text2param4,sound,category,progressStart,progressEnd);
  }
 }

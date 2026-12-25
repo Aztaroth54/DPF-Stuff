@@ -76,7 +76,7 @@ SCR_GameModeCampaign DPF_ArlandV2_Mode : "{3B230AAC5252108F}Prefabs/MP/Modes/Con
   }
  }
  coords 26.726 0 10.962
- m_iControlPointsThreshold 6
+ m_iControlPointsThreshold 7
  m_fVictoryTimer 600
  m_iSuppliesReplenishThreshold 15000
  m_iQuickSuppliesReplenishThreshold 0
@@ -2299,7 +2299,7 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     "faction affiliation" "FIA"
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bIsControlPoint 0
+    m_bIsControlPoint 1
     m_sBaseName "Colline Briassée"
     m_sBaseNameUpper "COLLINE BRIASSÉE"
    }
@@ -2380,7 +2380,7 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
     "faction affiliation" "FIA"
    }
    SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
-    m_bIsControlPoint 0
+    m_bIsControlPoint 1
     m_sBaseName "Base aérienne"
     m_sBaseNameUpper "BASE AÉRIENNE"
    }
@@ -2400,6 +2400,9 @@ $grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMil
  }
  MilitarySouth {
   components {
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_fOperationalRadius 50.5
+   }
    SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
     m_fMaximumSeizingTime 90
     m_fMinimumSeizingTime 15

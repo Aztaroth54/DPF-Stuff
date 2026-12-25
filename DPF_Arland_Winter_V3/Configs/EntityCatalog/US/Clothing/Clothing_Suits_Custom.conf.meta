@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F1D0F63C130C6957}Configs/EntityCatalog/US/Clothing/Clothing_Suits_Custom.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2D143090749D58AF}Configs/EntityCatalog/USSR/Clothing/Clothing_Helmets_Custom.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}
