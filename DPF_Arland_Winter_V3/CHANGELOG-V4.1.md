@@ -20,3 +20,8 @@ Le fichier `Server_Config/Pterodactyl_Winter_V4.1.example.json` contient les 81 
 - Le blocage des dégâts alliés est une modification de la configuration serveur, pas une nouvelle publication du mod.
 
 Les correctifs ont été validés localement sur la logique du jeu ; une validation multijoueur reste nécessaire. La publication Workshop n’entraîne pas automatiquement le redémarrage du serveur.
+
+## Correctifs 1.0.14 - 26/12/2026
+- Compatibilité du harnais NVG avec NV-System et Fortex.
+- Retour de l'ASh-12 et de ses chargeurs dans l'arsenal russe (jeu).
+- Version 1.0.14 validée par le Workshop. Redémarrage serveur nécessaire.
