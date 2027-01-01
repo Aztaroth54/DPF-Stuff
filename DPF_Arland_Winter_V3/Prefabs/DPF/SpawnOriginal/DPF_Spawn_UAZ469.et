@@ -1,0 +1,11 @@
+Vehicle : "{2789C026F0EC303A}prefabs/Vehicules/Wheeled/UAZ469/DPF_UAZ469_USSR_CAM.et" {
+ ID "B3F02E9CDFB54C20"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF UAZ-469"
+    m_sFaction "USSR"
+   }
+  }
+ }
+}

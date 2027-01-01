@@ -92,8 +92,6 @@ class DPF_RussianVehicleXP
   if(!DPF_AVRules.Active())return;
   ApplySource("{2AD89D4562294FE2}Prefabs/DPF/SnowCamo/DPF_BRDM2_Arctic.et",100);
   ApplySource("{68B6BCDAB8F448CE}Prefabs/DPF/SnowCamo/DPF_BTR70_Arctic.et",120);
-  ApplySource("{6ACDF4093554E19A}Prefabs/Vehicles/Tracked/T80U/T80UK_Camo.et",700);
-  ApplySource("{6ACBB212C806B11E}Prefabs/Vehicles/Tracked/T80U/T80UK_Olive.et",700);
   ApplySource("{19C2DD781A386E6C}Prefabs/Vehicles/Tracked/M2A2/DPF_ArlandV2_M2A2_BUSK_USSR.et",225);
   ApplySource("{D7AA965EBF658EA6}Prefabs/Vehicles/Wheeled/Conflict_Variants/BTR70_Tan_Conflict.et",120);
   ApplySource("{20D89FB0E39018E3}prefabs/Vehicules/Winter/BRDM2/DPF_BRDM_2_USSR_Winter.et",100);

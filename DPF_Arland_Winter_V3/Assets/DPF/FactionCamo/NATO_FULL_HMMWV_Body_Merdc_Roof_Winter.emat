@@ -1,0 +1,10 @@
+MatPBRMulti : "{46FAAF0B3A90C410}Assets/Vehicles/Wheeled/M998/Data/HMMWV_Body_Merdc_Roof.emat" {
+ Color_1 1 1 1 1
+ BCR_1 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+ Color_2 1 1 1 1
+ BCR_2 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+ Color_3 1 1 1 1
+ BCR_3 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+ Color_4 1 1 1 1
+ BCR_4 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+}

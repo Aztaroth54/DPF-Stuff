@@ -456,12 +456,39 @@ modded class SCR_GameModeCampaign
  {
   super.OnGameStart();
   if (!Replication.IsServer() || !DPF_AVRules.Active()) return;
+  DPF_AdjustConstructionXP();
   GetGame().GetCallqueue().Remove(DPF_ArlandV2SupplyStep);
   GetGame().GetCallqueue().CallLater(DPF_AVInitialStock,3300,false);
   GetGame().GetCallqueue().CallLater(DPF_ArlandV2SupplyStep,1000,false,false);
   GetGame().GetCallqueue().CallLater(DPF_ArlandV2SupplyStep,5000,true,true);
  }
 
+ protected bool m_bDPFConstructionXPAdjusted;
+ void DPF_AdjustConstructionXP()
+ {
+  if (m_bDPFConstructionXPAdjusted) return;
+  SCR_XPHandlerComponent handler = SCR_XPHandlerComponent.Cast(FindComponent(SCR_XPHandlerComponent));
+  if (!handler) { Print("DPF_BUILD_XP: handler missing", LogLevel.WARNING); return; }
+  array<int> constructionRewards = {14,18};
+  foreach (int reward : constructionRewards)
+  {
+   SCR_XPRewardInfo info = handler.GetXpRewardInfo(reward);
+   if (!info || info.GetRewardName() != "#AR-Campaign_Hint_Building_Title")
+   {
+    Print("DPF_BUILD_XP: reward mismatch", LogLevel.WARNING);
+    continue;
+   }
+   int before = info.GetRewardXP();
+   int after = (before * 11 + 5) / 10;
+   if (!BaseContainerTools.WritePropertyToInstance(info, "m_iRewardXP", after))
+   {
+    Print("DPF_BUILD_XP: adjustment refused", LogLevel.WARNING);
+    continue;
+   }
+   Print("DPF_BUILD_XP " + reward.ToString() + " " + before.ToString() + " -> " + handler.GetXPRewardAmount(reward).ToString());
+  }
+  m_bDPFConstructionXPAdjusted = true;
+ }
  // Match the mission header once, before the first income cycle.
  // Only the two prefilled locations and their fixed supplies are affected.
  void DPF_AVInitialStock()
@@ -497,7 +524,8 @@ modded class SCR_GameModeCampaign
  {
   if (GetGame().GetGameMode()!=this || !DPF_AVRules.Active())
   {
-   GetGame().GetCallqueue().Remove(DPF_ArlandV2SupplyStep);
+   DPF_AdjustConstructionXP();
+  GetGame().GetCallqueue().Remove(DPF_ArlandV2SupplyStep);
    return;
   }
   array<string> list={"HQWest","HQEast"};

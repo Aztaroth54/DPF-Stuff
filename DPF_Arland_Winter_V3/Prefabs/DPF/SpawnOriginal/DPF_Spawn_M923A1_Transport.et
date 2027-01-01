@@ -1,0 +1,18 @@
+Vehicle : "{B6A3EDFB86C20ED3}prefabs/Vehicules/Wheeled/M923A1/DPFM923A1_transport_MERDC.et" {
+ ID "30E58FAF5BAE484A"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF M923A1 Transport"
+    m_sFaction "US"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Cargo {
+     Prefab "{B4076603A2304DF4}Prefabs/DPF/SpawnOriginal/DPF_M923_Cargo_Livery.et"
+    }
+   }
+  }
+ }
+}

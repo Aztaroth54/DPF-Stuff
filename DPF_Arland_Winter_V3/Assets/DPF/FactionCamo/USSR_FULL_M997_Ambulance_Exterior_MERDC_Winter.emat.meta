@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{78FB0CC752AA42FE}Assets/DPF/FactionCamo/USSR_FULL_M997_Ambulance_Exterior_MERDC_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

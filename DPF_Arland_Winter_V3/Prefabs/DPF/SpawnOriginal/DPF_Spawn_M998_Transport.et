@@ -1,0 +1,11 @@
+Vehicle : "{8397A49C9A3AEBE4}prefabs/Vehicules/Wheeled/M998/DPFM998_US_CAM_transport_Accessoires.et" {
+ ID "F05C1DE2011E4CF0"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "DPF M998 Transport accessoires"
+    m_sFaction "US"
+   }
+  }
+ }
+}

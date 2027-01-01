@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B6EA4FFF22EB4776}Assets/DPF/FactionCamo/NATO_Mi24_5.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,15 @@
+GenericEntity : "{D31AE7DED1589687}Prefabs/Vehicles/Wheeled/M923A1/VehParts/M923A1_cargo_MERDC.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{64CC80CB710C8705}" {
+     AssignedMaterial "{28BBDEAC82294DCB}Assets/DPF/FactionCamo/NATO_FULL_M923A1_Cargo_MERDC_Winter.emat"
+    }
+    MaterialAssignClass "{64CC80CB710C86DE}" {
+     AssignedMaterial "{49463ABC696F4B8F}Assets/DPF/FactionCamo/NATO_FULL_M923A1_Cargo_MERDC_int_Winter.emat"
+    }
+   }
+  }
+ }
+}

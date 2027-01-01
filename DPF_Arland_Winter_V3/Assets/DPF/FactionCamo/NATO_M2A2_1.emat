@@ -1,0 +1,7 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ RoughnessScale 1.15
+ MetalnessScale 0
+ BCRMap "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+ NMOMap "{DFD736A75F9673F4}Assets/Vehicles/Tracked/M2A2/Data/Textures/M2A2_Body_NMO.edds"
+}

@@ -25,3 +25,12 @@ Les correctifs ont été validés localement sur la logique du jeu ; une validat
 - Compatibilité du harnais NVG avec NV-System et Fortex.
 - Retour de l'ASh-12 et de ses chargeurs dans l'arsenal russe (jeu).
 - Version 1.0.14 validée par le Workshop. Redémarrage serveur nécessaire.
+
+## Mise à jour locale du 01/01/2027 (non publiée)
+- Retrait des décorations et camouflages de Noël des véhicules ; nouvelles peintures OTAN Black Fracture et russe rouge/noir, couverture des carrosseries corrigée.
+- Carte sans neige, tenues hivernales et chars lourds Abrams/T-80 retirés ; dépendances adaptées dans Arland et DPF Vehicules.
+- Pince et échelle ACE dans les deux factions ; M107A1, Desert Tech HTI et SVCh dans les arsenaux du jeu. Vayr SV-98 exclu pour incompatibilité de compilation.
+- XP de construction augmentée de 10 % (10 à 11), huit panneaux « Bonne année 2027 ».
+- Exemple Pterodactyl : 85 mods ; seuls les identifiants de mods publics ont été synchronisés depuis le JSON privé. Ne pas utiliser les anciens exemples Production/Test à 43 mods pour le déploiement actuel.
+- Publication Workshop bloquée par les droits contributeur de DPF Vehicules ; publier cette dépendance avant Arland. Ne pas déployer le nouveau JSON avant validation des deux versions.
+- Références Workshop des nouveaux équipements : ACE Wirecutters Dev (6A6B47EE931B1A21), ACE Tactical Ladder Dev (65AD7CB89F219E38), M107A1 (6878F57BD02FD297), CIE Desert Tech HTI (666E6BD9CCDFC4D9), SVCh Chukavin (82F0497073CE6269, SammyS_). Les fichiers de mods tiers ne sont pas inclus ; seuls leurs identifiants de ressources sont référencés.

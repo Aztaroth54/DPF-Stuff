@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B49054506E5F4BE3}Assets/DPF/FactionCamo/NATO_FULL_Ural_4320_Repair_FIA_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,10 @@
+MatPBRMulti : "{BAABAFA4965F247A}Assets/Vehicles/Wheeled/BRDM2/Data/BRDM2_body_exterior_1_FIA.emat" {
+ Color_1 1 1 1 1
+ Color_2 1 1 1 1
+ Color_3 1 1 1 1
+ Color_4 1 1 1 1
+ BCR_1 "{ACB9937CBAC34149}Assets/DPF/FactionCamo/USSR_DPF_BCR.edds"
+ BCR_2 "{ACB9937CBAC34149}Assets/DPF/FactionCamo/USSR_DPF_BCR.edds"
+ BCR_3 "{ACB9937CBAC34149}Assets/DPF/FactionCamo/USSR_DPF_BCR.edds"
+ BCR_4 "{ACB9937CBAC34149}Assets/DPF/FactionCamo/USSR_DPF_BCR.edds"
+}

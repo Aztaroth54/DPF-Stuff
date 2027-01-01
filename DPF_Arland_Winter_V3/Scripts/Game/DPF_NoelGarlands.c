@@ -27,17 +27,15 @@ class DPF_NoelGarlands
   if(model.Contains("A6373BE246B5C482"))return "Mi8MT";
   if(model.Contains("CCAE6877E6EC8362"))return "Hilux";
   if(model.Contains("91BF5FBA910D7BC6"))return "M2A2";
-  if(model.Contains("C18608A6EA32B935"))return "M1A2";
   if(model.Contains("AFE9E8BDA812C0DD"))return "MH6M";
   if(model.Contains("A302DA87201698EA"))return "K4386";
-  if(model.Contains("6ACACBE71A7A0D21"))return "T80";
   if(model.Contains("DFA9B500B8A639D7"))return "Mi24";
   return "";
  }
 
  static bool IsCatalogMod(string family)
  {
-  return family=="Hilux" || family=="M2A2" || family=="M1A2" || family=="MH6M" || family=="K4386" || family=="T80" || family=="Mi24";
+  return family=="Hilux" || family=="M2A2" || family=="MH6M" || family=="K4386" || family=="Mi24";
  }
  // Refine cosmetic placement onto a nearby fixed exterior surface.
  // This does not change model geometry, collisions or any gameplay settings.
@@ -261,62 +259,4 @@ class DPF_NoelGarlands
  }
 }
 
-// EditableVehicleComponent exists on native vehicles. Local cosmetic objects are
-// recreated on each rendering client during entity initialization, including late loads.
-modded class SCR_EditableVehicleComponent
-{
- protected bool m_DPF_NoelAttached;
-
- override void OnPostInit(IEntity owner)
- {
-  super.OnPostInit(owner);
-  if(System.IsConsoleApp() || !GetGame() || !GetGame().GetCallqueue())return;
-#ifdef WORKBENCH
-  if(!GetGame().InPlayMode())return;
-#endif
-  GetGame().GetCallqueue().CallLater(DPF_AttachNoelGarlands,300,false);
-  GetGame().GetCallqueue().CallLater(DPF_AttachNoelGarlands,2000,false);
- }
-
- protected void DPF_AttachNoelGarlands()
- {
-  if(m_DPF_NoelAttached || !DPF_AVRules.Active())return;
-  IEntity owner=GetOwner();
-  string family=DPF_NoelGarlands.Family(owner);
-  if(family.IsEmpty())return;
-  DPF_CatalogSnowPaint.Apply(owner,family);
-  int count=DPF_NoelGarlands.Apply(owner,family);
-  m_DPF_NoelAttached=count>0;
-  if(count>0) GetGame().GetCallqueue().CallLater(DPF_RefreshNoelVisibility,350,true);
-  if(count>0)Print(string.Format("DPF_NOEL_GARLAND model=%1 attached=%2",family,count));
- }
-
- protected void DPF_RefreshNoelVisibility()
- {
-  if(!GetGame())return;
-  IEntity owner=GetOwner();
-  if(!owner)return;
-  PlayerController pc=GetGame().GetPlayerController();
-  if(!pc)return;
-  IEntity observer=pc.GetControlledEntity();
-  if(!observer)return;
-  bool show=(owner.GetFlags() & EntityFlags.VISIBLE)!=0 && vector.Distance(owner.GetOrigin(),observer.GetOrigin())<=45;
-  DPF_NoelGarlands.UpdateVisibility(owner,show);
- }
- override void OnDelete(IEntity owner)
- {
-  if(GetGame() && GetGame().GetCallqueue())
-  {
-   GetGame().GetCallqueue().Remove(DPF_AttachNoelGarlands);
-   GetGame().GetCallqueue().Remove(DPF_RefreshNoelVisibility);
-  }
-  super.OnDelete(owner);
- }
-}
-
-
-
-
-
-
-
+// Seasonal cosmetic hook disabled; native vehicle initialization is unchanged.

@@ -329,11 +329,11 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     }
    }
    m_aStartingVehicles {
-    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
-    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
-    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
-    "{BAFD7EA8143267B2}Prefabs/Vehicules/Winter/Ural4320/DPF_Ural4320_USSR_transport_Winter.et"
-    "{46C07EE2D756FB92}prefabs/Vehicules/Winter/UAZ469/DPF_UAZ469_USSR_CAM_Winter.et"
+    "{7ACDE3CCBD4341DA}Prefabs/DPF/SpawnOriginal/DPF_Spawn_Ural_Transport.et"
+    "{7ACDE3CCBD4341DA}Prefabs/DPF/SpawnOriginal/DPF_Spawn_Ural_Transport.et"
+    "{7ACDE3CCBD4341DA}Prefabs/DPF/SpawnOriginal/DPF_Spawn_Ural_Transport.et"
+    "{7ACDE3CCBD4341DA}Prefabs/DPF/SpawnOriginal/DPF_Spawn_Ural_Transport.et"
+    "{0E41CA47170543AE}Prefabs/DPF/SpawnOriginal/DPF_Spawn_UAZ469.et"
    }
    m_MobileHQPrefab "{107B4239477816BF}prefabs/Vehicules/Winter/Campaign/DPF_CampaignMobileAssemblyEast_Winter.et"
    m_BaseBuildingSupplyDepot "{69F179CCDA5BE533}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyStorage_S_USSR_01.et"
@@ -708,11 +708,11 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager1 : "{9DBBC0F766BEF527}
     }
    }
    m_aStartingVehicles {
-    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
-    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
-    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
-    "{78D60592AC346F63}prefabs/Vehicules/Winter/M923A1/DPFM923A1_transport_MERDC_Winter.et"
-    "{DC8F33485B6C3F1D}prefabs/Vehicules/Winter/M998/DPFM998_US_CAM_transport_Accessoires_Winter.et"
+    "{81B27F4E18104F40}Prefabs/DPF/SpawnOriginal/DPF_Spawn_M923A1_Transport.et"
+    "{81B27F4E18104F40}Prefabs/DPF/SpawnOriginal/DPF_Spawn_M923A1_Transport.et"
+    "{81B27F4E18104F40}Prefabs/DPF/SpawnOriginal/DPF_Spawn_M923A1_Transport.et"
+    "{81B27F4E18104F40}Prefabs/DPF/SpawnOriginal/DPF_Spawn_M923A1_Transport.et"
+    "{48D7656623844E0C}Prefabs/DPF/SpawnOriginal/DPF_Spawn_M998_Transport.et"
    }
    m_MobileHQPrefab "{1D468D99986C3D8C}prefabs/Vehicules/Winter/Campaign/DPF_CampaignMobileAssemblyWest_Winter.et"
    m_BaseBuildingSupplyDepot "{94D9E9B690F98756}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_US_01.et"

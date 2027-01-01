@@ -36,8 +36,6 @@ class DPF_RussianTankCategory
  static void PrepareSources()
  {
   if(!DPF_AVRules.Active())return;
-  FixSource("{6ACDF4093554E19A}Prefabs/Vehicles/Tracked/T80U/T80UK_Camo.et");
-  FixSource("{6ACBB212C806B11E}Prefabs/Vehicles/Tracked/T80U/T80UK_Olive.et");
  }
  static void Apply()
  {

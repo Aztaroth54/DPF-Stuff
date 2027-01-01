@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5FF6139BC6B24140}Assets/DPF/FactionCamo/USSR_FULL_Ural_4320_Cistern_FIA_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C89C14DBC99B4AE6}Assets/DPF/FactionCamo/NATO_FULL_HMMWV_Body_Merdc_Roof_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

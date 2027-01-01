@@ -1,0 +1,21 @@
+Vehicle : "{55A8FB55219A5FA0}prefabs/Vehicules/Wheeled/Ural4320/DPF_Ural4320_USSR_transport.et" {
+ ID "875717222B5D4F74"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Ural - Transport"
+    m_sFaction "USSR"
+    m_aAutoLabels {
+     FACTION_USSR SIZE_M VEHICLE_TRUCK
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Cargo {
+     Prefab "{F562806E732F4059}Prefabs/DPF/SpawnOriginal/DPF_Ural_Cargo_Livery.et"
+    }
+   }
+  }
+ }
+}

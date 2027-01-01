@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B1B346DE703A482E}Assets/DPF/FactionCamo/USSR_FULL_Mi8_Body_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

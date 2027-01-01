@@ -1,0 +1,10 @@
+MatPBRMulti : "{8E56AB1F90705C7A}Assets/Vehicles/Wheeled/M151A2/Data/M151A2_Body_MERDC.emat" {
+ Color_1 1 1 1 1
+ Color_2 1 1 1 1
+ Color_3 1 1 1 1
+ Color_4 1 1 1 1
+ BCR_1 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+ BCR_2 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+ BCR_3 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+ BCR_4 "{FB79438C7D1D4E3E}Assets/DPF/FactionCamo/NATO_DPF_BCR.edds"
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B941189965CD406E}Assets/DPF/FactionCamo/USSR_FULL_M923A1_Cargo_canvas_MERDC_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

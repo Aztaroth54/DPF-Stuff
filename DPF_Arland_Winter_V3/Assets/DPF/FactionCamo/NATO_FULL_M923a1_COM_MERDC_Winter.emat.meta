@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3ADF9C271EDF4281}Assets/DPF/FactionCamo/NATO_FULL_M923a1_COM_MERDC_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,7 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ RoughnessScale 1.15
+ MetalnessScale 0
+ BCRMap "{ACB9937CBAC34149}Assets/DPF/FactionCamo/USSR_DPF_BCR.edds"
+ NMOMap "{0B0F16687E13A1F6}Assets/Vehicles/Helicopters/AH6M/Data/Textures/Black/AH6M_Body_1_NMO.edds"
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CFF7CA4FDD604EAF}Assets/DPF/FactionCamo/USSR_FULL_HMMWV_Body_Merdc_Cloth_Winter.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}
